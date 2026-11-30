@@ -1,12 +1,12 @@
 {
   "type": "genre",
-  "name": "素人×イラマチオ",
+  "name": "素人×騎乗位",
   "base_genre": "素人",
-  "theme_genre": "イラマチオ",
+  "theme_genre": "騎乗位",
   "required": [
     "素人",
-    "イラマチオ"
+    "騎乗位"
   ],
   "sort_key": "score",
-  "count_hint": 16
+  "count_hint": 7
 }

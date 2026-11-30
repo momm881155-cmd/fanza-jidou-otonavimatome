@@ -2342,6 +2342,15 @@
       "theme_genres": null,
       "count_hint": 16,
       "used_at": "2026-11-28"
+    },
+    {
+      "name": "素人×騎乗位",
+      "type": "genre",
+      "base_genre": "素人",
+      "theme_genre": "騎乗位",
+      "theme_genres": null,
+      "count_hint": 7,
+      "used_at": "2026-11-30"
     }
   ]
 }
