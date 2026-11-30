@@ -1,12 +1,17 @@
 {
-  "type": "genre",
-  "name": "素人×騎乗位",
+  "type": "combo",
+  "name": "素人×妄想族×ナンパ",
   "base_genre": "素人",
-  "theme_genre": "騎乗位",
+  "theme_genres": [
+    "妄想族",
+    "ナンパ"
+  ],
+  "theme_genre": "妄想族",
   "required": [
     "素人",
-    "騎乗位"
+    "妄想族",
+    "ナンパ"
   ],
   "sort_key": "score",
-  "count_hint": 7
+  "count_hint": 14
 }
