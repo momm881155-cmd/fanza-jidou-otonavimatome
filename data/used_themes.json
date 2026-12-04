@@ -2414,6 +2414,15 @@
       "theme_genres": null,
       "count_hint": 7,
       "used_at": "2026-12-03"
+    },
+    {
+      "name": "素人×局部アップ",
+      "type": "genre",
+      "base_genre": "素人",
+      "theme_genre": "局部アップ",
+      "theme_genres": null,
+      "count_hint": 9,
+      "used_at": "2026-12-04"
     }
   ]
 }
