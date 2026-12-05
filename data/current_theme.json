@@ -1,12 +1,12 @@
 {
   "type": "genre",
-  "name": "素人×野外・露出",
+  "name": "素人×女子大生",
   "base_genre": "素人",
-  "theme_genre": "野外・露出",
+  "theme_genre": "女子大生",
   "required": [
     "素人",
-    "野外・露出"
+    "女子大生"
   ],
   "sort_key": "score",
-  "count_hint": 7
+  "count_hint": 19
 }
