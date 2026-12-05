@@ -1,12 +1,12 @@
 {
   "type": "genre",
-  "name": "素人×局部アップ",
+  "name": "素人×野外・露出",
   "base_genre": "素人",
-  "theme_genre": "局部アップ",
+  "theme_genre": "野外・露出",
   "required": [
     "素人",
-    "局部アップ"
+    "野外・露出"
   ],
   "sort_key": "score",
-  "count_hint": 9
+  "count_hint": 7
 }
