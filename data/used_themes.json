@@ -2441,6 +2441,15 @@
       "theme_genres": null,
       "count_hint": 19,
       "used_at": "2026-12-05"
+    },
+    {
+      "name": "素人×パンスト・タイツ",
+      "type": "genre",
+      "base_genre": "素人",
+      "theme_genre": "パンスト・タイツ",
+      "theme_genres": null,
+      "count_hint": 11,
+      "used_at": "2026-12-06"
     }
   ]
 }

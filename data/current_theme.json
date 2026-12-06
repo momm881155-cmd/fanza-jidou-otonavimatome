@@ -1,12 +1,12 @@
 {
   "type": "genre",
-  "name": "素人×女子大生",
+  "name": "素人×パンスト・タイツ",
   "base_genre": "素人",
-  "theme_genre": "女子大生",
+  "theme_genre": "パンスト・タイツ",
   "required": [
     "素人",
-    "女子大生"
+    "パンスト・タイツ"
   ],
   "sort_key": "score",
-  "count_hint": 19
+  "count_hint": 11
 }
