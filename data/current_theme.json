@@ -1,17 +1,17 @@
 {
   "type": "combo",
-  "name": "素人×中出し×女子大生",
+  "name": "素人×妄想族×ごっくん",
   "base_genre": "素人",
   "theme_genres": [
-    "中出し",
-    "女子大生"
+    "妄想族",
+    "ごっくん"
   ],
-  "theme_genre": "中出し",
+  "theme_genre": "妄想族",
   "required": [
     "素人",
-    "中出し",
-    "女子大生"
+    "妄想族",
+    "ごっくん"
   ],
   "sort_key": "score",
-  "count_hint": 13
+  "count_hint": 8
 }
