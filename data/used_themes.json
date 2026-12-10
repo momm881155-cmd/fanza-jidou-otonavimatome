@@ -2495,6 +2495,15 @@
       "theme_genres": null,
       "count_hint": 45,
       "used_at": "2026-12-09"
+    },
+    {
+      "name": "素人×ぶっかけ",
+      "type": "genre",
+      "base_genre": "素人",
+      "theme_genre": "ぶっかけ",
+      "theme_genres": null,
+      "count_hint": 8,
+      "used_at": "2026-12-10"
     }
   ]
 }
