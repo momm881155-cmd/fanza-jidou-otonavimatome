@@ -2504,6 +2504,15 @@
       "theme_genres": null,
       "count_hint": 8,
       "used_at": "2026-12-10"
+    },
+    {
+      "name": "素人×キス・接吻",
+      "type": "genre",
+      "base_genre": "素人",
+      "theme_genre": "キス・接吻",
+      "theme_genres": null,
+      "count_hint": 8,
+      "used_at": "2026-12-11"
     }
   ]
 }

@@ -14,7 +14,7 @@
       "巨乳"
     ],
     "sort_key": "score",
-    "count_hint": 51
+    "count_hint": 50
   },
   {
     "type": "combo",
@@ -31,7 +31,7 @@
       "人妻・主婦"
     ],
     "sort_key": "score",
-    "count_hint": 28
+    "count_hint": 30
   },
   {
     "type": "combo",
@@ -48,58 +48,24 @@
       "ナンパ"
     ],
     "sort_key": "score",
-    "count_hint": 23
+    "count_hint": 24
   },
   {
     "type": "combo",
-    "name": "素人×中出し×美少女",
+    "name": "素人×中出し×童貞",
     "base_genre": "素人",
     "theme_genres": [
       "中出し",
-      "美少女"
+      "童貞"
     ],
     "theme_genre": "中出し",
     "required": [
       "素人",
       "中出し",
-      "美少女"
+      "童貞"
     ],
     "sort_key": "score",
-    "count_hint": 20
-  },
-  {
-    "type": "combo",
-    "name": "素人×中出し×ハメ撮り",
-    "base_genre": "素人",
-    "theme_genres": [
-      "中出し",
-      "ハメ撮り"
-    ],
-    "theme_genre": "中出し",
-    "required": [
-      "素人",
-      "中出し",
-      "ハメ撮り"
-    ],
-    "sort_key": "score",
-    "count_hint": 19
-  },
-  {
-    "type": "combo",
-    "name": "素人×盗撮・のぞき×女性向け",
-    "base_genre": "素人",
-    "theme_genres": [
-      "盗撮・のぞき",
-      "女性向け"
-    ],
-    "theme_genre": "盗撮・のぞき",
-    "required": [
-      "素人",
-      "盗撮・のぞき",
-      "女性向け"
-    ],
-    "sort_key": "score",
-    "count_hint": 19
+    "count_hint": 21
   },
   {
     "type": "combo",
@@ -116,7 +82,75 @@
       "妄想族"
     ],
     "sort_key": "score",
+    "count_hint": 20
+  },
+  {
+    "type": "combo",
+    "name": "素人×中出し×美少女",
+    "base_genre": "素人",
+    "theme_genres": [
+      "中出し",
+      "美少女"
+    ],
+    "theme_genre": "中出し",
+    "required": [
+      "素人",
+      "中出し",
+      "美少女"
+    ],
+    "sort_key": "score",
+    "count_hint": 19
+  },
+  {
+    "type": "combo",
+    "name": "素人×巨乳×童貞",
+    "base_genre": "素人",
+    "theme_genres": [
+      "巨乳",
+      "童貞"
+    ],
+    "theme_genre": "巨乳",
+    "required": [
+      "素人",
+      "巨乳",
+      "童貞"
+    ],
+    "sort_key": "score",
     "count_hint": 18
+  },
+  {
+    "type": "combo",
+    "name": "素人×中出し×女子大生",
+    "base_genre": "素人",
+    "theme_genres": [
+      "中出し",
+      "女子大生"
+    ],
+    "theme_genre": "中出し",
+    "required": [
+      "素人",
+      "中出し",
+      "女子大生"
+    ],
+    "sort_key": "score",
+    "count_hint": 17
+  },
+  {
+    "type": "combo",
+    "name": "素人×人妻・主婦×熟女",
+    "base_genre": "素人",
+    "theme_genres": [
+      "人妻・主婦",
+      "熟女"
+    ],
+    "theme_genre": "人妻・主婦",
+    "required": [
+      "素人",
+      "人妻・主婦",
+      "熟女"
+    ],
+    "sort_key": "score",
+    "count_hint": 17
   },
   {
     "type": "combo",
@@ -137,23 +171,6 @@
   },
   {
     "type": "combo",
-    "name": "素人×中出し×3P・4P",
-    "base_genre": "素人",
-    "theme_genres": [
-      "中出し",
-      "3P・4P"
-    ],
-    "theme_genre": "中出し",
-    "required": [
-      "素人",
-      "中出し",
-      "3P・4P"
-    ],
-    "sort_key": "score",
-    "count_hint": 15
-  },
-  {
-    "type": "combo",
     "name": "素人×中出し×潮吹き",
     "base_genre": "素人",
     "theme_genres": [
@@ -171,37 +188,54 @@
   },
   {
     "type": "combo",
-    "name": "素人×人妻・主婦×熟女",
+    "name": "素人×巨乳×妄想族",
     "base_genre": "素人",
     "theme_genres": [
-      "人妻・主婦",
-      "熟女"
+      "巨乳",
+      "妄想族"
     ],
-    "theme_genre": "人妻・主婦",
+    "theme_genre": "巨乳",
     "required": [
       "素人",
-      "人妻・主婦",
-      "熟女"
+      "巨乳",
+      "妄想族"
     ],
     "sort_key": "score",
     "count_hint": 15
   },
   {
     "type": "combo",
-    "name": "素人×巨乳×盗撮・のぞき",
+    "name": "素人×盗撮・のぞき×女性向け",
     "base_genre": "素人",
     "theme_genres": [
-      "巨乳",
-      "盗撮・のぞき"
+      "盗撮・のぞき",
+      "女性向け"
     ],
-    "theme_genre": "巨乳",
+    "theme_genre": "盗撮・のぞき",
     "required": [
       "素人",
-      "巨乳",
-      "盗撮・のぞき"
+      "盗撮・のぞき",
+      "女性向け"
     ],
     "sort_key": "score",
     "count_hint": 15
+  },
+  {
+    "type": "combo",
+    "name": "素人×中出し×3P・4P",
+    "base_genre": "素人",
+    "theme_genres": [
+      "中出し",
+      "3P・4P"
+    ],
+    "theme_genre": "中出し",
+    "required": [
+      "素人",
+      "中出し",
+      "3P・4P"
+    ],
+    "sort_key": "score",
+    "count_hint": 14
   },
   {
     "type": "combo",
@@ -239,68 +273,34 @@
   },
   {
     "type": "combo",
-    "name": "素人×中出し×童貞",
+    "name": "素人×巨乳×盗撮・のぞき",
+    "base_genre": "素人",
+    "theme_genres": [
+      "巨乳",
+      "盗撮・のぞき"
+    ],
+    "theme_genre": "巨乳",
+    "required": [
+      "素人",
+      "巨乳",
+      "盗撮・のぞき"
+    ],
+    "sort_key": "score",
+    "count_hint": 14
+  },
+  {
+    "type": "combo",
+    "name": "素人×中出し×ハメ撮り",
     "base_genre": "素人",
     "theme_genres": [
       "中出し",
-      "童貞"
+      "ハメ撮り"
     ],
     "theme_genre": "中出し",
     "required": [
       "素人",
       "中出し",
-      "童貞"
-    ],
-    "sort_key": "score",
-    "count_hint": 14
-  },
-  {
-    "type": "combo",
-    "name": "素人×巨乳×ハメ撮り",
-    "base_genre": "素人",
-    "theme_genres": [
-      "巨乳",
       "ハメ撮り"
-    ],
-    "theme_genre": "巨乳",
-    "required": [
-      "素人",
-      "巨乳",
-      "ハメ撮り"
-    ],
-    "sort_key": "score",
-    "count_hint": 14
-  },
-  {
-    "type": "combo",
-    "name": "素人×巨乳×女性向け",
-    "base_genre": "素人",
-    "theme_genres": [
-      "巨乳",
-      "女性向け"
-    ],
-    "theme_genre": "巨乳",
-    "required": [
-      "素人",
-      "巨乳",
-      "女性向け"
-    ],
-    "sort_key": "score",
-    "count_hint": 14
-  },
-  {
-    "type": "combo",
-    "name": "素人×巨乳×童貞",
-    "base_genre": "素人",
-    "theme_genres": [
-      "巨乳",
-      "童貞"
-    ],
-    "theme_genre": "巨乳",
-    "required": [
-      "素人",
-      "巨乳",
-      "童貞"
     ],
     "sort_key": "score",
     "count_hint": 13
@@ -324,34 +324,17 @@
   },
   {
     "type": "combo",
-    "name": "素人×巨乳×人妻・主婦",
+    "name": "素人×中出し×熟女",
     "base_genre": "素人",
     "theme_genres": [
-      "巨乳",
-      "人妻・主婦"
+      "中出し",
+      "熟女"
     ],
-    "theme_genre": "巨乳",
+    "theme_genre": "中出し",
     "required": [
       "素人",
-      "巨乳",
-      "人妻・主婦"
-    ],
-    "sort_key": "score",
-    "count_hint": 12
-  },
-  {
-    "type": "combo",
-    "name": "素人×巨乳×妄想族",
-    "base_genre": "素人",
-    "theme_genres": [
-      "巨乳",
-      "妄想族"
-    ],
-    "theme_genre": "巨乳",
-    "required": [
-      "素人",
-      "巨乳",
-      "妄想族"
+      "中出し",
+      "熟女"
     ],
     "sort_key": "score",
     "count_hint": 12
@@ -375,34 +358,34 @@
   },
   {
     "type": "combo",
-    "name": "素人×美少女×妄想族",
+    "name": "素人×妄想族×美少女",
     "base_genre": "素人",
     "theme_genres": [
-      "美少女",
-      "妄想族"
+      "妄想族",
+      "美少女"
     ],
-    "theme_genre": "美少女",
+    "theme_genre": "妄想族",
     "required": [
       "素人",
-      "美少女",
-      "妄想族"
+      "妄想族",
+      "美少女"
     ],
     "sort_key": "score",
-    "count_hint": 12
+    "count_hint": 11
   },
   {
     "type": "combo",
-    "name": "素人×巨乳×ナンパ",
+    "name": "素人×巨乳×女性向け",
     "base_genre": "素人",
     "theme_genres": [
       "巨乳",
-      "ナンパ"
+      "女性向け"
     ],
     "theme_genre": "巨乳",
     "required": [
       "素人",
       "巨乳",
-      "ナンパ"
+      "女性向け"
     ],
     "sort_key": "score",
     "count_hint": 11
@@ -426,16 +409,33 @@
   },
   {
     "type": "combo",
-    "name": "素人×中出し×女子大生",
+    "name": "素人×M女×SM",
     "base_genre": "素人",
     "theme_genres": [
-      "中出し",
-      "女子大生"
+      "M女",
+      "SM"
     ],
-    "theme_genre": "中出し",
+    "theme_genre": "M女",
     "required": [
       "素人",
-      "中出し",
+      "M女",
+      "SM"
+    ],
+    "sort_key": "score",
+    "count_hint": 10
+  },
+  {
+    "type": "combo",
+    "name": "素人×ナンパ×女子大生",
+    "base_genre": "素人",
+    "theme_genres": [
+      "ナンパ",
+      "女子大生"
+    ],
+    "theme_genre": "ナンパ",
+    "required": [
+      "素人",
+      "ナンパ",
       "女子大生"
     ],
     "sort_key": "score",
@@ -443,17 +443,51 @@
   },
   {
     "type": "combo",
-    "name": "素人×中出し×熟女",
+    "name": "素人×中出し×騎乗位",
     "base_genre": "素人",
     "theme_genres": [
       "中出し",
-      "熟女"
+      "騎乗位"
     ],
     "theme_genre": "中出し",
     "required": [
       "素人",
       "中出し",
-      "熟女"
+      "騎乗位"
+    ],
+    "sort_key": "score",
+    "count_hint": 10
+  },
+  {
+    "type": "combo",
+    "name": "素人×巨乳×フェラ",
+    "base_genre": "素人",
+    "theme_genres": [
+      "巨乳",
+      "フェラ"
+    ],
+    "theme_genre": "巨乳",
+    "required": [
+      "素人",
+      "巨乳",
+      "フェラ"
+    ],
+    "sort_key": "score",
+    "count_hint": 10
+  },
+  {
+    "type": "combo",
+    "name": "素人×巨乳×人妻・主婦",
+    "base_genre": "素人",
+    "theme_genres": [
+      "巨乳",
+      "人妻・主婦"
+    ],
+    "theme_genre": "巨乳",
+    "required": [
+      "素人",
+      "巨乳",
+      "人妻・主婦"
     ],
     "sort_key": "score",
     "count_hint": 10
@@ -477,6 +511,23 @@
   },
   {
     "type": "combo",
+    "name": "素人×ナンパ×童貞",
+    "base_genre": "素人",
+    "theme_genres": [
+      "ナンパ",
+      "童貞"
+    ],
+    "theme_genre": "ナンパ",
+    "required": [
+      "素人",
+      "ナンパ",
+      "童貞"
+    ],
+    "sort_key": "score",
+    "count_hint": 9
+  },
+  {
+    "type": "combo",
     "name": "素人×人妻・主婦×寝取り・寝取られ・NTR",
     "base_genre": "素人",
     "theme_genres": [
@@ -494,16 +545,33 @@
   },
   {
     "type": "combo",
-    "name": "素人×巨乳×フェラ",
+    "name": "素人×妄想族×その他フェチ",
     "base_genre": "素人",
     "theme_genres": [
-      "巨乳",
-      "フェラ"
+      "妄想族",
+      "その他フェチ"
     ],
-    "theme_genre": "巨乳",
+    "theme_genre": "妄想族",
     "required": [
       "素人",
-      "巨乳",
+      "妄想族",
+      "その他フェチ"
+    ],
+    "sort_key": "score",
+    "count_hint": 9
+  },
+  {
+    "type": "combo",
+    "name": "素人×妄想族×フェラ",
+    "base_genre": "素人",
+    "theme_genres": [
+      "妄想族",
+      "フェラ"
+    ],
+    "theme_genre": "妄想族",
+    "required": [
+      "素人",
+      "妄想族",
       "フェラ"
     ],
     "sort_key": "score",
@@ -511,85 +579,85 @@
   },
   {
     "type": "combo",
-    "name": "素人×巨乳×潮吹き",
+    "name": "素人×巨乳×ナンパ",
     "base_genre": "素人",
     "theme_genres": [
       "巨乳",
-      "潮吹き"
+      "ナンパ"
     ],
     "theme_genre": "巨乳",
     "required": [
       "素人",
       "巨乳",
-      "潮吹き"
+      "ナンパ"
     ],
     "sort_key": "score",
     "count_hint": 9
   },
   {
     "type": "combo",
-    "name": "素人×ナンパ×女子大生",
+    "name": "素人×巨乳×ハメ撮り",
     "base_genre": "素人",
     "theme_genres": [
-      "ナンパ",
-      "女子大生"
+      "巨乳",
+      "ハメ撮り"
     ],
-    "theme_genre": "ナンパ",
+    "theme_genre": "巨乳",
     "required": [
       "素人",
-      "ナンパ",
-      "女子大生"
+      "巨乳",
+      "ハメ撮り"
+    ],
+    "sort_key": "score",
+    "count_hint": 9
+  },
+  {
+    "type": "combo",
+    "name": "素人×巨乳×美乳",
+    "base_genre": "素人",
+    "theme_genres": [
+      "巨乳",
+      "美乳"
+    ],
+    "theme_genre": "巨乳",
+    "required": [
+      "素人",
+      "巨乳",
+      "美乳"
+    ],
+    "sort_key": "score",
+    "count_hint": 9
+  },
+  {
+    "type": "combo",
+    "name": "素人×フェラ×その他フェチ",
+    "base_genre": "素人",
+    "theme_genres": [
+      "フェラ",
+      "その他フェチ"
+    ],
+    "theme_genre": "フェラ",
+    "required": [
+      "素人",
+      "フェラ",
+      "その他フェチ"
     ],
     "sort_key": "score",
     "count_hint": 8
   },
   {
     "type": "combo",
-    "name": "素人×中出し×尻フェチ",
+    "name": "素人×中出し×美乳",
     "base_genre": "素人",
     "theme_genres": [
       "中出し",
-      "尻フェチ"
+      "美乳"
     ],
     "theme_genre": "中出し",
     "required": [
       "素人",
       "中出し",
-      "尻フェチ"
-    ],
-    "sort_key": "score",
-    "count_hint": 8
-  },
-  {
-    "type": "combo",
-    "name": "素人×中出し×脚フェチ",
-    "base_genre": "素人",
-    "theme_genres": [
-      "中出し",
-      "脚フェチ"
-    ],
-    "theme_genre": "中出し",
-    "required": [
-      "素人",
-      "中出し",
-      "脚フェチ"
-    ],
-    "sort_key": "score",
-    "count_hint": 8
-  },
-  {
-    "type": "combo",
-    "name": "素人×中出し×顔射",
-    "base_genre": "素人",
-    "theme_genres": [
-      "中出し",
-      "顔射"
-    ],
-    "theme_genre": "中出し",
-    "required": [
-      "素人",
-      "中出し",
-      "顔射"
+      "美乳"
     ],
     "sort_key": "score",
     "count_hint": 8
@@ -613,23 +681,6 @@
   },
   {
     "type": "combo",
-    "name": "素人×巨乳×3P・4P",
-    "base_genre": "素人",
-    "theme_genres": [
-      "巨乳",
-      "3P・4P"
-    ],
-    "theme_genre": "巨乳",
-    "required": [
-      "素人",
-      "巨乳",
-      "3P・4P"
-    ],
-    "sort_key": "score",
-    "count_hint": 8
-  },
-  {
-    "type": "combo",
     "name": "素人×巨乳×スレンダー",
     "base_genre": "素人",
     "theme_genres": [
@@ -647,20 +698,88 @@
   },
   {
     "type": "combo",
-    "name": "素人×巨乳×美乳",
+    "name": "素人×巨乳×女子大生",
     "base_genre": "素人",
     "theme_genres": [
       "巨乳",
-      "美乳"
+      "女子大生"
     ],
     "theme_genre": "巨乳",
     "required": [
       "素人",
       "巨乳",
-      "美乳"
+      "女子大生"
     ],
     "sort_key": "score",
     "count_hint": 8
+  },
+  {
+    "type": "combo",
+    "name": "素人×巨乳×潮吹き",
+    "base_genre": "素人",
+    "theme_genres": [
+      "巨乳",
+      "潮吹き"
+    ],
+    "theme_genre": "巨乳",
+    "required": [
+      "素人",
+      "巨乳",
+      "潮吹き"
+    ],
+    "sort_key": "score",
+    "count_hint": 8
+  },
+  {
+    "type": "combo",
+    "name": "素人×巨乳×美少女",
+    "base_genre": "素人",
+    "theme_genres": [
+      "巨乳",
+      "美少女"
+    ],
+    "theme_genre": "巨乳",
+    "required": [
+      "素人",
+      "巨乳",
+      "美少女"
+    ],
+    "sort_key": "score",
+    "count_hint": 8
+  },
+  {
+    "type": "combo",
+    "name": "素人×M女×投稿",
+    "base_genre": "素人",
+    "theme_genres": [
+      "M女",
+      "投稿"
+    ],
+    "theme_genre": "M女",
+    "required": [
+      "素人",
+      "M女",
+      "投稿"
+    ],
+    "sort_key": "score",
+    "count_hint": 7
+  },
+  {
+    "type": "combo",
+    "name": "素人×SM×投稿",
+    "base_genre": "素人",
+    "theme_genres": [
+      "SM",
+      "投稿"
+    ],
+    "theme_genre": "SM",
+    "required": [
+      "素人",
+      "SM",
+      "投稿"
+    ],
+    "sort_key": "score",
+    "count_hint": 7
   },
   {
     "type": "combo",
@@ -681,34 +800,17 @@
   },
   {
     "type": "combo",
-    "name": "素人×ハメ撮り×スレンダー",
+    "name": "素人×中出し×不倫",
     "base_genre": "素人",
     "theme_genres": [
-      "ハメ撮り",
-      "スレンダー"
+      "中出し",
+      "不倫"
     ],
-    "theme_genre": "ハメ撮り",
+    "theme_genre": "中出し",
     "required": [
       "素人",
-      "ハメ撮り",
-      "スレンダー"
-    ],
-    "sort_key": "score",
-    "count_hint": 7
-  },
-  {
-    "type": "combo",
-    "name": "素人×フェラ×妄想族",
-    "base_genre": "素人",
-    "theme_genres": [
-      "フェラ",
-      "妄想族"
-    ],
-    "theme_genre": "フェラ",
-    "required": [
-      "素人",
-      "フェラ",
-      "妄想族"
+      "中出し",
+      "不倫"
     ],
     "sort_key": "score",
     "count_hint": 7
@@ -749,102 +851,85 @@
   },
   {
     "type": "combo",
-    "name": "素人×中出し×美乳",
-    "base_genre": "素人",
-    "theme_genres": [
-      "中出し",
-      "美乳"
-    ],
-    "theme_genre": "中出し",
-    "required": [
-      "素人",
-      "中出し",
-      "美乳"
-    ],
-    "sort_key": "score",
-    "count_hint": 7
-  },
-  {
-    "type": "combo",
-    "name": "素人×中出し×騎乗位",
-    "base_genre": "素人",
-    "theme_genres": [
-      "中出し",
-      "騎乗位"
-    ],
-    "theme_genre": "中出し",
-    "required": [
-      "素人",
-      "中出し",
-      "騎乗位"
-    ],
-    "sort_key": "score",
-    "count_hint": 7
-  },
-  {
-    "type": "combo",
-    "name": "素人×妄想族×ごっくん",
+    "name": "素人×妄想族×お姉さん",
     "base_genre": "素人",
     "theme_genres": [
       "妄想族",
-      "ごっくん"
+      "お姉さん"
     ],
     "theme_genre": "妄想族",
     "required": [
       "素人",
       "妄想族",
-      "ごっくん"
+      "お姉さん"
     ],
     "sort_key": "score",
     "count_hint": 7
   },
   {
     "type": "combo",
-    "name": "素人×巨乳×デカチン・巨根",
+    "name": "素人×妄想族×ナンパ",
+    "base_genre": "素人",
+    "theme_genres": [
+      "妄想族",
+      "ナンパ"
+    ],
+    "theme_genre": "妄想族",
+    "required": [
+      "素人",
+      "妄想族",
+      "ナンパ"
+    ],
+    "sort_key": "score",
+    "count_hint": 7
+  },
+  {
+    "type": "combo",
+    "name": "素人×妄想族×痴女",
+    "base_genre": "素人",
+    "theme_genres": [
+      "妄想族",
+      "痴女"
+    ],
+    "theme_genre": "妄想族",
+    "required": [
+      "素人",
+      "妄想族",
+      "痴女"
+    ],
+    "sort_key": "score",
+    "count_hint": 7
+  },
+  {
+    "type": "combo",
+    "name": "素人×巨乳×騎乗位",
     "base_genre": "素人",
     "theme_genres": [
       "巨乳",
-      "デカチン・巨根"
+      "騎乗位"
     ],
     "theme_genre": "巨乳",
     "required": [
       "素人",
       "巨乳",
-      "デカチン・巨根"
+      "騎乗位"
     ],
     "sort_key": "score",
     "count_hint": 7
   },
   {
     "type": "combo",
-    "name": "素人×巨乳×尻フェチ",
+    "name": "素人×熟女×盗撮・のぞき",
     "base_genre": "素人",
     "theme_genres": [
-      "巨乳",
-      "尻フェチ"
+      "熟女",
+      "盗撮・のぞき"
     ],
-    "theme_genre": "巨乳",
+    "theme_genre": "熟女",
     "required": [
       "素人",
-      "巨乳",
-      "尻フェチ"
-    ],
-    "sort_key": "score",
-    "count_hint": 7
-  },
-  {
-    "type": "combo",
-    "name": "素人×潮吹き×顔射",
-    "base_genre": "素人",
-    "theme_genres": [
-      "潮吹き",
-      "顔射"
-    ],
-    "theme_genre": "潮吹き",
-    "required": [
-      "素人",
-      "潮吹き",
-      "顔射"
+      "熟女",
+      "盗撮・のぞき"
     ],
     "sort_key": "score",
     "count_hint": 7
@@ -868,34 +953,17 @@
   },
   {
     "type": "combo",
-    "name": "素人×盗撮・のぞき×美乳",
+    "name": "素人×美少女×スレンダー",
     "base_genre": "素人",
     "theme_genres": [
-      "盗撮・のぞき",
-      "美乳"
+      "美少女",
+      "スレンダー"
     ],
-    "theme_genre": "盗撮・のぞき",
+    "theme_genre": "美少女",
     "required": [
       "素人",
-      "盗撮・のぞき",
-      "美乳"
-    ],
-    "sort_key": "score",
-    "count_hint": 7
-  },
-  {
-    "type": "combo",
-    "name": "素人×美乳×女性向け",
-    "base_genre": "素人",
-    "theme_genres": [
-      "美乳",
-      "女性向け"
-    ],
-    "theme_genre": "美乳",
-    "required": [
-      "素人",
-      "美乳",
-      "女性向け"
+      "美少女",
+      "スレンダー"
     ],
     "sort_key": "score",
     "count_hint": 7
@@ -910,7 +978,7 @@
       "中出し"
     ],
     "sort_key": "score",
-    "count_hint": 146
+    "count_hint": 141
   },
   {
     "type": "genre",
@@ -922,7 +990,19 @@
       "巨乳"
     ],
     "sort_key": "score",
-    "count_hint": 87
+    "count_hint": 82
+  },
+  {
+    "type": "genre",
+    "name": "素人×妄想族",
+    "base_genre": "素人",
+    "theme_genre": "妄想族",
+    "required": [
+      "素人",
+      "妄想族"
+    ],
+    "sort_key": "score",
+    "count_hint": 45
   },
   {
     "type": "genre",
@@ -934,7 +1014,7 @@
       "盗撮・のぞき"
     ],
     "sort_key": "score",
-    "count_hint": 42
+    "count_hint": 41
   },
   {
     "type": "genre",
@@ -950,18 +1030,6 @@
   },
   {
     "type": "genre",
-    "name": "素人×妄想族",
-    "base_genre": "素人",
-    "theme_genre": "妄想族",
-    "required": [
-      "素人",
-      "妄想族"
-    ],
-    "sort_key": "score",
-    "count_hint": 40
-  },
-  {
-    "type": "genre",
     "name": "素人×ナンパ",
     "base_genre": "素人",
     "theme_genre": "ナンパ",
@@ -970,7 +1038,7 @@
       "ナンパ"
     ],
     "sort_key": "score",
-    "count_hint": 39
+    "count_hint": 38
   },
   {
     "type": "genre",
@@ -982,7 +1050,7 @@
       "美少女"
     ],
     "sort_key": "score",
-    "count_hint": 35
+    "count_hint": 36
   },
   {
     "type": "genre",
@@ -994,28 +1062,28 @@
       "フェラ"
     ],
     "sort_key": "score",
-    "count_hint": 28
+    "count_hint": 30
   },
   {
     "type": "genre",
-    "name": "素人×ハメ撮り",
+    "name": "素人×女子大生",
     "base_genre": "素人",
-    "theme_genre": "ハメ撮り",
+    "theme_genre": "女子大生",
     "required": [
       "素人",
-      "ハメ撮り"
+      "女子大生"
     ],
     "sort_key": "score",
-    "count_hint": 27
+    "count_hint": 25
   },
   {
     "type": "genre",
-    "name": "素人×スレンダー",
+    "name": "素人×童貞",
     "base_genre": "素人",
-    "theme_genre": "スレンダー",
+    "theme_genre": "童貞",
     "required": [
       "素人",
-      "スレンダー"
+      "童貞"
     ],
     "sort_key": "score",
     "count_hint": 25
@@ -1030,6 +1098,42 @@
       "3P・4P"
     ],
     "sort_key": "score",
+    "count_hint": 24
+  },
+  {
+    "type": "genre",
+    "name": "素人×スレンダー",
+    "base_genre": "素人",
+    "theme_genre": "スレンダー",
+    "required": [
+      "素人",
+      "スレンダー"
+    ],
+    "sort_key": "score",
+    "count_hint": 24
+  },
+  {
+    "type": "genre",
+    "name": "素人×熟女",
+    "base_genre": "素人",
+    "theme_genre": "熟女",
+    "required": [
+      "素人",
+      "熟女"
+    ],
+    "sort_key": "score",
+    "count_hint": 23
+  },
+  {
+    "type": "genre",
+    "name": "素人×寝取り・寝取られ・NTR",
+    "base_genre": "素人",
+    "theme_genre": "寝取り・寝取られ・NTR",
+    "required": [
+      "素人",
+      "寝取り・寝取られ・NTR"
+    ],
+    "sort_key": "score",
     "count_hint": 22
   },
   {
@@ -1042,7 +1146,7 @@
       "潮吹き"
     ],
     "sort_key": "score",
-    "count_hint": 21
+    "count_hint": 22
   },
   {
     "type": "genre",
@@ -1054,7 +1158,19 @@
       "美乳"
     ],
     "sort_key": "score",
-    "count_hint": 21
+    "count_hint": 22
+  },
+  {
+    "type": "genre",
+    "name": "素人×その他フェチ",
+    "base_genre": "素人",
+    "theme_genre": "その他フェチ",
+    "required": [
+      "素人",
+      "その他フェチ"
+    ],
+    "sort_key": "score",
+    "count_hint": 20
   },
   {
     "type": "genre",
@@ -1064,30 +1180,6 @@
     "required": [
       "素人",
       "羞恥"
-    ],
-    "sort_key": "score",
-    "count_hint": 21
-  },
-  {
-    "type": "genre",
-    "name": "素人×女性向け",
-    "base_genre": "素人",
-    "theme_genre": "女性向け",
-    "required": [
-      "素人",
-      "女性向け"
-    ],
-    "sort_key": "score",
-    "count_hint": 20
-  },
-  {
-    "type": "genre",
-    "name": "素人×寝取り・寝取られ・NTR",
-    "base_genre": "素人",
-    "theme_genre": "寝取り・寝取られ・NTR",
-    "required": [
-      "素人",
-      "寝取り・寝取られ・NTR"
     ],
     "sort_key": "score",
     "count_hint": 20
@@ -1106,30 +1198,6 @@
   },
   {
     "type": "genre",
-    "name": "素人×熟女",
-    "base_genre": "素人",
-    "theme_genre": "熟女",
-    "required": [
-      "素人",
-      "熟女"
-    ],
-    "sort_key": "score",
-    "count_hint": 19
-  },
-  {
-    "type": "genre",
-    "name": "素人×女子大生",
-    "base_genre": "素人",
-    "theme_genre": "女子大生",
-    "required": [
-      "素人",
-      "女子大生"
-    ],
-    "sort_key": "score",
-    "count_hint": 17
-  },
-  {
-    "type": "genre",
     "name": "素人×巨尻",
     "base_genre": "素人",
     "theme_genre": "巨尻",
@@ -1138,28 +1206,40 @@
       "巨尻"
     ],
     "sort_key": "score",
-    "count_hint": 17
+    "count_hint": 19
   },
   {
     "type": "genre",
-    "name": "素人×童貞",
+    "name": "素人×ハメ撮り",
     "base_genre": "素人",
-    "theme_genre": "童貞",
+    "theme_genre": "ハメ撮り",
     "required": [
       "素人",
-      "童貞"
+      "ハメ撮り"
+    ],
+    "sort_key": "score",
+    "count_hint": 18
+  },
+  {
+    "type": "genre",
+    "name": "素人×オナニー",
+    "base_genre": "素人",
+    "theme_genre": "オナニー",
+    "required": [
+      "素人",
+      "オナニー"
     ],
     "sort_key": "score",
     "count_hint": 17
   },
   {
     "type": "genre",
-    "name": "素人×その他フェチ",
+    "name": "素人×M女",
     "base_genre": "素人",
-    "theme_genre": "その他フェチ",
+    "theme_genre": "M女",
     "required": [
       "素人",
-      "その他フェチ"
+      "M女"
     ],
     "sort_key": "score",
     "count_hint": 16
@@ -1178,6 +1258,18 @@
   },
   {
     "type": "genre",
+    "name": "素人×女性向け",
+    "base_genre": "素人",
+    "theme_genre": "女性向け",
+    "required": [
+      "素人",
+      "女性向け"
+    ],
+    "sort_key": "score",
+    "count_hint": 16
+  },
+  {
+    "type": "genre",
     "name": "素人×ドキュメンタリー",
     "base_genre": "素人",
     "theme_genre": "ドキュメンタリー",
@@ -1186,43 +1278,7 @@
       "ドキュメンタリー"
     ],
     "sort_key": "score",
-    "count_hint": 14
-  },
-  {
-    "type": "genre",
-    "name": "素人×オナニー",
-    "base_genre": "素人",
-    "theme_genre": "オナニー",
-    "required": [
-      "素人",
-      "オナニー"
-    ],
-    "sort_key": "score",
-    "count_hint": 13
-  },
-  {
-    "type": "genre",
-    "name": "素人×尻フェチ",
-    "base_genre": "素人",
-    "theme_genre": "尻フェチ",
-    "required": [
-      "素人",
-      "尻フェチ"
-    ],
-    "sort_key": "score",
-    "count_hint": 13
-  },
-  {
-    "type": "genre",
-    "name": "素人×放尿・お漏らし",
-    "base_genre": "素人",
-    "theme_genre": "放尿・お漏らし",
-    "required": [
-      "素人",
-      "放尿・お漏らし"
-    ],
-    "sort_key": "score",
-    "count_hint": 13
+    "count_hint": 15
   },
   {
     "type": "genre",
@@ -1234,19 +1290,7 @@
       "お姉さん"
     ],
     "sort_key": "score",
-    "count_hint": 12
-  },
-  {
-    "type": "genre",
-    "name": "素人×手コキ",
-    "base_genre": "素人",
-    "theme_genre": "手コキ",
-    "required": [
-      "素人",
-      "手コキ"
-    ],
-    "sort_key": "score",
-    "count_hint": 12
+    "count_hint": 14
   },
   {
     "type": "genre",
@@ -1258,7 +1302,7 @@
       "騎乗位"
     ],
     "sort_key": "score",
-    "count_hint": 12
+    "count_hint": 13
   },
   {
     "type": "genre",
@@ -1268,6 +1312,30 @@
     "required": [
       "素人",
       "OL"
+    ],
+    "sort_key": "score",
+    "count_hint": 12
+  },
+  {
+    "type": "genre",
+    "name": "素人×放尿・お漏らし",
+    "base_genre": "素人",
+    "theme_genre": "放尿・お漏らし",
+    "required": [
+      "素人",
+      "放尿・お漏らし"
+    ],
+    "sort_key": "score",
+    "count_hint": 12
+  },
+  {
+    "type": "genre",
+    "name": "素人×SM",
+    "base_genre": "素人",
+    "theme_genre": "SM",
+    "required": [
+      "素人",
+      "SM"
     ],
     "sort_key": "score",
     "count_hint": 11
@@ -1286,24 +1354,36 @@
   },
   {
     "type": "genre",
-    "name": "素人×デカチン・巨根",
+    "name": "素人×不倫",
     "base_genre": "素人",
-    "theme_genre": "デカチン・巨根",
+    "theme_genre": "不倫",
     "required": [
       "素人",
-      "デカチン・巨根"
+      "不倫"
     ],
     "sort_key": "score",
     "count_hint": 11
   },
   {
     "type": "genre",
-    "name": "素人×マッサージ・リフレ",
+    "name": "素人×手コキ",
     "base_genre": "素人",
-    "theme_genre": "マッサージ・リフレ",
+    "theme_genre": "手コキ",
     "required": [
       "素人",
-      "マッサージ・リフレ"
+      "手コキ"
+    ],
+    "sort_key": "score",
+    "count_hint": 11
+  },
+  {
+    "type": "genre",
+    "name": "素人×鬼畜",
+    "base_genre": "素人",
+    "theme_genre": "鬼畜",
+    "required": [
+      "素人",
+      "鬼畜"
     ],
     "sort_key": "score",
     "count_hint": 11
@@ -1318,31 +1398,55 @@
       "痴女"
     ],
     "sort_key": "score",
-    "count_hint": 11
-  },
-  {
-    "type": "genre",
-    "name": "素人×顔射",
-    "base_genre": "素人",
-    "theme_genre": "顔射",
-    "required": [
-      "素人",
-      "顔射"
-    ],
-    "sort_key": "score",
-    "count_hint": 11
-  },
-  {
-    "type": "genre",
-    "name": "素人×M女",
-    "base_genre": "素人",
-    "theme_genre": "M女",
-    "required": [
-      "素人",
-      "M女"
-    ],
-    "sort_key": "score",
     "count_hint": 10
+  },
+  {
+    "type": "genre",
+    "name": "素人×アナル",
+    "base_genre": "素人",
+    "theme_genre": "アナル",
+    "required": [
+      "素人",
+      "アナル"
+    ],
+    "sort_key": "score",
+    "count_hint": 9
+  },
+  {
+    "type": "genre",
+    "name": "素人×デカチン・巨根",
+    "base_genre": "素人",
+    "theme_genre": "デカチン・巨根",
+    "required": [
+      "素人",
+      "デカチン・巨根"
+    ],
+    "sort_key": "score",
+    "count_hint": 9
+  },
+  {
+    "type": "genre",
+    "name": "素人×マッサージ・リフレ",
+    "base_genre": "素人",
+    "theme_genre": "マッサージ・リフレ",
+    "required": [
+      "素人",
+      "マッサージ・リフレ"
+    ],
+    "sort_key": "score",
+    "count_hint": 9
+  },
+  {
+    "type": "genre",
+    "name": "素人×投稿",
+    "base_genre": "素人",
+    "theme_genre": "投稿",
+    "required": [
+      "素人",
+      "投稿"
+    ],
+    "sort_key": "score",
+    "count_hint": 9
   },
   {
     "type": "genre",
@@ -1354,19 +1458,19 @@
       "水着"
     ],
     "sort_key": "score",
-    "count_hint": 10
+    "count_hint": 9
   },
   {
     "type": "genre",
-    "name": "素人×脚フェチ",
+    "name": "素人×顔射",
     "base_genre": "素人",
-    "theme_genre": "脚フェチ",
+    "theme_genre": "顔射",
     "required": [
       "素人",
-      "脚フェチ"
+      "顔射"
     ],
     "sort_key": "score",
-    "count_hint": 10
+    "count_hint": 9
   },
   {
     "type": "genre",
@@ -1378,52 +1482,16 @@
       "アクメ・オーガズム"
     ],
     "sort_key": "score",
-    "count_hint": 9
-  },
-  {
-    "type": "genre",
-    "name": "素人×ごっくん",
-    "base_genre": "素人",
-    "theme_genre": "ごっくん",
-    "required": [
-      "素人",
-      "ごっくん"
-    ],
-    "sort_key": "score",
     "count_hint": 8
   },
   {
     "type": "genre",
-    "name": "素人×ぶっかけ",
+    "name": "素人×キス・接吻",
     "base_genre": "素人",
-    "theme_genre": "ぶっかけ",
+    "theme_genre": "キス・接吻",
     "required": [
       "素人",
-      "ぶっかけ"
-    ],
-    "sort_key": "score",
-    "count_hint": 8
-  },
-  {
-    "type": "genre",
-    "name": "素人×イタズラ",
-    "base_genre": "素人",
-    "theme_genre": "イタズラ",
-    "required": [
-      "素人",
-      "イタズラ"
-    ],
-    "sort_key": "score",
-    "count_hint": 8
-  },
-  {
-    "type": "genre",
-    "name": "素人×パンスト・タイツ",
-    "base_genre": "素人",
-    "theme_genre": "パンスト・タイツ",
-    "required": [
-      "素人",
-      "パンスト・タイツ"
+      "キス・接吻"
     ],
     "sort_key": "score",
     "count_hint": 8
@@ -1442,72 +1510,48 @@
   },
   {
     "type": "genre",
-    "name": "素人×不倫",
+    "name": "素人×尻フェチ",
     "base_genre": "素人",
-    "theme_genre": "不倫",
+    "theme_genre": "尻フェチ",
     "required": [
       "素人",
-      "不倫"
+      "尻フェチ"
     ],
     "sort_key": "score",
     "count_hint": 8
   },
   {
     "type": "genre",
-    "name": "素人×鬼畜",
+    "name": "素人×拘束",
     "base_genre": "素人",
-    "theme_genre": "鬼畜",
+    "theme_genre": "拘束",
     "required": [
       "素人",
-      "鬼畜"
+      "拘束"
     ],
     "sort_key": "score",
     "count_hint": 8
   },
   {
     "type": "genre",
-    "name": "素人×SM",
+    "name": "素人×淫乱・ハード系",
     "base_genre": "素人",
-    "theme_genre": "SM",
+    "theme_genre": "淫乱・ハード系",
     "required": [
       "素人",
-      "SM"
+      "淫乱・ハード系"
     ],
     "sort_key": "score",
-    "count_hint": 7
+    "count_hint": 8
   },
   {
     "type": "genre",
-    "name": "素人×おもちゃ",
+    "name": "素人×パンスト・タイツ",
     "base_genre": "素人",
-    "theme_genre": "おもちゃ",
+    "theme_genre": "パンスト・タイツ",
     "required": [
       "素人",
-      "おもちゃ"
-    ],
-    "sort_key": "score",
-    "count_hint": 7
-  },
-  {
-    "type": "genre",
-    "name": "素人×アナル",
-    "base_genre": "素人",
-    "theme_genre": "アナル",
-    "required": [
-      "素人",
-      "アナル"
-    ],
-    "sort_key": "score",
-    "count_hint": 7
-  },
-  {
-    "type": "genre",
-    "name": "素人×女子校生",
-    "base_genre": "素人",
-    "theme_genre": "女子校生",
-    "required": [
-      "素人",
-      "女子校生"
+      "パンスト・タイツ"
     ],
     "sort_key": "score",
     "count_hint": 7
@@ -1532,6 +1576,18 @@
     "required": [
       "素人",
       "職業色々"
+    ],
+    "sort_key": "score",
+    "count_hint": 7
+  },
+  {
+    "type": "genre",
+    "name": "素人×脚フェチ",
+    "base_genre": "素人",
+    "theme_genre": "脚フェチ",
+    "required": [
+      "素人",
+      "脚フェチ"
     ],
     "sort_key": "score",
     "count_hint": 7

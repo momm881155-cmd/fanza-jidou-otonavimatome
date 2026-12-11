@@ -1,11 +1,11 @@
 {
   "type": "genre",
-  "name": "素人×ぶっかけ",
+  "name": "素人×キス・接吻",
   "base_genre": "素人",
-  "theme_genre": "ぶっかけ",
+  "theme_genre": "キス・接吻",
   "required": [
     "素人",
-    "ぶっかけ"
+    "キス・接吻"
   ],
   "sort_key": "score",
   "count_hint": 8
