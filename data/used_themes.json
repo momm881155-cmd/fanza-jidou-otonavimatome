@@ -2522,6 +2522,18 @@
       "theme_genres": null,
       "count_hint": 19,
       "used_at": "2026-12-11"
+    },
+    {
+      "name": "素人×中出し×騎乗位",
+      "type": "combo",
+      "base_genre": "素人",
+      "theme_genre": "中出し",
+      "theme_genres": [
+        "中出し",
+        "騎乗位"
+      ],
+      "count_hint": 10,
+      "used_at": "2026-12-12"
     }
   ]
 }
