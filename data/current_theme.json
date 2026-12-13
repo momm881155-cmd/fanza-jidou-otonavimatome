@@ -1,17 +1,12 @@
 {
-  "type": "combo",
-  "name": "素人×中出し×巨乳",
+  "type": "genre",
+  "name": "素人×3P・4P",
   "base_genre": "素人",
-  "theme_genres": [
-    "中出し",
-    "巨乳"
-  ],
-  "theme_genre": "中出し",
+  "theme_genre": "3P・4P",
   "required": [
     "素人",
-    "中出し",
-    "巨乳"
+    "3P・4P"
   ],
   "sort_key": "score",
-  "count_hint": 42
+  "count_hint": 19
 }
