@@ -1,12 +1,17 @@
 {
-  "type": "genre",
-  "name": "素人×盗撮・のぞき",
+  "type": "combo",
+  "name": "素人×中出し×鬼畜",
   "base_genre": "素人",
-  "theme_genre": "盗撮・のぞき",
+  "theme_genres": [
+    "中出し",
+    "鬼畜"
+  ],
+  "theme_genre": "中出し",
   "required": [
     "素人",
-    "盗撮・のぞき"
+    "中出し",
+    "鬼畜"
   ],
   "sort_key": "score",
-  "count_hint": 39
+  "count_hint": 9
 }
