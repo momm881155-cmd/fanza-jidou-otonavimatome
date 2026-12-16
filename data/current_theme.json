@@ -1,17 +1,12 @@
 {
-  "type": "combo",
-  "name": "素人×SM×投稿",
+  "type": "genre",
+  "name": "素人×M女",
   "base_genre": "素人",
-  "theme_genres": [
-    "SM",
-    "投稿"
-  ],
-  "theme_genre": "SM",
+  "theme_genre": "M女",
   "required": [
     "素人",
-    "SM",
-    "投稿"
+    "M女"
   ],
   "sort_key": "score",
-  "count_hint": 8
+  "count_hint": 13
 }

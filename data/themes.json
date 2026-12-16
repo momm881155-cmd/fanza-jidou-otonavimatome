@@ -239,23 +239,6 @@
   },
   {
     "type": "combo",
-    "name": "素人×巨乳×巨尻",
-    "base_genre": "素人",
-    "theme_genres": [
-      "巨乳",
-      "巨尻"
-    ],
-    "theme_genre": "巨乳",
-    "required": [
-      "素人",
-      "巨乳",
-      "巨尻"
-    ],
-    "sort_key": "score",
-    "count_hint": 13
-  },
-  {
-    "type": "combo",
     "name": "素人×巨乳×美少女",
     "base_genre": "素人",
     "theme_genres": [
@@ -392,23 +375,6 @@
   },
   {
     "type": "combo",
-    "name": "素人×M女×SM",
-    "base_genre": "素人",
-    "theme_genres": [
-      "M女",
-      "SM"
-    ],
-    "theme_genre": "M女",
-    "required": [
-      "素人",
-      "M女",
-      "SM"
-    ],
-    "sort_key": "score",
-    "count_hint": 11
-  },
-  {
-    "type": "combo",
     "name": "素人×中出し×寝取り・寝取られ・NTR",
     "base_genre": "素人",
     "theme_genres": [
@@ -437,6 +403,23 @@
       "素人",
       "巨乳",
       "フェラ"
+    ],
+    "sort_key": "score",
+    "count_hint": 11
+  },
+  {
+    "type": "combo",
+    "name": "素人×巨乳×巨尻",
+    "base_genre": "素人",
+    "theme_genres": [
+      "巨乳",
+      "巨尻"
+    ],
+    "theme_genre": "巨乳",
+    "required": [
+      "素人",
+      "巨乳",
+      "巨尻"
     ],
     "sort_key": "score",
     "count_hint": 11
@@ -508,6 +491,23 @@
     ],
     "sort_key": "score",
     "count_hint": 10
+  },
+  {
+    "type": "combo",
+    "name": "素人×M女×SM",
+    "base_genre": "素人",
+    "theme_genres": [
+      "M女",
+      "SM"
+    ],
+    "theme_genre": "M女",
+    "required": [
+      "素人",
+      "M女",
+      "SM"
+    ],
+    "sort_key": "score",
+    "count_hint": 9
   },
   {
     "type": "combo",
@@ -627,40 +627,6 @@
     ],
     "sort_key": "score",
     "count_hint": 9
-  },
-  {
-    "type": "combo",
-    "name": "素人×M女×投稿",
-    "base_genre": "素人",
-    "theme_genres": [
-      "M女",
-      "投稿"
-    ],
-    "theme_genre": "M女",
-    "required": [
-      "素人",
-      "M女",
-      "投稿"
-    ],
-    "sort_key": "score",
-    "count_hint": 8
-  },
-  {
-    "type": "combo",
-    "name": "素人×SM×投稿",
-    "base_genre": "素人",
-    "theme_genres": [
-      "SM",
-      "投稿"
-    ],
-    "theme_genre": "SM",
-    "required": [
-      "素人",
-      "SM",
-      "投稿"
-    ],
-    "sort_key": "score",
-    "count_hint": 8
   },
   {
     "type": "combo",
@@ -797,23 +763,6 @@
     ],
     "sort_key": "score",
     "count_hint": 8
-  },
-  {
-    "type": "combo",
-    "name": "素人×M女×アナル",
-    "base_genre": "素人",
-    "theme_genres": [
-      "M女",
-      "アナル"
-    ],
-    "theme_genre": "M女",
-    "required": [
-      "素人",
-      "M女",
-      "アナル"
-    ],
-    "sort_key": "score",
-    "count_hint": 7
   },
   {
     "type": "combo",
@@ -1058,7 +1007,7 @@
       "巨乳"
     ],
     "sort_key": "score",
-    "count_hint": 85
+    "count_hint": 83
   },
   {
     "type": "genre",
@@ -1254,18 +1203,6 @@
   },
   {
     "type": "genre",
-    "name": "素人×巨尻",
-    "base_genre": "素人",
-    "theme_genre": "巨尻",
-    "required": [
-      "素人",
-      "巨尻"
-    ],
-    "sort_key": "score",
-    "count_hint": 19
-  },
-  {
-    "type": "genre",
     "name": "素人×寝取り・寝取られ・NTR",
     "base_genre": "素人",
     "theme_genre": "寝取り・寝取られ・NTR",
@@ -1290,6 +1227,18 @@
   },
   {
     "type": "genre",
+    "name": "素人×巨尻",
+    "base_genre": "素人",
+    "theme_genre": "巨尻",
+    "required": [
+      "素人",
+      "巨尻"
+    ],
+    "sort_key": "score",
+    "count_hint": 17
+  },
+  {
+    "type": "genre",
     "name": "素人×お姉さん",
     "base_genre": "素人",
     "theme_genre": "お姉さん",
@@ -1310,7 +1259,7 @@
       "M女"
     ],
     "sort_key": "score",
-    "count_hint": 15
+    "count_hint": 13
   },
   {
     "type": "genre",
@@ -1335,18 +1284,6 @@
     ],
     "sort_key": "score",
     "count_hint": 13
-  },
-  {
-    "type": "genre",
-    "name": "素人×SM",
-    "base_genre": "素人",
-    "theme_genre": "SM",
-    "required": [
-      "素人",
-      "SM"
-    ],
-    "sort_key": "score",
-    "count_hint": 12
   },
   {
     "type": "genre",
@@ -1398,12 +1335,12 @@
   },
   {
     "type": "genre",
-    "name": "素人×アナル",
+    "name": "素人×SM",
     "base_genre": "素人",
-    "theme_genre": "アナル",
+    "theme_genre": "SM",
     "required": [
       "素人",
-      "アナル"
+      "SM"
     ],
     "sort_key": "score",
     "count_hint": 10
@@ -1458,6 +1395,18 @@
   },
   {
     "type": "genre",
+    "name": "素人×アナル",
+    "base_genre": "素人",
+    "theme_genre": "アナル",
+    "required": [
+      "素人",
+      "アナル"
+    ],
+    "sort_key": "score",
+    "count_hint": 9
+  },
+  {
+    "type": "genre",
     "name": "素人×ドキュメンタリー",
     "base_genre": "素人",
     "theme_genre": "ドキュメンタリー",
@@ -1476,18 +1425,6 @@
     "required": [
       "素人",
       "女子校生"
-    ],
-    "sort_key": "score",
-    "count_hint": 9
-  },
-  {
-    "type": "genre",
-    "name": "素人×拘束",
-    "base_genre": "素人",
-    "theme_genre": "拘束",
-    "required": [
-      "素人",
-      "拘束"
     ],
     "sort_key": "score",
     "count_hint": 9
@@ -1554,12 +1491,12 @@
   },
   {
     "type": "genre",
-    "name": "素人×投稿",
+    "name": "素人×拘束",
     "base_genre": "素人",
-    "theme_genre": "投稿",
+    "theme_genre": "拘束",
     "required": [
       "素人",
-      "投稿"
+      "拘束"
     ],
     "sort_key": "score",
     "count_hint": 8
