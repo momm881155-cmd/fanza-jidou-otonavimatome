@@ -1,17 +1,17 @@
 {
   "type": "combo",
-  "name": "素人×中出し×鬼畜",
+  "name": "素人×SM×投稿",
   "base_genre": "素人",
   "theme_genres": [
-    "中出し",
-    "鬼畜"
+    "SM",
+    "投稿"
   ],
-  "theme_genre": "中出し",
+  "theme_genre": "SM",
   "required": [
     "素人",
-    "中出し",
-    "鬼畜"
+    "SM",
+    "投稿"
   ],
   "sort_key": "score",
-  "count_hint": 9
+  "count_hint": 8
 }

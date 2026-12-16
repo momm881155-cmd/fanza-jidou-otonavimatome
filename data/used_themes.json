@@ -2597,6 +2597,18 @@
       ],
       "count_hint": 9,
       "used_at": "2026-12-15"
+    },
+    {
+      "name": "素人×SM×投稿",
+      "type": "combo",
+      "base_genre": "素人",
+      "theme_genre": "SM",
+      "theme_genres": [
+        "SM",
+        "投稿"
+      ],
+      "count_hint": 8,
+      "used_at": "2026-12-16"
     }
   ]
 }
