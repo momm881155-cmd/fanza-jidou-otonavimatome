@@ -2618,6 +2618,18 @@
       "theme_genres": null,
       "count_hint": 13,
       "used_at": "2026-12-16"
+    },
+    {
+      "name": "素人×ナンパ×童貞",
+      "type": "combo",
+      "base_genre": "素人",
+      "theme_genre": "ナンパ",
+      "theme_genres": [
+        "ナンパ",
+        "童貞"
+      ],
+      "count_hint": 9,
+      "used_at": "2026-12-17"
     }
   ]
 }
