@@ -18,23 +18,6 @@
   },
   {
     "type": "combo",
-    "name": "素人×人妻・主婦×熟女",
-    "base_genre": "素人",
-    "theme_genres": [
-      "人妻・主婦",
-      "熟女"
-    ],
-    "theme_genre": "人妻・主婦",
-    "required": [
-      "素人",
-      "人妻・主婦",
-      "熟女"
-    ],
-    "sort_key": "score",
-    "count_hint": 22
-  },
-  {
-    "type": "combo",
     "name": "素人×中出し×企画",
     "base_genre": "素人",
     "theme_genres": [
@@ -46,6 +29,23 @@
       "素人",
       "中出し",
       "企画"
+    ],
+    "sort_key": "score",
+    "count_hint": 20
+  },
+  {
+    "type": "combo",
+    "name": "素人×人妻・主婦×熟女",
+    "base_genre": "素人",
+    "theme_genres": [
+      "人妻・主婦",
+      "熟女"
+    ],
+    "theme_genre": "人妻・主婦",
+    "required": [
+      "素人",
+      "人妻・主婦",
+      "熟女"
     ],
     "sort_key": "score",
     "count_hint": 20
@@ -562,23 +562,6 @@
   },
   {
     "type": "combo",
-    "name": "素人×盗撮・のぞき×エステ",
-    "base_genre": "素人",
-    "theme_genres": [
-      "盗撮・のぞき",
-      "エステ"
-    ],
-    "theme_genre": "盗撮・のぞき",
-    "required": [
-      "素人",
-      "盗撮・のぞき",
-      "エステ"
-    ],
-    "sort_key": "score",
-    "count_hint": 9
-  },
-  {
-    "type": "combo",
     "name": "素人×M女×投稿",
     "base_genre": "素人",
     "theme_genres": [
@@ -1038,23 +1021,6 @@
   },
   {
     "type": "combo",
-    "name": "素人×熟女×盗撮・のぞき",
-    "base_genre": "素人",
-    "theme_genres": [
-      "熟女",
-      "盗撮・のぞき"
-    ],
-    "theme_genre": "熟女",
-    "required": [
-      "素人",
-      "熟女",
-      "盗撮・のぞき"
-    ],
-    "sort_key": "score",
-    "count_hint": 7
-  },
-  {
-    "type": "combo",
     "name": "素人×美乳×盗撮・のぞき",
     "base_genre": "素人",
     "theme_genres": [
@@ -1116,7 +1082,7 @@
       "人妻・主婦"
     ],
     "sort_key": "score",
-    "count_hint": 39
+    "count_hint": 37
   },
   {
     "type": "genre",
@@ -1144,18 +1110,6 @@
   },
   {
     "type": "genre",
-    "name": "素人×盗撮・のぞき",
-    "base_genre": "素人",
-    "theme_genre": "盗撮・のぞき",
-    "required": [
-      "素人",
-      "盗撮・のぞき"
-    ],
-    "sort_key": "score",
-    "count_hint": 32
-  },
-  {
-    "type": "genre",
     "name": "素人×フェラ",
     "base_genre": "素人",
     "theme_genre": "フェラ",
@@ -1180,15 +1134,15 @@
   },
   {
     "type": "genre",
-    "name": "素人×熟女",
+    "name": "素人×盗撮・のぞき",
     "base_genre": "素人",
-    "theme_genre": "熟女",
+    "theme_genre": "盗撮・のぞき",
     "required": [
       "素人",
-      "熟女"
+      "盗撮・のぞき"
     ],
     "sort_key": "score",
-    "count_hint": 27
+    "count_hint": 28
   },
   {
     "type": "genre",
@@ -1201,6 +1155,18 @@
     ],
     "sort_key": "score",
     "count_hint": 26
+  },
+  {
+    "type": "genre",
+    "name": "素人×熟女",
+    "base_genre": "素人",
+    "theme_genre": "熟女",
+    "required": [
+      "素人",
+      "熟女"
+    ],
+    "sort_key": "score",
+    "count_hint": 25
   },
   {
     "type": "genre",
@@ -1408,18 +1374,6 @@
   },
   {
     "type": "genre",
-    "name": "素人×エステ",
-    "base_genre": "素人",
-    "theme_genre": "エステ",
-    "required": [
-      "素人",
-      "エステ"
-    ],
-    "sort_key": "score",
-    "count_hint": 11
-  },
-  {
-    "type": "genre",
     "name": "素人×尻フェチ",
     "base_genre": "素人",
     "theme_genre": "尻フェチ",
@@ -1618,6 +1572,18 @@
     "required": [
       "素人",
       "イタズラ"
+    ],
+    "sort_key": "score",
+    "count_hint": 7
+  },
+  {
+    "type": "genre",
+    "name": "素人×エステ",
+    "base_genre": "素人",
+    "theme_genre": "エステ",
+    "required": [
+      "素人",
+      "エステ"
     ],
     "sort_key": "score",
     "count_hint": 7
