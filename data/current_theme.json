@@ -1,12 +1,12 @@
 {
   "type": "genre",
-  "name": "素人×エステ",
+  "name": "素人×おもちゃ",
   "base_genre": "素人",
-  "theme_genre": "エステ",
+  "theme_genre": "おもちゃ",
   "required": [
     "素人",
-    "エステ"
+    "おもちゃ"
   ],
   "sort_key": "score",
-  "count_hint": 7
+  "count_hint": 8
 }
