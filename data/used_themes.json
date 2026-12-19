@@ -2672,6 +2672,18 @@
       "theme_genres": null,
       "count_hint": 8,
       "used_at": "2026-12-19"
+    },
+    {
+      "name": "素人×ナンパ×女子大生",
+      "type": "combo",
+      "base_genre": "素人",
+      "theme_genre": "ナンパ",
+      "theme_genres": [
+        "ナンパ",
+        "女子大生"
+      ],
+      "count_hint": 11,
+      "used_at": "2026-12-19"
     }
   ]
 }
