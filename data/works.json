@@ -20717,33 +20717,33 @@
         "sp_flag": 1
       },
       "prices": {
-        "price": "210~",
+        "price": "300~",
         "list_price": "300~",
         "deliveries": {
           "delivery": [
             {
               "type": "hd",
-              "price": "890",
+              "price": "1270",
               "list_price": "1270"
             },
             {
               "type": "download",
-              "price": "686",
+              "price": "980",
               "list_price": "980"
             },
             {
               "type": "stream",
-              "price": "210",
+              "price": "300",
               "list_price": "300"
             },
             {
               "type": "iosdl",
-              "price": "686",
+              "price": "980",
               "list_price": "980"
             },
             {
               "type": "androiddl",
-              "price": "686",
+              "price": "980",
               "list_price": "980"
             }
           ]
@@ -20803,14 +20803,7 @@
             "name": "素人ムクムク/無垢"
           }
         ]
-      },
-      "campaign": [
-        {
-          "date_begin": "2026-12-20 00:00:00",
-          "date_end": "2026-12-20 23:59:59",
-          "title": "日替わりセール★"
-        }
-      ]
+      }
     }
   },
   {
@@ -24104,33 +24097,33 @@
         "sp_flag": 1
       },
       "prices": {
-        "price": "210~",
+        "price": "300~",
         "list_price": "300~",
         "deliveries": {
           "delivery": [
             {
               "type": "stream",
-              "price": "210",
+              "price": "300",
               "list_price": "300"
             },
             {
               "type": "download",
-              "price": "476",
+              "price": "680",
               "list_price": "680"
             },
             {
               "type": "hd",
-              "price": "686",
+              "price": "980",
               "list_price": "980"
             },
             {
               "type": "iosdl",
-              "price": "476",
+              "price": "680",
               "list_price": "680"
             },
             {
               "type": "androiddl",
-              "price": "476",
+              "price": "680",
               "list_price": "680"
             }
           ]
@@ -24140,32 +24133,32 @@
       "iteminfo": {
         "genre": [
           {
-            "id": 5001,
-            "name": "中出し"
-          },
-          {
-            "id": 2001,
-            "name": "巨乳"
-          },
-          {
-            "id": 5019,
-            "name": "パイズリ"
-          },
-          {
-            "id": 5004,
-            "name": "手コキ"
-          },
-          {
-            "id": 4025,
-            "name": "単体作品"
+            "id": 6548,
+            "name": "独占配信"
           },
           {
             "id": 6533,
             "name": "ハイビジョン"
           },
           {
-            "id": 6548,
-            "name": "独占配信"
+            "id": 4025,
+            "name": "単体作品"
+          },
+          {
+            "id": 5004,
+            "name": "手コキ"
+          },
+          {
+            "id": 5019,
+            "name": "パイズリ"
+          },
+          {
+            "id": 2001,
+            "name": "巨乳"
+          },
+          {
+            "id": 5001,
+            "name": "中出し"
           }
         ],
         "series": [
@@ -24193,14 +24186,7 @@
             "name": "WANZ"
           }
         ]
-      },
-      "campaign": [
-        {
-          "date_begin": "2026-12-20 00:00:00",
-          "date_end": "2026-12-20 23:59:59",
-          "title": "日替わりセール★"
-        }
-      ]
+      }
     }
   },
   {
@@ -66423,34 +66409,34 @@
         "sp_flag": 1
       },
       "prices": {
-        "price": "1480~",
-        "list_price": "1480~",
+        "price": "980~",
+        "list_price": "980~",
         "deliveries": {
           "delivery": [
             {
               "type": "4k",
-              "price": "2480",
-              "list_price": "2480"
-            },
-            {
-              "type": "hd",
               "price": "1980",
               "list_price": "1980"
             },
             {
-              "type": "download",
+              "type": "hd",
               "price": "1480",
               "list_price": "1480"
+            },
+            {
+              "type": "download",
+              "price": "980",
+              "list_price": "980"
             },
             {
               "type": "iosdl",
-              "price": "1480",
-              "list_price": "1480"
+              "price": "980",
+              "list_price": "980"
             },
             {
               "type": "androiddl",
-              "price": "1480",
-              "list_price": "1480"
+              "price": "980",
+              "list_price": "980"
             }
           ]
         }
@@ -74203,39 +74189,39 @@
         "sp_flag": 1
       },
       "prices": {
-        "price": "500~",
-        "list_price": "500~",
+        "price": "300~",
+        "list_price": "300~",
         "deliveries": {
           "delivery": [
             {
               "type": "4k",
-              "price": "1780",
-              "list_price": "1780"
-            },
-            {
-              "type": "hd",
               "price": "1280",
               "list_price": "1280"
             },
             {
-              "type": "download",
+              "type": "hd",
               "price": "780",
               "list_price": "780"
+            },
+            {
+              "type": "download",
+              "price": "480",
+              "list_price": "480"
             },
             {
               "type": "stream",
-              "price": "500",
-              "list_price": "500"
+              "price": "300",
+              "list_price": "300"
             },
             {
               "type": "iosdl",
-              "price": "780",
-              "list_price": "780"
+              "price": "480",
+              "list_price": "480"
             },
             {
               "type": "androiddl",
-              "price": "780",
-              "list_price": "780"
+              "price": "480",
+              "list_price": "480"
             }
           ]
         }
@@ -79613,6 +79599,180 @@
           {
             "id": 2062548,
             "name": "ムラっch"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "content_id": "71gas00551",
+    "title": "マスクでも撮りたかった肉弾素人 大量母乳＆潮吹き いずみ紗奈デビュー",
+    "date": "2026-12-29 00:00:00",
+    "url": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3D71gas00551&af_id=yamuchaoff-996&ch=api",
+    "image": "https://pics.dmm.co.jp/digital/video/71gas00551/71gas00551pl.jpg",
+    "raw": {
+      "service_code": "digital",
+      "service_name": "動画",
+      "floor_code": "videoa",
+      "floor_name": "ビデオ",
+      "category_name": "ビデオ (動画)",
+      "content_id": "71gas00551",
+      "product_id": "71gas00551",
+      "title": "マスクでも撮りたかった肉弾素人 大量母乳＆潮吹き いずみ紗奈デビュー",
+      "volume": "134",
+      "URL": "https://video.dmm.co.jp/av/content/?id=71gas00551",
+      "affiliateURL": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3D71gas00551&af_id=yamuchaoff-996&ch=api",
+      "imageURL": {
+        "large": "https://pics.dmm.co.jp/digital/video/71gas00551/71gas00551pl.jpg",
+        "small": "https://pics.dmm.co.jp/digital/video/71gas00551/71gas00551ps.jpg",
+        "list": "https://pics.dmm.co.jp/digital/video/71gas00551/71gas00551pt.jpg"
+      },
+      "sampleImageURL": {
+        "sample_s": {
+          "image": [
+            "https://pics.dmm.co.jp/digital/video/71gas00551/71gas00551-1.jpg",
+            "https://pics.dmm.co.jp/digital/video/71gas00551/71gas00551-2.jpg",
+            "https://pics.dmm.co.jp/digital/video/71gas00551/71gas00551-3.jpg",
+            "https://pics.dmm.co.jp/digital/video/71gas00551/71gas00551-4.jpg",
+            "https://pics.dmm.co.jp/digital/video/71gas00551/71gas00551-5.jpg",
+            "https://pics.dmm.co.jp/digital/video/71gas00551/71gas00551-6.jpg",
+            "https://pics.dmm.co.jp/digital/video/71gas00551/71gas00551-7.jpg",
+            "https://pics.dmm.co.jp/digital/video/71gas00551/71gas00551-8.jpg",
+            "https://pics.dmm.co.jp/digital/video/71gas00551/71gas00551-9.jpg",
+            "https://pics.dmm.co.jp/digital/video/71gas00551/71gas00551-10.jpg",
+            "https://pics.dmm.co.jp/digital/video/71gas00551/71gas00551-11.jpg",
+            "https://pics.dmm.co.jp/digital/video/71gas00551/71gas00551-12.jpg",
+            "https://pics.dmm.co.jp/digital/video/71gas00551/71gas00551-13.jpg",
+            "https://pics.dmm.co.jp/digital/video/71gas00551/71gas00551-14.jpg",
+            "https://pics.dmm.co.jp/digital/video/71gas00551/71gas00551-15.jpg",
+            "https://pics.dmm.co.jp/digital/video/71gas00551/71gas00551-16.jpg",
+            "https://pics.dmm.co.jp/digital/video/71gas00551/71gas00551-17.jpg"
+          ]
+        },
+        "sample_l": {
+          "image": [
+            "https://pics.dmm.co.jp/digital/video/71gas00551/71gas00551jp-1.jpg",
+            "https://pics.dmm.co.jp/digital/video/71gas00551/71gas00551jp-2.jpg",
+            "https://pics.dmm.co.jp/digital/video/71gas00551/71gas00551jp-3.jpg",
+            "https://pics.dmm.co.jp/digital/video/71gas00551/71gas00551jp-4.jpg",
+            "https://pics.dmm.co.jp/digital/video/71gas00551/71gas00551jp-5.jpg",
+            "https://pics.dmm.co.jp/digital/video/71gas00551/71gas00551jp-6.jpg",
+            "https://pics.dmm.co.jp/digital/video/71gas00551/71gas00551jp-7.jpg",
+            "https://pics.dmm.co.jp/digital/video/71gas00551/71gas00551jp-8.jpg",
+            "https://pics.dmm.co.jp/digital/video/71gas00551/71gas00551jp-9.jpg",
+            "https://pics.dmm.co.jp/digital/video/71gas00551/71gas00551jp-10.jpg",
+            "https://pics.dmm.co.jp/digital/video/71gas00551/71gas00551jp-11.jpg",
+            "https://pics.dmm.co.jp/digital/video/71gas00551/71gas00551jp-12.jpg",
+            "https://pics.dmm.co.jp/digital/video/71gas00551/71gas00551jp-13.jpg",
+            "https://pics.dmm.co.jp/digital/video/71gas00551/71gas00551jp-14.jpg",
+            "https://pics.dmm.co.jp/digital/video/71gas00551/71gas00551jp-15.jpg",
+            "https://pics.dmm.co.jp/digital/video/71gas00551/71gas00551jp-16.jpg",
+            "https://pics.dmm.co.jp/digital/video/71gas00551/71gas00551jp-17.jpg"
+          ]
+        }
+      },
+      "sampleMovieURL": {
+        "size_476_306": "https://www.dmm.co.jp/litevideo/-/part/=/cid=71gas551/size=476_306/affi_id=yamuchaoff-996/",
+        "size_560_360": "https://www.dmm.co.jp/litevideo/-/part/=/cid=71gas551/size=560_360/affi_id=yamuchaoff-996/",
+        "size_644_414": "https://www.dmm.co.jp/litevideo/-/part/=/cid=71gas551/size=644_414/affi_id=yamuchaoff-996/",
+        "size_720_480": "https://www.dmm.co.jp/litevideo/-/part/=/cid=71gas551/size=720_480/affi_id=yamuchaoff-996/",
+        "pc_flag": 1,
+        "sp_flag": 1
+      },
+      "prices": {
+        "price": "2500~",
+        "list_price": "2500~",
+        "deliveries": {
+          "delivery": [
+            {
+              "type": "hd",
+              "price": "3000",
+              "list_price": "3000"
+            },
+            {
+              "type": "download",
+              "price": "2500",
+              "list_price": "2500"
+            },
+            {
+              "type": "iosdl",
+              "price": "2500",
+              "list_price": "2500"
+            },
+            {
+              "type": "androiddl",
+              "price": "2500",
+              "list_price": "2500"
+            }
+          ]
+        }
+      },
+      "date": "2026-12-29 00:00:00",
+      "iteminfo": {
+        "genre": [
+          {
+            "id": 2001,
+            "name": "巨乳"
+          },
+          {
+            "id": 6006,
+            "name": "デビュー作品"
+          },
+          {
+            "id": 5060,
+            "name": "母乳"
+          },
+          {
+            "id": 5016,
+            "name": "潮吹き"
+          },
+          {
+            "id": 1039,
+            "name": "人妻・主婦"
+          },
+          {
+            "id": 2007,
+            "name": "ぽっちゃり"
+          },
+          {
+            "id": 6533,
+            "name": "ハイビジョン"
+          },
+          {
+            "id": 4025,
+            "name": "単体作品"
+          }
+        ],
+        "series": [
+          {
+            "id": 221746,
+            "name": "マスクでも撮りたかった"
+          }
+        ],
+        "maker": [
+          {
+            "id": 45050,
+            "name": "シネマユニット・ガス"
+          }
+        ],
+        "actress": [
+          {
+            "id": 1116712,
+            "name": "いずみ紗奈",
+            "ruby": "いずみさな"
+          }
+        ],
+        "director": [
+          {
+            "id": 114747,
+            "name": "A.T.",
+            "ruby": "えーてぃー"
+          }
+        ],
+        "label": [
+          {
+            "id": 4608,
+            "name": "GAS"
           }
         ]
       }
@@ -169334,6 +169494,173 @@
     }
   },
   {
+    "content_id": "h_1650embm00059",
+    "title": "ド素人応募ホルスタイン乳妻BEST 旦那に内緒でAV応募した爆乳奥様3人180分 H・I・Kカップ バスト合計316cm パイズリ・乳首責め・シックスナイン・肉弾騎乗位で種搾り",
+    "date": "2027-01-08 00:00:00",
+    "url": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dh_1650embm00059&af_id=yamuchaoff-996&ch=api",
+    "image": "https://pics.dmm.co.jp/digital/video/h_1650embm00059/h_1650embm00059pl.jpg",
+    "raw": {
+      "service_code": "digital",
+      "service_name": "動画",
+      "floor_code": "videoa",
+      "floor_name": "ビデオ",
+      "category_name": "ビデオ (動画)",
+      "content_id": "h_1650embm00059",
+      "product_id": "h_1650embm00059",
+      "title": "ド素人応募ホルスタイン乳妻BEST 旦那に内緒でAV応募した爆乳奥様3人180分 H・I・Kカップ バスト合計316cm パイズリ・乳首責め・シックスナイン・肉弾騎乗位で種搾り",
+      "volume": "180",
+      "URL": "https://video.dmm.co.jp/av/content/?id=h_1650embm00059",
+      "affiliateURL": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dh_1650embm00059&af_id=yamuchaoff-996&ch=api",
+      "imageURL": {
+        "large": "https://pics.dmm.co.jp/digital/video/h_1650embm00059/h_1650embm00059pl.jpg",
+        "small": "https://pics.dmm.co.jp/digital/video/h_1650embm00059/h_1650embm00059ps.jpg",
+        "list": "https://pics.dmm.co.jp/digital/video/h_1650embm00059/h_1650embm00059pt.jpg"
+      },
+      "sampleImageURL": {
+        "sample_s": {
+          "image": [
+            "https://pics.dmm.co.jp/digital/video/h_1650embm00059/h_1650embm00059-1.jpg",
+            "https://pics.dmm.co.jp/digital/video/h_1650embm00059/h_1650embm00059-2.jpg",
+            "https://pics.dmm.co.jp/digital/video/h_1650embm00059/h_1650embm00059-3.jpg",
+            "https://pics.dmm.co.jp/digital/video/h_1650embm00059/h_1650embm00059-4.jpg",
+            "https://pics.dmm.co.jp/digital/video/h_1650embm00059/h_1650embm00059-5.jpg",
+            "https://pics.dmm.co.jp/digital/video/h_1650embm00059/h_1650embm00059-6.jpg",
+            "https://pics.dmm.co.jp/digital/video/h_1650embm00059/h_1650embm00059-7.jpg",
+            "https://pics.dmm.co.jp/digital/video/h_1650embm00059/h_1650embm00059-8.jpg",
+            "https://pics.dmm.co.jp/digital/video/h_1650embm00059/h_1650embm00059-9.jpg",
+            "https://pics.dmm.co.jp/digital/video/h_1650embm00059/h_1650embm00059-10.jpg",
+            "https://pics.dmm.co.jp/digital/video/h_1650embm00059/h_1650embm00059-11.jpg",
+            "https://pics.dmm.co.jp/digital/video/h_1650embm00059/h_1650embm00059-12.jpg",
+            "https://pics.dmm.co.jp/digital/video/h_1650embm00059/h_1650embm00059-13.jpg",
+            "https://pics.dmm.co.jp/digital/video/h_1650embm00059/h_1650embm00059-14.jpg",
+            "https://pics.dmm.co.jp/digital/video/h_1650embm00059/h_1650embm00059-15.jpg",
+            "https://pics.dmm.co.jp/digital/video/h_1650embm00059/h_1650embm00059-16.jpg",
+            "https://pics.dmm.co.jp/digital/video/h_1650embm00059/h_1650embm00059-17.jpg",
+            "https://pics.dmm.co.jp/digital/video/h_1650embm00059/h_1650embm00059-18.jpg",
+            "https://pics.dmm.co.jp/digital/video/h_1650embm00059/h_1650embm00059-19.jpg",
+            "https://pics.dmm.co.jp/digital/video/h_1650embm00059/h_1650embm00059-20.jpg"
+          ]
+        },
+        "sample_l": {
+          "image": [
+            "https://pics.dmm.co.jp/digital/video/h_1650embm00059/h_1650embm00059jp-1.jpg",
+            "https://pics.dmm.co.jp/digital/video/h_1650embm00059/h_1650embm00059jp-2.jpg",
+            "https://pics.dmm.co.jp/digital/video/h_1650embm00059/h_1650embm00059jp-3.jpg",
+            "https://pics.dmm.co.jp/digital/video/h_1650embm00059/h_1650embm00059jp-4.jpg",
+            "https://pics.dmm.co.jp/digital/video/h_1650embm00059/h_1650embm00059jp-5.jpg",
+            "https://pics.dmm.co.jp/digital/video/h_1650embm00059/h_1650embm00059jp-6.jpg",
+            "https://pics.dmm.co.jp/digital/video/h_1650embm00059/h_1650embm00059jp-7.jpg",
+            "https://pics.dmm.co.jp/digital/video/h_1650embm00059/h_1650embm00059jp-8.jpg",
+            "https://pics.dmm.co.jp/digital/video/h_1650embm00059/h_1650embm00059jp-9.jpg",
+            "https://pics.dmm.co.jp/digital/video/h_1650embm00059/h_1650embm00059jp-10.jpg",
+            "https://pics.dmm.co.jp/digital/video/h_1650embm00059/h_1650embm00059jp-11.jpg",
+            "https://pics.dmm.co.jp/digital/video/h_1650embm00059/h_1650embm00059jp-12.jpg",
+            "https://pics.dmm.co.jp/digital/video/h_1650embm00059/h_1650embm00059jp-13.jpg",
+            "https://pics.dmm.co.jp/digital/video/h_1650embm00059/h_1650embm00059jp-14.jpg",
+            "https://pics.dmm.co.jp/digital/video/h_1650embm00059/h_1650embm00059jp-15.jpg",
+            "https://pics.dmm.co.jp/digital/video/h_1650embm00059/h_1650embm00059jp-16.jpg",
+            "https://pics.dmm.co.jp/digital/video/h_1650embm00059/h_1650embm00059jp-17.jpg",
+            "https://pics.dmm.co.jp/digital/video/h_1650embm00059/h_1650embm00059jp-18.jpg",
+            "https://pics.dmm.co.jp/digital/video/h_1650embm00059/h_1650embm00059jp-19.jpg",
+            "https://pics.dmm.co.jp/digital/video/h_1650embm00059/h_1650embm00059jp-20.jpg"
+          ]
+        }
+      },
+      "prices": {
+        "price": "1980~",
+        "list_price": "1980~",
+        "deliveries": {
+          "delivery": [
+            {
+              "type": "hd",
+              "price": "2480",
+              "list_price": "2480"
+            },
+            {
+              "type": "download",
+              "price": "1980",
+              "list_price": "1980"
+            },
+            {
+              "type": "iosdl",
+              "price": "1980",
+              "list_price": "1980"
+            },
+            {
+              "type": "androiddl",
+              "price": "1980",
+              "list_price": "1980"
+            }
+          ]
+        }
+      },
+      "date": "2027-01-08 00:00:00",
+      "iteminfo": {
+        "genre": [
+          {
+            "id": 6533,
+            "name": "ハイビジョン"
+          },
+          {
+            "id": 6003,
+            "name": "ベスト・総集編"
+          },
+          {
+            "id": 4009,
+            "name": "巨乳フェチ"
+          },
+          {
+            "id": 5019,
+            "name": "パイズリ"
+          },
+          {
+            "id": 1039,
+            "name": "人妻・主婦"
+          },
+          {
+            "id": 2001,
+            "name": "巨乳"
+          }
+        ],
+        "series": [
+          {
+            "id": 4596582,
+            "name": "ド素人応募ホルスタイン乳妻"
+          }
+        ],
+        "maker": [
+          {
+            "id": 302047,
+            "name": "エンブレム"
+          }
+        ],
+        "actress": [
+          {
+            "id": 1075463,
+            "name": "南畑颯花",
+            "ruby": "みなはたふうか"
+          },
+          {
+            "id": 1084117,
+            "name": "仲野梢",
+            "ruby": "なかのこずえ"
+          },
+          {
+            "id": 1087618,
+            "name": "宮ノ木しゅんか",
+            "ruby": "みやのきしゅんか"
+          }
+        ],
+        "label": [
+          {
+            "id": 2064325,
+            "name": "エンブレム"
+          }
+        ]
+      }
+    }
+  },
+  {
     "content_id": "h_1133pako00109",
     "title": "元セフレを呼び出し、薬〇睡〇姦。ド 拘束ぶっかけ凌●",
     "date": "2026-10-12 00:00:00",
@@ -172311,339 +172638,6 @@
           {
             "id": 3548,
             "name": "ATHENA"
-          }
-        ]
-      }
-    }
-  },
-  {
-    "content_id": "npl00047",
-    "title": "【FANZA独占】【配信専用】SEX偏差値Sクラス素人ドエロちゃんのハメ撮り ドドンとメガ盛り1040分 全11人",
-    "date": "2024-04-26 10:00:00",
-    "url": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dnpl00047&af_id=yamuchaoff-996&ch=api",
-    "image": "https://pics.dmm.co.jp/digital/video/npl00047/npl00047pl.jpg",
-    "raw": {
-      "service_code": "digital",
-      "service_name": "動画",
-      "floor_code": "videoa",
-      "floor_name": "ビデオ",
-      "category_name": "ビデオ (動画)",
-      "content_id": "npl00047",
-      "product_id": "npl00047",
-      "title": "【FANZA独占】【配信専用】SEX偏差値Sクラス素人ドエロちゃんのハメ撮り ドドンとメガ盛り1040分 全11人",
-      "volume": "1044",
-      "review": {
-        "count": 28,
-        "average": "4.46"
-      },
-      "URL": "https://video.dmm.co.jp/av/content/?id=npl00047",
-      "affiliateURL": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dnpl00047&af_id=yamuchaoff-996&ch=api",
-      "imageURL": {
-        "large": "https://pics.dmm.co.jp/digital/video/npl00047/npl00047pl.jpg",
-        "small": "https://pics.dmm.co.jp/digital/video/npl00047/npl00047ps.jpg",
-        "list": "https://pics.dmm.co.jp/digital/video/npl00047/npl00047pt.jpg"
-      },
-      "sampleImageURL": {
-        "sample_s": {
-          "image": [
-            "https://pics.dmm.co.jp/digital/video/npl00047/npl00047-1.jpg",
-            "https://pics.dmm.co.jp/digital/video/npl00047/npl00047-2.jpg",
-            "https://pics.dmm.co.jp/digital/video/npl00047/npl00047-3.jpg",
-            "https://pics.dmm.co.jp/digital/video/npl00047/npl00047-4.jpg",
-            "https://pics.dmm.co.jp/digital/video/npl00047/npl00047-5.jpg",
-            "https://pics.dmm.co.jp/digital/video/npl00047/npl00047-6.jpg",
-            "https://pics.dmm.co.jp/digital/video/npl00047/npl00047-7.jpg",
-            "https://pics.dmm.co.jp/digital/video/npl00047/npl00047-8.jpg",
-            "https://pics.dmm.co.jp/digital/video/npl00047/npl00047-9.jpg",
-            "https://pics.dmm.co.jp/digital/video/npl00047/npl00047-10.jpg",
-            "https://pics.dmm.co.jp/digital/video/npl00047/npl00047-11.jpg",
-            "https://pics.dmm.co.jp/digital/video/npl00047/npl00047-12.jpg",
-            "https://pics.dmm.co.jp/digital/video/npl00047/npl00047-13.jpg",
-            "https://pics.dmm.co.jp/digital/video/npl00047/npl00047-14.jpg",
-            "https://pics.dmm.co.jp/digital/video/npl00047/npl00047-15.jpg",
-            "https://pics.dmm.co.jp/digital/video/npl00047/npl00047-16.jpg",
-            "https://pics.dmm.co.jp/digital/video/npl00047/npl00047-17.jpg",
-            "https://pics.dmm.co.jp/digital/video/npl00047/npl00047-18.jpg",
-            "https://pics.dmm.co.jp/digital/video/npl00047/npl00047-19.jpg",
-            "https://pics.dmm.co.jp/digital/video/npl00047/npl00047-20.jpg"
-          ]
-        },
-        "sample_l": {
-          "image": [
-            "https://pics.dmm.co.jp/digital/video/npl00047/npl00047jp-1.jpg",
-            "https://pics.dmm.co.jp/digital/video/npl00047/npl00047jp-2.jpg",
-            "https://pics.dmm.co.jp/digital/video/npl00047/npl00047jp-3.jpg",
-            "https://pics.dmm.co.jp/digital/video/npl00047/npl00047jp-4.jpg",
-            "https://pics.dmm.co.jp/digital/video/npl00047/npl00047jp-5.jpg",
-            "https://pics.dmm.co.jp/digital/video/npl00047/npl00047jp-6.jpg",
-            "https://pics.dmm.co.jp/digital/video/npl00047/npl00047jp-7.jpg",
-            "https://pics.dmm.co.jp/digital/video/npl00047/npl00047jp-8.jpg",
-            "https://pics.dmm.co.jp/digital/video/npl00047/npl00047jp-9.jpg",
-            "https://pics.dmm.co.jp/digital/video/npl00047/npl00047jp-10.jpg",
-            "https://pics.dmm.co.jp/digital/video/npl00047/npl00047jp-11.jpg",
-            "https://pics.dmm.co.jp/digital/video/npl00047/npl00047jp-12.jpg",
-            "https://pics.dmm.co.jp/digital/video/npl00047/npl00047jp-13.jpg",
-            "https://pics.dmm.co.jp/digital/video/npl00047/npl00047jp-14.jpg",
-            "https://pics.dmm.co.jp/digital/video/npl00047/npl00047jp-15.jpg",
-            "https://pics.dmm.co.jp/digital/video/npl00047/npl00047jp-16.jpg",
-            "https://pics.dmm.co.jp/digital/video/npl00047/npl00047jp-17.jpg",
-            "https://pics.dmm.co.jp/digital/video/npl00047/npl00047jp-18.jpg",
-            "https://pics.dmm.co.jp/digital/video/npl00047/npl00047jp-19.jpg",
-            "https://pics.dmm.co.jp/digital/video/npl00047/npl00047jp-20.jpg"
-          ]
-        }
-      },
-      "sampleMovieURL": {
-        "size_476_306": "https://www.dmm.co.jp/litevideo/-/part/=/cid=npl00047/size=476_306/affi_id=yamuchaoff-996/",
-        "size_560_360": "https://www.dmm.co.jp/litevideo/-/part/=/cid=npl00047/size=560_360/affi_id=yamuchaoff-996/",
-        "size_644_414": "https://www.dmm.co.jp/litevideo/-/part/=/cid=npl00047/size=644_414/affi_id=yamuchaoff-996/",
-        "size_720_480": "https://www.dmm.co.jp/litevideo/-/part/=/cid=npl00047/size=720_480/affi_id=yamuchaoff-996/",
-        "pc_flag": 1,
-        "sp_flag": 1
-      },
-      "prices": {
-        "price": "300~",
-        "list_price": "300~",
-        "deliveries": {
-          "delivery": [
-            {
-              "type": "hd",
-              "price": "980",
-              "list_price": "980"
-            },
-            {
-              "type": "download",
-              "price": "480",
-              "list_price": "480"
-            },
-            {
-              "type": "stream",
-              "price": "300",
-              "list_price": "300"
-            },
-            {
-              "type": "iosdl",
-              "price": "480",
-              "list_price": "480"
-            },
-            {
-              "type": "androiddl",
-              "price": "480",
-              "list_price": "480"
-            }
-          ]
-        }
-      },
-      "date": "2024-04-26 10:00:00",
-      "iteminfo": {
-        "genre": [
-          {
-            "id": 6609,
-            "name": "16時間以上作品"
-          },
-          {
-            "id": 6533,
-            "name": "ハイビジョン"
-          },
-          {
-            "id": 4019,
-            "name": "パイパン"
-          },
-          {
-            "id": 2001,
-            "name": "巨乳"
-          },
-          {
-            "id": 1027,
-            "name": "美少女"
-          },
-          {
-            "id": 6002,
-            "name": "ハメ撮り"
-          },
-          {
-            "id": 4024,
-            "name": "素人"
-          }
-        ],
-        "series": [
-          {
-            "id": 4595273,
-            "name": "SEX偏差値Sクラス素人ドエロちゃんのハメ撮り"
-          }
-        ],
-        "maker": [
-          {
-            "id": 40046,
-            "name": "マックスエー"
-          }
-        ],
-        "label": [
-          {
-            "id": 2064818,
-            "name": "素人ナポリタンX"
-          }
-        ]
-      }
-    }
-  },
-  {
-    "content_id": "dvmm00365",
-    "title": "一般男女モニタリングAV×マジックミラー便コラボ企画 彼氏の目の前で路上NTR！女子○校生が初めての「お口だけでコンドーム装着」に挑戦！ノーハンドでデカチンを咥えたうぶなオマ○コは恥じらいながらもびしょ濡れ！彼氏の目の前で寝取って最後はゴムを外して生中出し！",
-    "date": "2026-03-13 00:00:00",
-    "url": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Ddvmm00365&af_id=yamuchaoff-996&ch=api",
-    "image": "https://pics.dmm.co.jp/digital/video/dvmm00365/dvmm00365pl.jpg",
-    "raw": {
-      "service_code": "digital",
-      "service_name": "動画",
-      "floor_code": "videoa",
-      "floor_name": "ビデオ",
-      "category_name": "ビデオ (動画)",
-      "content_id": "dvmm00365",
-      "product_id": "dvmm00365",
-      "title": "一般男女モニタリングAV×マジックミラー便コラボ企画 彼氏の目の前で路上NTR！女子○校生が初めての「お口だけでコンドーム装着」に挑戦！ノーハンドでデカチンを咥えたうぶなオマ○コは恥じらいながらもびしょ濡れ！彼氏の目の前で寝取って最後はゴムを外して生中出し！",
-      "volume": "269",
-      "review": {
-        "count": 3,
-        "average": "4.67"
-      },
-      "URL": "https://video.dmm.co.jp/av/content/?id=dvmm00365",
-      "affiliateURL": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Ddvmm00365&af_id=yamuchaoff-996&ch=api",
-      "imageURL": {
-        "large": "https://pics.dmm.co.jp/digital/video/dvmm00365/dvmm00365pl.jpg",
-        "small": "https://pics.dmm.co.jp/digital/video/dvmm00365/dvmm00365ps.jpg",
-        "list": "https://pics.dmm.co.jp/digital/video/dvmm00365/dvmm00365pt.jpg"
-      },
-      "sampleImageURL": {
-        "sample_s": {
-          "image": [
-            "https://pics.dmm.co.jp/digital/video/dvmm00365/dvmm00365-1.jpg",
-            "https://pics.dmm.co.jp/digital/video/dvmm00365/dvmm00365-2.jpg",
-            "https://pics.dmm.co.jp/digital/video/dvmm00365/dvmm00365-3.jpg",
-            "https://pics.dmm.co.jp/digital/video/dvmm00365/dvmm00365-4.jpg",
-            "https://pics.dmm.co.jp/digital/video/dvmm00365/dvmm00365-5.jpg",
-            "https://pics.dmm.co.jp/digital/video/dvmm00365/dvmm00365-6.jpg",
-            "https://pics.dmm.co.jp/digital/video/dvmm00365/dvmm00365-7.jpg",
-            "https://pics.dmm.co.jp/digital/video/dvmm00365/dvmm00365-8.jpg",
-            "https://pics.dmm.co.jp/digital/video/dvmm00365/dvmm00365-9.jpg",
-            "https://pics.dmm.co.jp/digital/video/dvmm00365/dvmm00365-10.jpg",
-            "https://pics.dmm.co.jp/digital/video/dvmm00365/dvmm00365-11.jpg",
-            "https://pics.dmm.co.jp/digital/video/dvmm00365/dvmm00365-12.jpg"
-          ]
-        },
-        "sample_l": {
-          "image": [
-            "https://pics.dmm.co.jp/digital/video/dvmm00365/dvmm00365jp-1.jpg",
-            "https://pics.dmm.co.jp/digital/video/dvmm00365/dvmm00365jp-2.jpg",
-            "https://pics.dmm.co.jp/digital/video/dvmm00365/dvmm00365jp-3.jpg",
-            "https://pics.dmm.co.jp/digital/video/dvmm00365/dvmm00365jp-4.jpg",
-            "https://pics.dmm.co.jp/digital/video/dvmm00365/dvmm00365jp-5.jpg",
-            "https://pics.dmm.co.jp/digital/video/dvmm00365/dvmm00365jp-6.jpg",
-            "https://pics.dmm.co.jp/digital/video/dvmm00365/dvmm00365jp-7.jpg",
-            "https://pics.dmm.co.jp/digital/video/dvmm00365/dvmm00365jp-8.jpg",
-            "https://pics.dmm.co.jp/digital/video/dvmm00365/dvmm00365jp-9.jpg",
-            "https://pics.dmm.co.jp/digital/video/dvmm00365/dvmm00365jp-10.jpg",
-            "https://pics.dmm.co.jp/digital/video/dvmm00365/dvmm00365jp-11.jpg",
-            "https://pics.dmm.co.jp/digital/video/dvmm00365/dvmm00365jp-12.jpg"
-          ]
-        }
-      },
-      "sampleMovieURL": {
-        "size_476_306": "https://www.dmm.co.jp/litevideo/-/part/=/cid=dvmm00365/size=476_306/affi_id=yamuchaoff-996/",
-        "size_560_360": "https://www.dmm.co.jp/litevideo/-/part/=/cid=dvmm00365/size=560_360/affi_id=yamuchaoff-996/",
-        "size_644_414": "https://www.dmm.co.jp/litevideo/-/part/=/cid=dvmm00365/size=644_414/affi_id=yamuchaoff-996/",
-        "size_720_480": "https://www.dmm.co.jp/litevideo/-/part/=/cid=dvmm00365/size=720_480/affi_id=yamuchaoff-996/",
-        "pc_flag": 1,
-        "sp_flag": 1
-      },
-      "prices": {
-        "price": "500~",
-        "list_price": "500~",
-        "deliveries": {
-          "delivery": [
-            {
-              "type": "download",
-              "price": "1270",
-              "list_price": "1270"
-            },
-            {
-              "type": "stream",
-              "price": "500",
-              "list_price": "500"
-            },
-            {
-              "type": "hd",
-              "price": "1780",
-              "list_price": "1780"
-            },
-            {
-              "type": "iosdl",
-              "price": "1270",
-              "list_price": "1270"
-            },
-            {
-              "type": "androiddl",
-              "price": "1270",
-              "list_price": "1270"
-            }
-          ]
-        }
-      },
-      "date": "2026-03-13 00:00:00",
-      "iteminfo": {
-        "genre": [
-          {
-            "id": 6533,
-            "name": "ハイビジョン"
-          },
-          {
-            "id": 6012,
-            "name": "4時間以上作品"
-          },
-          {
-            "id": 4111,
-            "name": "寝取り・寝取られ・NTR"
-          },
-          {
-            "id": 1018,
-            "name": "女子校生"
-          },
-          {
-            "id": 5073,
-            "name": "デカチン・巨根"
-          },
-          {
-            "id": 4024,
-            "name": "素人"
-          },
-          {
-            "id": 5001,
-            "name": "中出し"
-          }
-        ],
-        "series": [
-          {
-            "id": 213447,
-            "name": "一般男女モニタリングAV"
-          }
-        ],
-        "maker": [
-          {
-            "id": 40003,
-            "name": "ディープス"
-          }
-        ],
-        "director": [
-          {
-            "id": 120109,
-            "name": "藍偏太",
-            "ruby": "らんへんた"
-          }
-        ],
-        "label": [
-          {
-            "id": 30,
-            "name": "DEEP’S"
           }
         ]
       }
