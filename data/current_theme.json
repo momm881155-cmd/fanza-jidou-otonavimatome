@@ -1,17 +1,12 @@
 {
-  "type": "combo",
-  "name": "素人×ナンパ×女子大生",
+  "type": "genre",
+  "name": "素人×不倫",
   "base_genre": "素人",
-  "theme_genres": [
-    "ナンパ",
-    "女子大生"
-  ],
-  "theme_genre": "ナンパ",
+  "theme_genre": "不倫",
   "required": [
     "素人",
-    "ナンパ",
-    "女子大生"
+    "不倫"
   ],
   "sort_key": "score",
-  "count_hint": 11
+  "count_hint": 7
 }
