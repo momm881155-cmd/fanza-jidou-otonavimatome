@@ -1,17 +1,12 @@
 {
-  "type": "combo",
-  "name": "素人×M女×投稿",
+  "type": "genre",
+  "name": "素人×ドキュメンタリー",
   "base_genre": "素人",
-  "theme_genres": [
-    "M女",
-    "投稿"
-  ],
-  "theme_genre": "M女",
+  "theme_genre": "ドキュメンタリー",
   "required": [
     "素人",
-    "M女",
-    "投稿"
+    "ドキュメンタリー"
   ],
   "sort_key": "score",
-  "count_hint": 8
+  "count_hint": 16
 }

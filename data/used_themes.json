@@ -2705,6 +2705,15 @@
       ],
       "count_hint": 8,
       "used_at": "2026-12-20"
+    },
+    {
+      "name": "素人×ドキュメンタリー",
+      "type": "genre",
+      "base_genre": "素人",
+      "theme_genre": "ドキュメンタリー",
+      "theme_genres": null,
+      "count_hint": 16,
+      "used_at": "2026-12-21"
     }
   ]
 }
