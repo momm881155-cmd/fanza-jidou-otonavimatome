@@ -2744,6 +2744,18 @@
       ],
       "count_hint": 10,
       "used_at": "2026-12-23"
+    },
+    {
+      "name": "素人×中出し×美少女",
+      "type": "combo",
+      "base_genre": "素人",
+      "theme_genre": "中出し",
+      "theme_genres": [
+        "中出し",
+        "美少女"
+      ],
+      "count_hint": 18,
+      "used_at": "2026-12-23"
     }
   ]
 }
