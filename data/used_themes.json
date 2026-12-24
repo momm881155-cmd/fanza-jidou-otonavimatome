@@ -2756,6 +2756,15 @@
       ],
       "count_hint": 18,
       "used_at": "2026-12-23"
+    },
+    {
+      "name": "素人×拘束",
+      "type": "genre",
+      "base_genre": "素人",
+      "theme_genre": "拘束",
+      "theme_genres": null,
+      "count_hint": 7,
+      "used_at": "2026-12-24"
     }
   ]
 }
