@@ -2774,6 +2774,15 @@
       "theme_genres": null,
       "count_hint": 14,
       "used_at": "2026-12-24"
+    },
+    {
+      "name": "素人×お姉さん",
+      "type": "genre",
+      "base_genre": "素人",
+      "theme_genre": "お姉さん",
+      "theme_genres": null,
+      "count_hint": 21,
+      "used_at": "2026-12-25"
     }
   ]
 }

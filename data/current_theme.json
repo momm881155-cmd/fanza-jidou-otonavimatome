@@ -1,12 +1,12 @@
 {
   "type": "genre",
-  "name": "素人×顔射",
+  "name": "素人×お姉さん",
   "base_genre": "素人",
-  "theme_genre": "顔射",
+  "theme_genre": "お姉さん",
   "required": [
     "素人",
-    "顔射"
+    "お姉さん"
   ],
   "sort_key": "score",
-  "count_hint": 14
+  "count_hint": 21
 }
