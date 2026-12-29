@@ -52,23 +52,6 @@
   },
   {
     "type": "combo",
-    "name": "素人×中出し×美少女",
-    "base_genre": "素人",
-    "theme_genres": [
-      "中出し",
-      "美少女"
-    ],
-    "theme_genre": "中出し",
-    "required": [
-      "素人",
-      "中出し",
-      "美少女"
-    ],
-    "sort_key": "score",
-    "count_hint": 19
-  },
-  {
-    "type": "combo",
     "name": "素人×中出し×ハメ撮り",
     "base_genre": "素人",
     "theme_genres": [
@@ -80,6 +63,23 @@
       "素人",
       "中出し",
       "ハメ撮り"
+    ],
+    "sort_key": "score",
+    "count_hint": 18
+  },
+  {
+    "type": "combo",
+    "name": "素人×中出し×美少女",
+    "base_genre": "素人",
+    "theme_genres": [
+      "中出し",
+      "美少女"
+    ],
+    "theme_genre": "中出し",
+    "required": [
+      "素人",
+      "中出し",
+      "美少女"
     ],
     "sort_key": "score",
     "count_hint": 18
@@ -783,23 +783,6 @@
   },
   {
     "type": "combo",
-    "name": "素人×中出し×鬼畜",
-    "base_genre": "素人",
-    "theme_genres": [
-      "中出し",
-      "鬼畜"
-    ],
-    "theme_genre": "中出し",
-    "required": [
-      "素人",
-      "中出し",
-      "鬼畜"
-    ],
-    "sort_key": "score",
-    "count_hint": 7
-  },
-  {
-    "type": "combo",
     "name": "素人×人妻・主婦×ハメ撮り",
     "base_genre": "素人",
     "theme_genres": [
@@ -978,7 +961,7 @@
       "中出し"
     ],
     "sort_key": "score",
-    "count_hint": 108
+    "count_hint": 107
   },
   {
     "type": "genre",
@@ -1014,7 +997,7 @@
       "美少女"
     ],
     "sort_key": "score",
-    "count_hint": 37
+    "count_hint": 36
   },
   {
     "type": "genre",
@@ -1090,24 +1073,24 @@
   },
   {
     "type": "genre",
-    "name": "素人×羞恥",
-    "base_genre": "素人",
-    "theme_genre": "羞恥",
-    "required": [
-      "素人",
-      "羞恥"
-    ],
-    "sort_key": "score",
-    "count_hint": 26
-  },
-  {
-    "type": "genre",
     "name": "素人×3P・4P",
     "base_genre": "素人",
     "theme_genre": "3P・4P",
     "required": [
       "素人",
       "3P・4P"
+    ],
+    "sort_key": "score",
+    "count_hint": 25
+  },
+  {
+    "type": "genre",
+    "name": "素人×羞恥",
+    "base_genre": "素人",
+    "theme_genre": "羞恥",
+    "required": [
+      "素人",
+      "羞恥"
     ],
     "sort_key": "score",
     "count_hint": 25
@@ -1402,18 +1385,6 @@
   },
   {
     "type": "genre",
-    "name": "素人×鬼畜",
-    "base_genre": "素人",
-    "theme_genre": "鬼畜",
-    "required": [
-      "素人",
-      "鬼畜"
-    ],
-    "sort_key": "score",
-    "count_hint": 8
-  },
-  {
-    "type": "genre",
     "name": "素人×アナルセックス（男の娘）",
     "base_genre": "素人",
     "theme_genre": "アナルセックス（男の娘）",
@@ -1516,6 +1487,18 @@
     "required": [
       "素人",
       "騎乗位"
+    ],
+    "sort_key": "score",
+    "count_hint": 7
+  },
+  {
+    "type": "genre",
+    "name": "素人×鬼畜",
+    "base_genre": "素人",
+    "theme_genre": "鬼畜",
+    "required": [
+      "素人",
+      "鬼畜"
     ],
     "sort_key": "score",
     "count_hint": 7

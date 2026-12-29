@@ -9795,33 +9795,33 @@
         "sp_flag": 1
       },
       "prices": {
-        "price": "1491~",
+        "price": "2130~",
         "list_price": "2130~",
         "deliveries": {
           "delivery": [
             {
               "type": "4k",
-              "price": "2296",
+              "price": "3280",
               "list_price": "3280"
             },
             {
               "type": "hd",
-              "price": "1855",
+              "price": "2650",
               "list_price": "2650"
             },
             {
               "type": "download",
-              "price": "1491",
+              "price": "2130",
               "list_price": "2130"
             },
             {
               "type": "iosdl",
-              "price": "1491",
+              "price": "2130",
               "list_price": "2130"
             },
             {
               "type": "androiddl",
-              "price": "1491",
+              "price": "2130",
               "list_price": "2130"
             }
           ]
@@ -9904,14 +9904,7 @@
             "name": "マジックミラー号 ハードボイルド"
           }
         ]
-      },
-      "campaign": [
-        {
-          "date_begin": "2026-12-23 00:10:00",
-          "date_end": "2026-12-29 23:59:59",
-          "title": "ブランドストア30％OFF"
-        }
-      ]
+      }
     }
   },
   {
@@ -10755,34 +10748,34 @@
         "sp_flag": 1
       },
       "prices": {
-        "price": "500~",
-        "list_price": "500~",
+        "price": "300~",
+        "list_price": "300~",
         "deliveries": {
           "delivery": [
             {
               "type": "hd",
-              "price": "1980",
-              "list_price": "1980"
+              "price": "1470",
+              "list_price": "1470"
             },
             {
               "type": "download",
-              "price": "1470",
-              "list_price": "1470"
+              "price": "1180",
+              "list_price": "1180"
             },
             {
               "type": "stream",
-              "price": "500",
-              "list_price": "500"
+              "price": "300",
+              "list_price": "300"
             },
             {
               "type": "iosdl",
-              "price": "1470",
-              "list_price": "1470"
+              "price": "1180",
+              "list_price": "1180"
             },
             {
               "type": "androiddl",
-              "price": "1470",
-              "list_price": "1470"
+              "price": "1180",
+              "list_price": "1180"
             }
           ]
         }
@@ -11356,28 +11349,28 @@
         "sp_flag": 1
       },
       "prices": {
-        "price": "1526~",
+        "price": "2180~",
         "list_price": "2180~",
         "deliveries": {
           "delivery": [
             {
               "type": "hd",
-              "price": "1890",
+              "price": "2700",
               "list_price": "2700"
             },
             {
               "type": "download",
-              "price": "1526",
+              "price": "2180",
               "list_price": "2180"
             },
             {
               "type": "iosdl",
-              "price": "1526",
+              "price": "2180",
               "list_price": "2180"
             },
             {
               "type": "androiddl",
-              "price": "1526",
+              "price": "2180",
               "list_price": "2180"
             }
           ]
@@ -11444,14 +11437,7 @@
             "name": "ザ・マジックミラー（MM号・MM便）"
           }
         ]
-      },
-      "campaign": [
-        {
-          "date_begin": "2026-12-23 00:10:00",
-          "date_end": "2026-12-29 23:59:59",
-          "title": "ブランドストア30％OFF"
-        }
-      ]
+      }
     }
   },
   {
@@ -11720,39 +11706,39 @@
         "sp_flag": 1
       },
       "prices": {
-        "price": "500~",
-        "list_price": "500~",
+        "price": "300~",
+        "list_price": "300~",
         "deliveries": {
           "delivery": [
             {
               "type": "4k",
-              "price": "2280",
-              "list_price": "2280"
+              "price": "1480",
+              "list_price": "1480"
             },
             {
               "type": "hd",
-              "price": "1780",
-              "list_price": "1780"
+              "price": "980",
+              "list_price": "980"
             },
             {
               "type": "download",
-              "price": "1270",
-              "list_price": "1270"
+              "price": "680",
+              "list_price": "680"
             },
             {
               "type": "stream",
-              "price": "500",
-              "list_price": "500"
+              "price": "300",
+              "list_price": "300"
             },
             {
               "type": "iosdl",
-              "price": "1270",
-              "list_price": "1270"
+              "price": "680",
+              "list_price": "680"
             },
             {
               "type": "androiddl",
-              "price": "1270",
-              "list_price": "1270"
+              "price": "680",
+              "list_price": "680"
             }
           ]
         }
@@ -11907,38 +11893,38 @@
         "sp_flag": 1
       },
       "prices": {
-        "price": "210~",
+        "price": "300~",
         "list_price": "300~",
         "deliveries": {
           "delivery": [
             {
               "type": "4k",
-              "price": "1225",
+              "price": "1750",
               "list_price": "1750"
             },
             {
               "type": "hd",
-              "price": "854",
+              "price": "1220",
               "list_price": "1220"
             },
             {
               "type": "download",
-              "price": "651",
+              "price": "930",
               "list_price": "930"
             },
             {
               "type": "stream",
-              "price": "210",
+              "price": "300",
               "list_price": "300"
             },
             {
               "type": "iosdl",
-              "price": "651",
+              "price": "930",
               "list_price": "930"
             },
             {
               "type": "androiddl",
-              "price": "651",
+              "price": "930",
               "list_price": "930"
             }
           ]
@@ -12021,14 +12007,7 @@
             "name": "マジックミラー号 ハードボイルド"
           }
         ]
-      },
-      "campaign": [
-        {
-          "date_begin": "2026-12-23 00:10:00",
-          "date_end": "2026-12-29 23:59:59",
-          "title": "ブランドストア30％OFF"
-        }
-      ]
+      }
     }
   },
   {
@@ -12639,28 +12618,28 @@
         "sp_flag": 1
       },
       "prices": {
-        "price": "476~",
+        "price": "680~",
         "list_price": "680~",
         "deliveries": {
           "delivery": [
             {
               "type": "hd",
-              "price": "686",
+              "price": "980",
               "list_price": "980"
             },
             {
               "type": "download",
-              "price": "476",
+              "price": "680",
               "list_price": "680"
             },
             {
               "type": "iosdl",
-              "price": "476",
+              "price": "680",
               "list_price": "680"
             },
             {
               "type": "androiddl",
-              "price": "476",
+              "price": "680",
               "list_price": "680"
             }
           ]
@@ -12710,14 +12689,7 @@
             "name": "こすパコハメ撮りおじさん"
           }
         ]
-      },
-      "campaign": [
-        {
-          "date_begin": "2026-12-23 00:10:00",
-          "date_end": "2026-12-29 23:59:59",
-          "title": "ブランドストア30％OFF"
-        }
-      ]
+      }
     }
   },
   {
@@ -13694,23 +13666,23 @@
         }
       },
       "prices": {
-        "price": "896~",
+        "price": "1280~",
         "list_price": "1280~",
         "deliveries": {
           "delivery": [
             {
               "type": "8k",
-              "price": "1246",
+              "price": "1780",
               "list_price": "1780"
             },
             {
               "type": "hd",
-              "price": "1036",
+              "price": "1480",
               "list_price": "1480"
             },
             {
               "type": "download",
-              "price": "896",
+              "price": "1280",
               "list_price": "1280"
             }
           ]
@@ -13804,14 +13776,7 @@
             "name": "Marrion Group VR"
           }
         ]
-      },
-      "campaign": [
-        {
-          "date_begin": "2026-12-23 00:10:00",
-          "date_end": "2026-12-29 23:59:59",
-          "title": "ブランドストア30％OFF"
-        }
-      ]
+      }
     }
   },
   {
@@ -14985,33 +14950,33 @@
         "sp_flag": 1
       },
       "prices": {
-        "price": "210~",
+        "price": "300~",
         "list_price": "300~",
         "deliveries": {
           "delivery": [
             {
               "type": "hd",
-              "price": "686",
+              "price": "980",
               "list_price": "980"
             },
             {
               "type": "download",
-              "price": "413",
+              "price": "590",
               "list_price": "590"
             },
             {
               "type": "stream",
-              "price": "210",
+              "price": "300",
               "list_price": "300"
             },
             {
               "type": "iosdl",
-              "price": "413",
+              "price": "590",
               "list_price": "590"
             },
             {
               "type": "androiddl",
-              "price": "413",
+              "price": "590",
               "list_price": "590"
             }
           ]
@@ -15057,14 +15022,7 @@
             "name": "プリモ"
           }
         ]
-      },
-      "campaign": [
-        {
-          "date_begin": "2026-12-23 00:10:00",
-          "date_end": "2026-12-29 23:59:59",
-          "title": "ブランドストア30％OFF"
-        }
-      ]
+      }
     }
   },
   {
@@ -15245,8 +15203,8 @@
       },
       "campaign": [
         {
-          "date_begin": "2026-12-23 00:10:00",
-          "date_end": "2026-12-29 23:59:59",
+          "date_begin": "2026-12-30 00:10:00",
+          "date_end": "2027-01-05 23:59:59",
           "title": "ブランドストア30％OFF"
         }
       ]
@@ -15322,33 +15280,33 @@
         "sp_flag": 1
       },
       "prices": {
-        "price": "350~",
+        "price": "500~",
         "list_price": "500~",
         "deliveries": {
           "delivery": [
             {
               "type": "download",
-              "price": "890",
+              "price": "1270",
               "list_price": "1270"
             },
             {
               "type": "stream",
-              "price": "350",
+              "price": "500",
               "list_price": "500"
             },
             {
               "type": "hd",
-              "price": "1246",
+              "price": "1780",
               "list_price": "1780"
             },
             {
               "type": "iosdl",
-              "price": "890",
+              "price": "1270",
               "list_price": "1270"
             },
             {
               "type": "androiddl",
-              "price": "890",
+              "price": "1270",
               "list_price": "1270"
             }
           ]
@@ -15411,14 +15369,7 @@
             "name": "DEEP’S"
           }
         ]
-      },
-      "campaign": [
-        {
-          "date_begin": "2026-12-23 00:10:00",
-          "date_end": "2026-12-29 23:59:59",
-          "title": "ブランドストア30％OFF"
-        }
-      ]
+      }
     }
   },
   {
@@ -15894,33 +15845,33 @@
         "sp_flag": 1
       },
       "prices": {
-        "price": "210~",
+        "price": "300~",
         "list_price": "300~",
         "deliveries": {
           "delivery": [
             {
               "type": "hd",
-              "price": "686",
+              "price": "980",
               "list_price": "980"
             },
             {
               "type": "download",
-              "price": "413",
+              "price": "590",
               "list_price": "590"
             },
             {
               "type": "stream",
-              "price": "210",
+              "price": "300",
               "list_price": "300"
             },
             {
               "type": "iosdl",
-              "price": "413",
+              "price": "590",
               "list_price": "590"
             },
             {
               "type": "androiddl",
-              "price": "413",
+              "price": "590",
               "list_price": "590"
             }
           ]
@@ -15991,14 +15942,7 @@
             "name": "ナンパーズ"
           }
         ]
-      },
-      "campaign": [
-        {
-          "date_begin": "2026-12-23 00:10:00",
-          "date_end": "2026-12-29 23:59:59",
-          "title": "ブランドストア30％OFF"
-        }
-      ]
+      }
     }
   },
   {
@@ -16087,38 +16031,38 @@
         "sp_flag": 1
       },
       "prices": {
-        "price": "210~",
+        "price": "300~",
         "list_price": "300~",
         "deliveries": {
           "delivery": [
             {
               "type": "4k",
-              "price": "1015",
+              "price": "1450",
               "list_price": "1450"
             },
             {
               "type": "hd",
-              "price": "665",
+              "price": "950",
               "list_price": "950"
             },
             {
               "type": "download",
-              "price": "405",
+              "price": "580",
               "list_price": "580"
             },
             {
               "type": "stream",
-              "price": "210",
+              "price": "300",
               "list_price": "300"
             },
             {
               "type": "iosdl",
-              "price": "405",
+              "price": "580",
               "list_price": "580"
             },
             {
               "type": "androiddl",
-              "price": "405",
+              "price": "580",
               "list_price": "580"
             }
           ]
@@ -16174,14 +16118,7 @@
             "name": "赤面女子"
           }
         ]
-      },
-      "campaign": [
-        {
-          "date_begin": "2026-12-23 00:10:00",
-          "date_end": "2026-12-29 23:59:59",
-          "title": "ブランドストア30％OFF"
-        }
-      ]
+      }
     }
   },
   {
@@ -16460,28 +16397,28 @@
         "sp_flag": 1
       },
       "prices": {
-        "price": "1386~",
+        "price": "1980~",
         "list_price": "1980~",
         "deliveries": {
           "delivery": [
             {
               "type": "hd",
-              "price": "1736",
+              "price": "2480",
               "list_price": "2480"
             },
             {
               "type": "download",
-              "price": "1386",
+              "price": "1980",
               "list_price": "1980"
             },
             {
               "type": "iosdl",
-              "price": "1386",
+              "price": "1980",
               "list_price": "1980"
             },
             {
               "type": "androiddl",
-              "price": "1386",
+              "price": "1980",
               "list_price": "1980"
             }
           ]
@@ -16544,14 +16481,7 @@
             "name": "LadyHunter（桃太郎映像出版）"
           }
         ]
-      },
-      "campaign": [
-        {
-          "date_begin": "2026-12-23 00:10:00",
-          "date_end": "2026-12-29 23:59:59",
-          "title": "ブランドストア30％OFF"
-        }
-      ]
+      }
     }
   },
   {
@@ -16839,38 +16769,38 @@
         "sp_flag": 1
       },
       "prices": {
-        "price": "210~",
+        "price": "300~",
         "list_price": "300~",
         "deliveries": {
           "delivery": [
             {
               "type": "4k",
-              "price": "1330",
+              "price": "1900",
               "list_price": "1900"
             },
             {
               "type": "hd",
-              "price": "840",
+              "price": "1200",
               "list_price": "1200"
             },
             {
               "type": "download",
-              "price": "546",
+              "price": "780",
               "list_price": "780"
             },
             {
               "type": "stream",
-              "price": "210",
+              "price": "300",
               "list_price": "300"
             },
             {
               "type": "iosdl",
-              "price": "546",
+              "price": "780",
               "list_price": "780"
             },
             {
               "type": "androiddl",
-              "price": "546",
+              "price": "780",
               "list_price": "780"
             }
           ]
@@ -16916,14 +16846,7 @@
             "name": "ハラスメント"
           }
         ]
-      },
-      "campaign": [
-        {
-          "date_begin": "2026-12-23 00:10:00",
-          "date_end": "2026-12-29 23:59:59",
-          "title": "ブランドストア30％OFF"
-        }
-      ]
+      }
     }
   },
   {
@@ -17189,38 +17112,38 @@
         "sp_flag": 1
       },
       "prices": {
-        "price": "1344~",
+        "price": "1920~",
         "list_price": "1920~",
         "deliveries": {
           "delivery": [
             {
               "type": "4k",
-              "price": "2205",
+              "price": "3150",
               "list_price": "3150"
             },
             {
               "type": "hd",
-              "price": "1855",
+              "price": "2650",
               "list_price": "2650"
             },
             {
               "type": "download",
-              "price": "1470",
+              "price": "2100",
               "list_price": "2100"
             },
             {
               "type": "stream",
-              "price": "1344",
+              "price": "1920",
               "list_price": "1920"
             },
             {
               "type": "iosdl",
-              "price": "1470",
+              "price": "2100",
               "list_price": "2100"
             },
             {
               "type": "androiddl",
-              "price": "1470",
+              "price": "2100",
               "list_price": "2100"
             }
           ]
@@ -17350,14 +17273,7 @@
             "name": "MEGATORA MAX DREAM"
           }
         ]
-      },
-      "campaign": [
-        {
-          "date_begin": "2026-12-23 00:10:00",
-          "date_end": "2026-12-29 23:59:59",
-          "title": "ブランドストア30％OFF"
-        }
-      ]
+      }
     }
   },
   {
@@ -17602,28 +17518,28 @@
         "sp_flag": 1
       },
       "prices": {
-        "price": "1526~",
+        "price": "2180~",
         "list_price": "2180~",
         "deliveries": {
           "delivery": [
             {
               "type": "download",
-              "price": "1526",
+              "price": "2180",
               "list_price": "2180"
             },
             {
               "type": "hd",
-              "price": "1890",
+              "price": "2700",
               "list_price": "2700"
             },
             {
               "type": "iosdl",
-              "price": "1526",
+              "price": "2180",
               "list_price": "2180"
             },
             {
               "type": "androiddl",
-              "price": "1526",
+              "price": "2180",
               "list_price": "2180"
             }
           ]
@@ -17686,14 +17602,7 @@
             "name": "ザ・マジックミラー（MM号・MM便）"
           }
         ]
-      },
-      "campaign": [
-        {
-          "date_begin": "2026-12-23 00:10:00",
-          "date_end": "2026-12-29 23:59:59",
-          "title": "ブランドストア30％OFF"
-        }
-      ]
+      }
     }
   },
   {
@@ -18115,33 +18024,33 @@
         "sp_flag": 1
       },
       "prices": {
-        "price": "210~",
+        "price": "300~",
         "list_price": "300~",
         "deliveries": {
           "delivery": [
             {
               "type": "hd",
-              "price": "546",
+              "price": "780",
               "list_price": "780"
             },
             {
               "type": "download",
-              "price": "336",
+              "price": "480",
               "list_price": "480"
             },
             {
               "type": "stream",
-              "price": "210",
+              "price": "300",
               "list_price": "300"
             },
             {
               "type": "iosdl",
-              "price": "336",
+              "price": "480",
               "list_price": "480"
             },
             {
               "type": "androiddl",
-              "price": "336",
+              "price": "480",
               "list_price": "480"
             }
           ]
@@ -18213,14 +18122,7 @@
             "name": "超時空夢幻カメコ"
           }
         ]
-      },
-      "campaign": [
-        {
-          "date_begin": "2026-12-23 00:10:00",
-          "date_end": "2026-12-29 23:59:59",
-          "title": "ブランドストア30％OFF"
-        }
-      ]
+      }
     }
   },
   {
@@ -18418,8 +18320,8 @@
       },
       "campaign": [
         {
-          "date_begin": "2026-12-23 00:10:00",
-          "date_end": "2026-12-29 23:59:59",
+          "date_begin": "2026-12-30 00:10:00",
+          "date_end": "2027-01-05 23:59:59",
           "title": "ブランドストア30％OFF"
         }
       ]
@@ -18870,33 +18772,33 @@
         "sp_flag": 1
       },
       "prices": {
-        "price": "990~",
+        "price": "693~",
         "list_price": "990~",
         "deliveries": {
           "delivery": [
             {
               "type": "hd",
-              "price": "2450",
+              "price": "1715",
               "list_price": "2450"
             },
             {
               "type": "download",
-              "price": "1980",
+              "price": "1386",
               "list_price": "1980"
             },
             {
               "type": "stream",
-              "price": "990",
+              "price": "693",
               "list_price": "990"
             },
             {
               "type": "iosdl",
-              "price": "1980",
+              "price": "1386",
               "list_price": "1980"
             },
             {
               "type": "androiddl",
-              "price": "1980",
+              "price": "1386",
               "list_price": "1980"
             }
           ]
@@ -18969,7 +18871,14 @@
             "name": "赤面女子"
           }
         ]
-      }
+      },
+      "campaign": [
+        {
+          "date_begin": "2026-12-30 00:10:00",
+          "date_end": "2027-01-05 23:59:59",
+          "title": "ブランドストア30％OFF"
+        }
+      ]
     }
   },
   {
@@ -19825,33 +19734,33 @@
         "sp_flag": 1
       },
       "prices": {
-        "price": "350~",
+        "price": "500~",
         "list_price": "500~",
         "deliveries": {
           "delivery": [
             {
               "type": "hd",
-              "price": "1246",
+              "price": "1780",
               "list_price": "1780"
             },
             {
               "type": "download",
-              "price": "890",
+              "price": "1270",
               "list_price": "1270"
             },
             {
               "type": "stream",
-              "price": "350",
+              "price": "500",
               "list_price": "500"
             },
             {
               "type": "iosdl",
-              "price": "890",
+              "price": "1270",
               "list_price": "1270"
             },
             {
               "type": "androiddl",
-              "price": "890",
+              "price": "1270",
               "list_price": "1270"
             }
           ]
@@ -19904,14 +19813,7 @@
             "name": "----"
           }
         ]
-      },
-      "campaign": [
-        {
-          "date_begin": "2026-12-23 00:10:00",
-          "date_end": "2026-12-29 23:59:59",
-          "title": "ブランドストア30％OFF"
-        }
-      ]
+      }
     }
   },
   {
@@ -20000,38 +19902,38 @@
         "sp_flag": 1
       },
       "prices": {
-        "price": "350~",
+        "price": "500~",
         "list_price": "500~",
         "deliveries": {
           "delivery": [
             {
               "type": "4k",
-              "price": "1680",
+              "price": "2400",
               "list_price": "2400"
             },
             {
               "type": "hd",
-              "price": "1211",
+              "price": "1730",
               "list_price": "1730"
             },
             {
               "type": "download",
-              "price": "854",
+              "price": "1220",
               "list_price": "1220"
             },
             {
               "type": "stream",
-              "price": "350",
+              "price": "500",
               "list_price": "500"
             },
             {
               "type": "iosdl",
-              "price": "854",
+              "price": "1220",
               "list_price": "1220"
             },
             {
               "type": "androiddl",
-              "price": "854",
+              "price": "1220",
               "list_price": "1220"
             }
           ]
@@ -20114,14 +20016,7 @@
             "name": "マジックミラー号 ハードボイルド"
           }
         ]
-      },
-      "campaign": [
-        {
-          "date_begin": "2026-12-23 00:10:00",
-          "date_end": "2026-12-29 23:59:59",
-          "title": "ブランドストア30％OFF"
-        }
-      ]
+      }
     }
   },
   {
@@ -20210,38 +20105,38 @@
         "sp_flag": 1
       },
       "prices": {
-        "price": "210~",
+        "price": "300~",
         "list_price": "300~",
         "deliveries": {
           "delivery": [
             {
               "type": "4k",
-              "price": "1386",
+              "price": "1980",
               "list_price": "1980"
             },
             {
               "type": "hd",
-              "price": "896",
+              "price": "1280",
               "list_price": "1280"
             },
             {
               "type": "download",
-              "price": "686",
+              "price": "980",
               "list_price": "980"
             },
             {
               "type": "stream",
-              "price": "210",
+              "price": "300",
               "list_price": "300"
             },
             {
               "type": "iosdl",
-              "price": "686",
+              "price": "980",
               "list_price": "980"
             },
             {
               "type": "androiddl",
-              "price": "686",
+              "price": "980",
               "list_price": "980"
             }
           ]
@@ -20312,14 +20207,7 @@
             "name": "COSMOSPICTURES（ソフト・オン・デマンド）"
           }
         ]
-      },
-      "campaign": [
-        {
-          "date_begin": "2026-12-23 00:10:00",
-          "date_end": "2026-12-29 23:59:59",
-          "title": "ブランドストア30％OFF"
-        }
-      ]
+      }
     }
   },
   {
@@ -20408,38 +20296,38 @@
         "sp_flag": 1
       },
       "prices": {
-        "price": "280~",
+        "price": "400~",
         "list_price": "400~",
         "deliveries": {
           "delivery": [
             {
               "type": "4k",
-              "price": "952",
+              "price": "1360",
               "list_price": "1360"
             },
             {
               "type": "hd",
-              "price": "686",
+              "price": "980",
               "list_price": "980"
             },
             {
               "type": "download",
-              "price": "553",
+              "price": "790",
               "list_price": "790"
             },
             {
               "type": "stream",
-              "price": "280",
+              "price": "400",
               "list_price": "400"
             },
             {
               "type": "iosdl",
-              "price": "553",
+              "price": "790",
               "list_price": "790"
             },
             {
               "type": "androiddl",
-              "price": "553",
+              "price": "790",
               "list_price": "790"
             }
           ]
@@ -20506,14 +20394,7 @@
             "name": "素人参加バラエティー"
           }
         ]
-      },
-      "campaign": [
-        {
-          "date_begin": "2026-12-23 00:10:00",
-          "date_end": "2026-12-29 23:59:59",
-          "title": "ブランドストア30％OFF"
-        }
-      ]
+      }
     }
   },
   {
@@ -20904,33 +20785,33 @@
         "sp_flag": 1
       },
       "prices": {
-        "price": "210~",
+        "price": "300~",
         "list_price": "300~",
         "deliveries": {
           "delivery": [
             {
               "type": "hd",
-              "price": "826",
+              "price": "1180",
               "list_price": "1180"
             },
             {
               "type": "download",
-              "price": "546",
+              "price": "780",
               "list_price": "780"
             },
             {
               "type": "stream",
-              "price": "210",
+              "price": "300",
               "list_price": "300"
             },
             {
               "type": "iosdl",
-              "price": "546",
+              "price": "780",
               "list_price": "780"
             },
             {
               "type": "androiddl",
-              "price": "546",
+              "price": "780",
               "list_price": "780"
             }
           ]
@@ -21004,14 +20885,7 @@
             "name": "E-BODY"
           }
         ]
-      },
-      "campaign": [
-        {
-          "date_begin": "2026-12-29 00:00:00",
-          "date_end": "2026-12-29 23:59:59",
-          "title": "日替わりセール☆"
-        }
-      ]
+      }
     }
   },
   {
@@ -21198,8 +21072,8 @@
       },
       "campaign": [
         {
-          "date_begin": "2026-12-23 00:10:00",
-          "date_end": "2026-12-29 23:59:59",
+          "date_begin": "2026-12-30 00:10:00",
+          "date_end": "2027-01-05 23:59:59",
           "title": "ブランドストア30％OFF"
         }
       ]
@@ -21291,38 +21165,38 @@
         "sp_flag": 1
       },
       "prices": {
-        "price": "350~",
+        "price": "500~",
         "list_price": "500~",
         "deliveries": {
           "delivery": [
             {
               "type": "4k",
-              "price": "1680",
+              "price": "2400",
               "list_price": "2400"
             },
             {
               "type": "hd",
-              "price": "1211",
+              "price": "1730",
               "list_price": "1730"
             },
             {
               "type": "download",
-              "price": "854",
+              "price": "1220",
               "list_price": "1220"
             },
             {
               "type": "stream",
-              "price": "350",
+              "price": "500",
               "list_price": "500"
             },
             {
               "type": "iosdl",
-              "price": "854",
+              "price": "1220",
               "list_price": "1220"
             },
             {
               "type": "androiddl",
-              "price": "854",
+              "price": "1220",
               "list_price": "1220"
             }
           ]
@@ -21405,14 +21279,7 @@
             "name": "マジックミラー号 ハードボイルド"
           }
         ]
-      },
-      "campaign": [
-        {
-          "date_begin": "2026-12-23 00:10:00",
-          "date_end": "2026-12-29 23:59:59",
-          "title": "ブランドストア30％OFF"
-        }
-      ]
+      }
     }
   },
   {
@@ -21987,33 +21854,33 @@
         "sp_flag": 1
       },
       "prices": {
-        "price": "210~",
+        "price": "300~",
         "list_price": "300~",
         "deliveries": {
           "delivery": [
             {
               "type": "hd",
-              "price": "686",
+              "price": "980",
               "list_price": "980"
             },
             {
               "type": "download",
-              "price": "413",
+              "price": "590",
               "list_price": "590"
             },
             {
               "type": "stream",
-              "price": "210",
+              "price": "300",
               "list_price": "300"
             },
             {
               "type": "iosdl",
-              "price": "413",
+              "price": "590",
               "list_price": "590"
             },
             {
               "type": "androiddl",
-              "price": "413",
+              "price": "590",
               "list_price": "590"
             }
           ]
@@ -22059,14 +21926,7 @@
             "name": "初声 ウブごえ"
           }
         ]
-      },
-      "campaign": [
-        {
-          "date_begin": "2026-12-23 00:10:00",
-          "date_end": "2026-12-29 23:59:59",
-          "title": "ブランドストア30％OFF"
-        }
-      ]
+      }
     }
   },
   {
@@ -22135,33 +21995,33 @@
         "sp_flag": 1
       },
       "prices": {
-        "price": "210~",
+        "price": "300~",
         "list_price": "300~",
         "deliveries": {
           "delivery": [
             {
               "type": "hd",
-              "price": "686",
+              "price": "980",
               "list_price": "980"
             },
             {
               "type": "download",
-              "price": "476",
+              "price": "680",
               "list_price": "680"
             },
             {
               "type": "stream",
-              "price": "210",
+              "price": "300",
               "list_price": "300"
             },
             {
               "type": "iosdl",
-              "price": "476",
+              "price": "680",
               "list_price": "680"
             },
             {
               "type": "androiddl",
-              "price": "476",
+              "price": "680",
               "list_price": "680"
             }
           ]
@@ -22229,14 +22089,7 @@
             "name": "E-BODY"
           }
         ]
-      },
-      "campaign": [
-        {
-          "date_begin": "2026-12-29 00:00:00",
-          "date_end": "2026-12-29 23:59:59",
-          "title": "日替わりセール☆"
-        }
-      ]
+      }
     }
   },
   {
@@ -22663,39 +22516,39 @@
         "sp_flag": 1
       },
       "prices": {
-        "price": "500~",
-        "list_price": "500~",
+        "price": "300~",
+        "list_price": "300~",
         "deliveries": {
           "delivery": [
             {
               "type": "4k",
-              "price": "2280",
-              "list_price": "2280"
+              "price": "1480",
+              "list_price": "1480"
             },
             {
               "type": "hd",
-              "price": "1780",
-              "list_price": "1780"
+              "price": "980",
+              "list_price": "980"
             },
             {
               "type": "download",
-              "price": "1270",
-              "list_price": "1270"
+              "price": "680",
+              "list_price": "680"
             },
             {
               "type": "stream",
-              "price": "500",
-              "list_price": "500"
+              "price": "300",
+              "list_price": "300"
             },
             {
               "type": "iosdl",
-              "price": "1270",
-              "list_price": "1270"
+              "price": "680",
+              "list_price": "680"
             },
             {
               "type": "androiddl",
-              "price": "1270",
-              "list_price": "1270"
+              "price": "680",
+              "list_price": "680"
             }
           ]
         }
@@ -22846,38 +22699,38 @@
         "sp_flag": 1
       },
       "prices": {
-        "price": "990~",
+        "price": "693~",
         "list_price": "990~",
         "deliveries": {
           "delivery": [
             {
               "type": "4k",
-              "price": "2950",
+              "price": "2065",
               "list_price": "2950"
             },
             {
               "type": "hd",
-              "price": "2450",
+              "price": "1715",
               "list_price": "2450"
             },
             {
               "type": "download",
-              "price": "1980",
+              "price": "1386",
               "list_price": "1980"
             },
             {
               "type": "stream",
-              "price": "990",
+              "price": "693",
               "list_price": "990"
             },
             {
               "type": "iosdl",
-              "price": "1980",
+              "price": "1386",
               "list_price": "1980"
             },
             {
               "type": "androiddl",
-              "price": "1980",
+              "price": "1386",
               "list_price": "1980"
             }
           ]
@@ -22944,7 +22797,14 @@
             "name": "赤面女子"
           }
         ]
-      }
+      },
+      "campaign": [
+        {
+          "date_begin": "2026-12-30 00:10:00",
+          "date_end": "2027-01-05 23:59:59",
+          "title": "ブランドストア30％OFF"
+        }
+      ]
     }
   },
   {
@@ -23347,34 +23207,34 @@
         }
       },
       "prices": {
-        "price": "500~",
-        "list_price": "500~",
+        "price": "300~",
+        "list_price": "300~",
         "deliveries": {
           "delivery": [
             {
               "type": "download",
-              "price": "1270",
-              "list_price": "1270"
+              "price": "980",
+              "list_price": "980"
             },
             {
               "type": "stream",
-              "price": "500",
-              "list_price": "500"
+              "price": "300",
+              "list_price": "300"
             },
             {
               "type": "hd",
-              "price": "1780",
-              "list_price": "1780"
+              "price": "1270",
+              "list_price": "1270"
             },
             {
               "type": "iosdl",
-              "price": "1270",
-              "list_price": "1270"
+              "price": "980",
+              "list_price": "980"
             },
             {
               "type": "androiddl",
-              "price": "1270",
-              "list_price": "1270"
+              "price": "980",
+              "list_price": "980"
             }
           ]
         }
@@ -23821,23 +23681,23 @@
         }
       },
       "prices": {
-        "price": "896~",
+        "price": "1280~",
         "list_price": "1280~",
         "deliveries": {
           "delivery": [
             {
               "type": "8k",
-              "price": "1246",
+              "price": "1780",
               "list_price": "1780"
             },
             {
               "type": "hd",
-              "price": "1036",
+              "price": "1480",
               "list_price": "1480"
             },
             {
               "type": "download",
-              "price": "896",
+              "price": "1280",
               "list_price": "1280"
             }
           ]
@@ -23927,14 +23787,7 @@
             "name": "Marrion Group VR"
           }
         ]
-      },
-      "campaign": [
-        {
-          "date_begin": "2026-12-23 00:10:00",
-          "date_end": "2026-12-29 23:59:59",
-          "title": "ブランドストア30％OFF"
-        }
-      ]
+      }
     }
   },
   {
@@ -24021,8 +23874,8 @@
           "delivery": [
             {
               "type": "download",
-              "price": "980",
-              "list_price": "980"
+              "price": "680",
+              "list_price": "680"
             },
             {
               "type": "stream",
@@ -24031,18 +23884,18 @@
             },
             {
               "type": "hd",
-              "price": "1480",
-              "list_price": "1480"
+              "price": "980",
+              "list_price": "980"
             },
             {
               "type": "iosdl",
-              "price": "980",
-              "list_price": "980"
+              "price": "680",
+              "list_price": "680"
             },
             {
               "type": "androiddl",
-              "price": "980",
-              "list_price": "980"
+              "price": "680",
+              "list_price": "680"
             }
           ]
         }
@@ -24182,39 +24035,39 @@
         "sp_flag": 1
       },
       "prices": {
-        "price": "500~",
-        "list_price": "500~",
+        "price": "300~",
+        "list_price": "300~",
         "deliveries": {
           "delivery": [
             {
               "type": "4k",
-              "price": "2280",
-              "list_price": "2280"
+              "price": "1770",
+              "list_price": "1770"
             },
             {
               "type": "hd",
-              "price": "1780",
-              "list_price": "1780"
+              "price": "1270",
+              "list_price": "1270"
             },
             {
               "type": "download",
-              "price": "1270",
-              "list_price": "1270"
+              "price": "980",
+              "list_price": "980"
             },
             {
               "type": "stream",
-              "price": "500",
-              "list_price": "500"
+              "price": "300",
+              "list_price": "300"
             },
             {
               "type": "iosdl",
-              "price": "1270",
-              "list_price": "1270"
+              "price": "980",
+              "list_price": "980"
             },
             {
               "type": "androiddl",
-              "price": "1270",
-              "list_price": "1270"
+              "price": "980",
+              "list_price": "980"
             }
           ]
         }
@@ -24538,34 +24391,34 @@
         "sp_flag": 1
       },
       "prices": {
-        "price": "500~",
-        "list_price": "500~",
+        "price": "300~",
+        "list_price": "300~",
         "deliveries": {
           "delivery": [
             {
               "type": "hd",
-              "price": "1450",
-              "list_price": "1450"
+              "price": "950",
+              "list_price": "950"
             },
             {
               "type": "download",
-              "price": "980",
-              "list_price": "980"
+              "price": "580",
+              "list_price": "580"
             },
             {
               "type": "stream",
-              "price": "500",
-              "list_price": "500"
+              "price": "300",
+              "list_price": "300"
             },
             {
               "type": "iosdl",
-              "price": "980",
-              "list_price": "980"
+              "price": "580",
+              "list_price": "580"
             },
             {
               "type": "androiddl",
-              "price": "980",
-              "list_price": "980"
+              "price": "580",
+              "list_price": "580"
             }
           ]
         }
@@ -24690,33 +24543,33 @@
         "sp_flag": 1
       },
       "prices": {
-        "price": "224~",
+        "price": "320~",
         "list_price": "320~",
         "deliveries": {
           "delivery": [
             {
               "type": "hd",
-              "price": "735",
+              "price": "1050",
               "list_price": "1050"
             },
             {
               "type": "download",
-              "price": "595",
+              "price": "850",
               "list_price": "850"
             },
             {
               "type": "stream",
-              "price": "224",
+              "price": "320",
               "list_price": "320"
             },
             {
               "type": "iosdl",
-              "price": "595",
+              "price": "850",
               "list_price": "850"
             },
             {
               "type": "androiddl",
-              "price": "595",
+              "price": "850",
               "list_price": "850"
             }
           ]
@@ -24794,14 +24647,7 @@
             "name": "MEGATORA DREAM"
           }
         ]
-      },
-      "campaign": [
-        {
-          "date_begin": "2026-12-23 00:10:00",
-          "date_end": "2026-12-29 23:59:59",
-          "title": "ブランドストア30％OFF"
-        }
-      ]
+      }
     }
   },
   {
@@ -25033,28 +24879,28 @@
         "sp_flag": 1
       },
       "prices": {
-        "price": "1526~",
+        "price": "2180~",
         "list_price": "2180~",
         "deliveries": {
           "delivery": [
             {
               "type": "hd",
-              "price": "1890",
+              "price": "2700",
               "list_price": "2700"
             },
             {
               "type": "download",
-              "price": "1526",
+              "price": "2180",
               "list_price": "2180"
             },
             {
               "type": "iosdl",
-              "price": "1526",
+              "price": "2180",
               "list_price": "2180"
             },
             {
               "type": "androiddl",
-              "price": "1526",
+              "price": "2180",
               "list_price": "2180"
             }
           ]
@@ -25114,14 +24960,7 @@
             "name": "DEEP’S"
           }
         ]
-      },
-      "campaign": [
-        {
-          "date_begin": "2026-12-23 00:10:00",
-          "date_end": "2026-12-29 23:59:59",
-          "title": "ブランドストア30％OFF"
-        }
-      ]
+      }
     }
   },
   {
@@ -25732,34 +25571,34 @@
         "sp_flag": 1
       },
       "prices": {
-        "price": "500~",
-        "list_price": "500~",
+        "price": "300~",
+        "list_price": "300~",
         "deliveries": {
           "delivery": [
             {
               "type": "hd",
-              "price": "1480",
-              "list_price": "1480"
+              "price": "980",
+              "list_price": "980"
             },
             {
               "type": "download",
-              "price": "980",
-              "list_price": "980"
+              "price": "590",
+              "list_price": "590"
             },
             {
               "type": "stream",
-              "price": "500",
-              "list_price": "500"
+              "price": "300",
+              "list_price": "300"
             },
             {
               "type": "iosdl",
-              "price": "980",
-              "list_price": "980"
+              "price": "590",
+              "list_price": "590"
             },
             {
               "type": "androiddl",
-              "price": "980",
-              "list_price": "980"
+              "price": "590",
+              "list_price": "590"
             }
           ]
         }
@@ -26075,34 +25914,34 @@
         "sp_flag": 1
       },
       "prices": {
-        "price": "500~",
-        "list_price": "500~",
+        "price": "300~",
+        "list_price": "300~",
         "deliveries": {
           "delivery": [
             {
               "type": "hd",
-              "price": "1450",
-              "list_price": "1450"
+              "price": "950",
+              "list_price": "950"
             },
             {
               "type": "download",
-              "price": "980",
-              "list_price": "980"
+              "price": "580",
+              "list_price": "580"
             },
             {
               "type": "stream",
-              "price": "500",
-              "list_price": "500"
+              "price": "300",
+              "list_price": "300"
             },
             {
               "type": "iosdl",
-              "price": "980",
-              "list_price": "980"
+              "price": "580",
+              "list_price": "580"
             },
             {
               "type": "androiddl",
-              "price": "980",
-              "list_price": "980"
+              "price": "580",
+              "list_price": "580"
             }
           ]
         }
@@ -26222,28 +26061,28 @@
         "sp_flag": 1
       },
       "prices": {
-        "price": "2180~",
+        "price": "1526~",
         "list_price": "2180~",
         "deliveries": {
           "delivery": [
             {
               "type": "hd",
-              "price": "2700",
+              "price": "1890",
               "list_price": "2700"
             },
             {
               "type": "download",
-              "price": "2180",
+              "price": "1526",
               "list_price": "2180"
             },
             {
               "type": "iosdl",
-              "price": "2180",
+              "price": "1526",
               "list_price": "2180"
             },
             {
               "type": "androiddl",
-              "price": "2180",
+              "price": "1526",
               "list_price": "2180"
             }
           ]
@@ -26306,7 +26145,14 @@
             "name": "ザ・マジックミラー（MM号・MM便）"
           }
         ]
-      }
+      },
+      "campaign": [
+        {
+          "date_begin": "2026-12-30 00:10:00",
+          "date_end": "2027-01-05 23:59:59",
+          "title": "ブランドストア30％OFF"
+        }
+      ]
     }
   },
   {
@@ -27220,38 +27066,38 @@
         "sp_flag": 1
       },
       "prices": {
-        "price": "990~",
+        "price": "693~",
         "list_price": "990~",
         "deliveries": {
           "delivery": [
             {
               "type": "4k",
-              "price": "2950",
+              "price": "2065",
               "list_price": "2950"
             },
             {
               "type": "hd",
-              "price": "2450",
+              "price": "1715",
               "list_price": "2450"
             },
             {
               "type": "download",
-              "price": "1980",
+              "price": "1386",
               "list_price": "1980"
             },
             {
               "type": "stream",
-              "price": "990",
+              "price": "693",
               "list_price": "990"
             },
             {
               "type": "iosdl",
-              "price": "1980",
+              "price": "1386",
               "list_price": "1980"
             },
             {
               "type": "androiddl",
-              "price": "1980",
+              "price": "1386",
               "list_price": "1980"
             }
           ]
@@ -27308,7 +27154,14 @@
             "name": "赤面女子"
           }
         ]
-      }
+      },
+      "campaign": [
+        {
+          "date_begin": "2026-12-30 00:10:00",
+          "date_end": "2027-01-05 23:59:59",
+          "title": "ブランドストア30％OFF"
+        }
+      ]
     }
   },
   {
@@ -27547,33 +27400,33 @@
         "sp_flag": 1
       },
       "prices": {
-        "price": "210~",
+        "price": "300~",
         "list_price": "300~",
         "deliveries": {
           "delivery": [
             {
               "type": "download",
-              "price": "476",
+              "price": "680",
               "list_price": "680"
             },
             {
               "type": "stream",
-              "price": "210",
+              "price": "300",
               "list_price": "300"
             },
             {
               "type": "hd",
-              "price": "686",
+              "price": "980",
               "list_price": "980"
             },
             {
               "type": "iosdl",
-              "price": "476",
+              "price": "680",
               "list_price": "680"
             },
             {
               "type": "androiddl",
-              "price": "476",
+              "price": "680",
               "list_price": "680"
             }
           ]
@@ -27636,14 +27489,7 @@
             "name": "ザ・マジックミラー（MM号・MM便）"
           }
         ]
-      },
-      "campaign": [
-        {
-          "date_begin": "2026-12-23 00:10:00",
-          "date_end": "2026-12-29 23:59:59",
-          "title": "ブランドストア30％OFF"
-        }
-      ]
+      }
     }
   },
   {
@@ -28213,38 +28059,38 @@
         "sp_flag": 1
       },
       "prices": {
-        "price": "210~",
+        "price": "300~",
         "list_price": "300~",
         "deliveries": {
           "delivery": [
             {
               "type": "4k",
-              "price": "1036",
+              "price": "1480",
               "list_price": "1480"
             },
             {
               "type": "hd",
-              "price": "686",
+              "price": "980",
               "list_price": "980"
             },
             {
               "type": "download",
-              "price": "413",
+              "price": "590",
               "list_price": "590"
             },
             {
               "type": "stream",
-              "price": "210",
+              "price": "300",
               "list_price": "300"
             },
             {
               "type": "iosdl",
-              "price": "413",
+              "price": "590",
               "list_price": "590"
             },
             {
               "type": "androiddl",
-              "price": "413",
+              "price": "590",
               "list_price": "590"
             }
           ]
@@ -28298,14 +28144,7 @@
             "name": "プリモ"
           }
         ]
-      },
-      "campaign": [
-        {
-          "date_begin": "2026-12-23 00:10:00",
-          "date_end": "2026-12-29 23:59:59",
-          "title": "ブランドストア30％OFF"
-        }
-      ]
+      }
     }
   },
   {
@@ -28758,33 +28597,33 @@
         "sp_flag": 1
       },
       "prices": {
-        "price": "210~",
+        "price": "300~",
         "list_price": "300~",
         "deliveries": {
           "delivery": [
             {
               "type": "hd",
-              "price": "686",
+              "price": "980",
               "list_price": "980"
             },
             {
               "type": "download",
-              "price": "476",
+              "price": "680",
               "list_price": "680"
             },
             {
               "type": "stream",
-              "price": "210",
+              "price": "300",
               "list_price": "300"
             },
             {
               "type": "iosdl",
-              "price": "476",
+              "price": "680",
               "list_price": "680"
             },
             {
               "type": "androiddl",
-              "price": "476",
+              "price": "680",
               "list_price": "680"
             }
           ]
@@ -28847,14 +28686,7 @@
             "name": "ザ・マジックミラー（MM号・MM便）"
           }
         ]
-      },
-      "campaign": [
-        {
-          "date_begin": "2026-12-23 00:10:00",
-          "date_end": "2026-12-29 23:59:59",
-          "title": "ブランドストア30％OFF"
-        }
-      ]
+      }
     }
   },
   {
@@ -29614,39 +29446,39 @@
         "sp_flag": 1
       },
       "prices": {
-        "price": "500~",
-        "list_price": "500~",
+        "price": "300~",
+        "list_price": "300~",
         "deliveries": {
           "delivery": [
             {
               "type": "4k",
-              "price": "1950",
-              "list_price": "1950"
-            },
-            {
-              "type": "hd",
               "price": "1450",
               "list_price": "1450"
             },
             {
+              "type": "hd",
+              "price": "950",
+              "list_price": "950"
+            },
+            {
               "type": "download",
-              "price": "980",
-              "list_price": "980"
+              "price": "580",
+              "list_price": "580"
             },
             {
               "type": "stream",
-              "price": "500",
-              "list_price": "500"
+              "price": "300",
+              "list_price": "300"
             },
             {
               "type": "iosdl",
-              "price": "980",
-              "list_price": "980"
+              "price": "580",
+              "list_price": "580"
             },
             {
               "type": "androiddl",
-              "price": "980",
-              "list_price": "980"
+              "price": "580",
+              "list_price": "580"
             }
           ]
         }
@@ -30420,8 +30252,8 @@
       },
       "campaign": [
         {
-          "date_begin": "2026-12-23 00:10:00",
-          "date_end": "2026-12-29 23:59:59",
+          "date_begin": "2026-12-30 00:10:00",
+          "date_end": "2027-01-05 23:59:59",
           "title": "ブランドストア30％OFF"
         }
       ]
@@ -30513,33 +30345,33 @@
         "sp_flag": 1
       },
       "prices": {
-        "price": "686~",
+        "price": "980~",
         "list_price": "980~",
         "deliveries": {
           "delivery": [
             {
               "type": "download",
-              "price": "1386",
+              "price": "1980",
               "list_price": "1980"
             },
             {
               "type": "stream",
-              "price": "686",
+              "price": "980",
               "list_price": "980"
             },
             {
               "type": "hd",
-              "price": "1736",
+              "price": "2480",
               "list_price": "2480"
             },
             {
               "type": "iosdl",
-              "price": "1386",
+              "price": "1980",
               "list_price": "1980"
             },
             {
               "type": "androiddl",
-              "price": "1386",
+              "price": "1980",
               "list_price": "1980"
             }
           ]
@@ -30613,14 +30445,7 @@
             "name": "若桃"
           }
         ]
-      },
-      "campaign": [
-        {
-          "date_begin": "2026-12-23 00:10:00",
-          "date_end": "2026-12-29 23:59:59",
-          "title": "ブランドストア30％OFF"
-        }
-      ]
+      }
     }
   },
   {
@@ -31387,33 +31212,33 @@
         "sp_flag": 1
       },
       "prices": {
-        "price": "210~",
+        "price": "300~",
         "list_price": "300~",
         "deliveries": {
           "delivery": [
             {
               "type": "hd",
-              "price": "686",
+              "price": "980",
               "list_price": "980"
             },
             {
               "type": "download",
-              "price": "413",
+              "price": "590",
               "list_price": "590"
             },
             {
               "type": "stream",
-              "price": "210",
+              "price": "300",
               "list_price": "300"
             },
             {
               "type": "iosdl",
-              "price": "413",
+              "price": "590",
               "list_price": "590"
             },
             {
               "type": "androiddl",
-              "price": "413",
+              "price": "590",
               "list_price": "590"
             }
           ]
@@ -31463,14 +31288,7 @@
             "name": "プリモ"
           }
         ]
-      },
-      "campaign": [
-        {
-          "date_begin": "2026-12-23 00:10:00",
-          "date_end": "2026-12-29 23:59:59",
-          "title": "ブランドストア30％OFF"
-        }
-      ]
+      }
     }
   },
   {
@@ -31708,29 +31526,29 @@
         "sp_flag": 1
       },
       "prices": {
-        "price": "500~",
-        "list_price": "500~",
+        "price": "300~",
+        "list_price": "300~",
         "deliveries": {
           "delivery": [
             {
               "type": "download",
-              "price": "980",
-              "list_price": "980"
+              "price": "580",
+              "list_price": "580"
             },
             {
               "type": "stream",
-              "price": "500",
-              "list_price": "500"
+              "price": "300",
+              "list_price": "300"
             },
             {
               "type": "iosdl",
-              "price": "980",
-              "list_price": "980"
+              "price": "580",
+              "list_price": "580"
             },
             {
               "type": "androiddl",
-              "price": "980",
-              "list_price": "980"
+              "price": "580",
+              "list_price": "580"
             }
           ]
         }
@@ -32222,33 +32040,33 @@
         "sp_flag": 1
       },
       "prices": {
-        "price": "1526~",
+        "price": "2180~",
         "list_price": "2180~",
         "deliveries": {
           "delivery": [
             {
               "type": "4k",
-              "price": "2380",
+              "price": "3400",
               "list_price": "3400"
             },
             {
               "type": "hd",
-              "price": "1890",
+              "price": "2700",
               "list_price": "2700"
             },
             {
               "type": "download",
-              "price": "1526",
+              "price": "2180",
               "list_price": "2180"
             },
             {
               "type": "iosdl",
-              "price": "1526",
+              "price": "2180",
               "list_price": "2180"
             },
             {
               "type": "androiddl",
-              "price": "1526",
+              "price": "2180",
               "list_price": "2180"
             }
           ]
@@ -32313,14 +32131,7 @@
             "name": "素人バラエティー"
           }
         ]
-      },
-      "campaign": [
-        {
-          "date_begin": "2026-12-23 00:10:00",
-          "date_end": "2026-12-29 23:59:59",
-          "title": "ブランドストア30％OFF"
-        }
-      ]
+      }
     }
   },
   {
@@ -32509,8 +32320,8 @@
       },
       "campaign": [
         {
-          "date_begin": "2026-12-23 00:10:00",
-          "date_end": "2026-12-29 23:59:59",
+          "date_begin": "2026-12-30 00:10:00",
+          "date_end": "2027-01-05 23:59:59",
           "title": "ブランドストア30％OFF"
         }
       ]
@@ -33440,38 +33251,38 @@
         "sp_flag": 1
       },
       "prices": {
-        "price": "224~",
+        "price": "320~",
         "list_price": "320~",
         "deliveries": {
           "delivery": [
             {
               "type": "4k",
-              "price": "1085",
+              "price": "1550",
               "list_price": "1550"
             },
             {
               "type": "hd",
-              "price": "735",
+              "price": "1050",
               "list_price": "1050"
             },
             {
               "type": "download",
-              "price": "595",
+              "price": "850",
               "list_price": "850"
             },
             {
               "type": "stream",
-              "price": "224",
+              "price": "320",
               "list_price": "320"
             },
             {
               "type": "iosdl",
-              "price": "595",
+              "price": "850",
               "list_price": "850"
             },
             {
               "type": "androiddl",
-              "price": "595",
+              "price": "850",
               "list_price": "850"
             }
           ]
@@ -33553,14 +33364,7 @@
             "name": "DOC DREAM"
           }
         ]
-      },
-      "campaign": [
-        {
-          "date_begin": "2026-12-23 00:10:00",
-          "date_end": "2026-12-29 23:59:59",
-          "title": "ブランドストア30％OFF"
-        }
-      ]
+      }
     }
   },
   {
@@ -35559,33 +35363,33 @@
         "sp_flag": 1
       },
       "prices": {
-        "price": "500~",
+        "price": "350~",
         "list_price": "500~",
         "deliveries": {
           "delivery": [
             {
               "type": "hd",
-              "price": "1270",
+              "price": "890",
               "list_price": "1270"
             },
             {
               "type": "download",
-              "price": "780",
+              "price": "546",
               "list_price": "780"
             },
             {
               "type": "stream",
-              "price": "500",
+              "price": "350",
               "list_price": "500"
             },
             {
               "type": "iosdl",
-              "price": "780",
+              "price": "546",
               "list_price": "780"
             },
             {
               "type": "androiddl",
-              "price": "780",
+              "price": "546",
               "list_price": "780"
             }
           ]
@@ -35655,7 +35459,14 @@
             "name": "素人only プラム"
           }
         ]
-      }
+      },
+      "campaign": [
+        {
+          "date_begin": "2026-12-30 00:10:00",
+          "date_end": "2027-01-05 23:59:59",
+          "title": "ブランドストア30％OFF"
+        }
+      ]
     }
   },
   {
@@ -35898,38 +35709,38 @@
         "sp_flag": 1
       },
       "prices": {
-        "price": "210~",
+        "price": "300~",
         "list_price": "300~",
         "deliveries": {
           "delivery": [
             {
               "type": "4k",
-              "price": "1036",
+              "price": "1480",
               "list_price": "1480"
             },
             {
               "type": "hd",
-              "price": "686",
+              "price": "980",
               "list_price": "980"
             },
             {
               "type": "download",
-              "price": "413",
+              "price": "590",
               "list_price": "590"
             },
             {
               "type": "stream",
-              "price": "210",
+              "price": "300",
               "list_price": "300"
             },
             {
               "type": "iosdl",
-              "price": "413",
+              "price": "590",
               "list_price": "590"
             },
             {
               "type": "androiddl",
-              "price": "413",
+              "price": "590",
               "list_price": "590"
             }
           ]
@@ -35983,14 +35794,7 @@
             "name": "プリモ"
           }
         ]
-      },
-      "campaign": [
-        {
-          "date_begin": "2026-12-23 00:10:00",
-          "date_end": "2026-12-29 23:59:59",
-          "title": "ブランドストア30％OFF"
-        }
-      ]
+      }
     }
   },
   {
@@ -36567,39 +36371,39 @@
         "sp_flag": 1
       },
       "prices": {
-        "price": "500~",
-        "list_price": "500~",
+        "price": "300~",
+        "list_price": "300~",
         "deliveries": {
           "delivery": [
             {
               "type": "4k",
-              "price": "1980",
-              "list_price": "1980"
-            },
-            {
-              "type": "hd",
               "price": "1480",
               "list_price": "1480"
             },
             {
-              "type": "download",
+              "type": "hd",
               "price": "980",
               "list_price": "980"
+            },
+            {
+              "type": "download",
+              "price": "680",
+              "list_price": "680"
             },
             {
               "type": "stream",
-              "price": "500",
-              "list_price": "500"
+              "price": "300",
+              "list_price": "300"
             },
             {
               "type": "iosdl",
-              "price": "980",
-              "list_price": "980"
+              "price": "680",
+              "list_price": "680"
             },
             {
               "type": "androiddl",
-              "price": "980",
-              "list_price": "980"
+              "price": "680",
+              "list_price": "680"
             }
           ]
         }
@@ -37083,28 +36887,28 @@
         "sp_flag": 1
       },
       "prices": {
-        "price": "686~",
+        "price": "980~",
         "list_price": "980~",
         "deliveries": {
           "delivery": [
             {
               "type": "hd",
-              "price": "1036",
+              "price": "1480",
               "list_price": "1480"
             },
             {
               "type": "download",
-              "price": "686",
+              "price": "980",
               "list_price": "980"
             },
             {
               "type": "iosdl",
-              "price": "686",
+              "price": "980",
               "list_price": "980"
             },
             {
               "type": "androiddl",
-              "price": "686",
+              "price": "980",
               "list_price": "980"
             }
           ]
@@ -37174,14 +36978,7 @@
             "name": "素人only プラム"
           }
         ]
-      },
-      "campaign": [
-        {
-          "date_begin": "2026-12-23 00:10:00",
-          "date_end": "2026-12-29 23:59:59",
-          "title": "ブランドストア30％OFF"
-        }
-      ]
+      }
     }
   },
   {
@@ -37621,33 +37418,33 @@
         "sp_flag": 1
       },
       "prices": {
-        "price": "224~",
+        "price": "320~",
         "list_price": "320~",
         "deliveries": {
           "delivery": [
             {
               "type": "hd",
-              "price": "735",
+              "price": "1050",
               "list_price": "1050"
             },
             {
               "type": "download",
-              "price": "595",
+              "price": "850",
               "list_price": "850"
             },
             {
               "type": "stream",
-              "price": "224",
+              "price": "320",
               "list_price": "320"
             },
             {
               "type": "iosdl",
-              "price": "595",
+              "price": "850",
               "list_price": "850"
             },
             {
               "type": "androiddl",
-              "price": "595",
+              "price": "850",
               "list_price": "850"
             }
           ]
@@ -37725,14 +37522,7 @@
             "name": "MEGATORA DREAM"
           }
         ]
-      },
-      "campaign": [
-        {
-          "date_begin": "2026-12-23 00:10:00",
-          "date_end": "2026-12-29 23:59:59",
-          "title": "ブランドストア30％OFF"
-        }
-      ]
+      }
     }
   },
   {
@@ -37809,23 +37599,23 @@
         }
       },
       "prices": {
-        "price": "1280~",
+        "price": "896~",
         "list_price": "1280~",
         "deliveries": {
           "delivery": [
             {
               "type": "8k",
-              "price": "1780",
+              "price": "1246",
               "list_price": "1780"
             },
             {
               "type": "hd",
-              "price": "1480",
+              "price": "1036",
               "list_price": "1480"
             },
             {
               "type": "download",
-              "price": "1280",
+              "price": "896",
               "list_price": "1280"
             }
           ]
@@ -37919,7 +37709,14 @@
             "name": "Marrion Group VR"
           }
         ]
-      }
+      },
+      "campaign": [
+        {
+          "date_begin": "2026-12-30 00:10:00",
+          "date_end": "2027-01-05 23:59:59",
+          "title": "ブランドストア30％OFF"
+        }
+      ]
     }
   },
   {
@@ -38341,38 +38138,38 @@
         "sp_flag": 1
       },
       "prices": {
-        "price": "350~",
+        "price": "500~",
         "list_price": "500~",
         "deliveries": {
           "delivery": [
             {
               "type": "4k",
-              "price": "1365",
+              "price": "1950",
               "list_price": "1950"
             },
             {
               "type": "hd",
-              "price": "1015",
+              "price": "1450",
               "list_price": "1450"
             },
             {
               "type": "download",
-              "price": "686",
+              "price": "980",
               "list_price": "980"
             },
             {
               "type": "stream",
-              "price": "350",
+              "price": "500",
               "list_price": "500"
             },
             {
               "type": "iosdl",
-              "price": "686",
+              "price": "980",
               "list_price": "980"
             },
             {
               "type": "androiddl",
-              "price": "686",
+              "price": "980",
               "list_price": "980"
             }
           ]
@@ -38451,14 +38248,7 @@
             "name": "赤面女子"
           }
         ]
-      },
-      "campaign": [
-        {
-          "date_begin": "2026-12-23 00:10:00",
-          "date_end": "2026-12-29 23:59:59",
-          "title": "ブランドストア30％OFF"
-        }
-      ]
+      }
     }
   },
   {
@@ -38547,33 +38337,33 @@
         "sp_flag": 1
       },
       "prices": {
-        "price": "1386~",
+        "price": "1980~",
         "list_price": "1980~",
         "deliveries": {
           "delivery": [
             {
               "type": "download",
-              "price": "1386",
+              "price": "1980",
               "list_price": "1980"
             },
             {
               "type": "stream",
-              "price": "1386",
+              "price": "1980",
               "list_price": "1980"
             },
             {
               "type": "hd",
-              "price": "1736",
+              "price": "2480",
               "list_price": "2480"
             },
             {
               "type": "iosdl",
-              "price": "1386",
+              "price": "1980",
               "list_price": "1980"
             },
             {
               "type": "androiddl",
-              "price": "1386",
+              "price": "1980",
               "list_price": "1980"
             }
           ]
@@ -38647,14 +38437,7 @@
             "name": "若桃"
           }
         ]
-      },
-      "campaign": [
-        {
-          "date_begin": "2026-12-23 00:10:00",
-          "date_end": "2026-12-29 23:59:59",
-          "title": "ブランドストア30％OFF"
-        }
-      ]
+      }
     }
   },
   {
@@ -39359,38 +39142,38 @@
         "sp_flag": 1
       },
       "prices": {
-        "price": "350~",
+        "price": "500~",
         "list_price": "500~",
         "deliveries": {
           "delivery": [
             {
               "type": "4k",
-              "price": "1365",
+              "price": "1950",
               "list_price": "1950"
             },
             {
               "type": "hd",
-              "price": "1015",
+              "price": "1450",
               "list_price": "1450"
             },
             {
               "type": "download",
-              "price": "686",
+              "price": "980",
               "list_price": "980"
             },
             {
               "type": "stream",
-              "price": "350",
+              "price": "500",
               "list_price": "500"
             },
             {
               "type": "iosdl",
-              "price": "686",
+              "price": "980",
               "list_price": "980"
             },
             {
               "type": "androiddl",
-              "price": "686",
+              "price": "980",
               "list_price": "980"
             }
           ]
@@ -39469,14 +39252,7 @@
             "name": "赤面女子"
           }
         ]
-      },
-      "campaign": [
-        {
-          "date_begin": "2026-12-23 00:10:00",
-          "date_end": "2026-12-29 23:59:59",
-          "title": "ブランドストア30％OFF"
-        }
-      ]
+      }
     }
   },
   {
@@ -39565,38 +39341,38 @@
         "sp_flag": 1
       },
       "prices": {
-        "price": "210~",
+        "price": "300~",
         "list_price": "300~",
         "deliveries": {
           "delivery": [
             {
               "type": "4k",
-              "price": "896",
+              "price": "1280",
               "list_price": "1280"
             },
             {
               "type": "hd",
-              "price": "546",
+              "price": "780",
               "list_price": "780"
             },
             {
               "type": "download",
-              "price": "336",
+              "price": "480",
               "list_price": "480"
             },
             {
               "type": "stream",
-              "price": "210",
+              "price": "300",
               "list_price": "300"
             },
             {
               "type": "iosdl",
-              "price": "336",
+              "price": "480",
               "list_price": "480"
             },
             {
               "type": "androiddl",
-              "price": "336",
+              "price": "480",
               "list_price": "480"
             }
           ]
@@ -39704,14 +39480,7 @@
             "name": "ふぇち党"
           }
         ]
-      },
-      "campaign": [
-        {
-          "date_begin": "2026-12-23 00:10:00",
-          "date_end": "2026-12-29 23:59:59",
-          "title": "ブランドストア30％OFF"
-        }
-      ]
+      }
     }
   },
   {
@@ -41310,34 +41079,34 @@
         "sp_flag": 1
       },
       "prices": {
-        "price": "500~",
-        "list_price": "500~",
+        "price": "300~",
+        "list_price": "300~",
         "deliveries": {
           "delivery": [
             {
               "type": "hd",
-              "price": "1450",
-              "list_price": "1450"
+              "price": "950",
+              "list_price": "950"
             },
             {
               "type": "download",
-              "price": "980",
-              "list_price": "980"
+              "price": "580",
+              "list_price": "580"
             },
             {
               "type": "stream",
-              "price": "500",
-              "list_price": "500"
+              "price": "300",
+              "list_price": "300"
             },
             {
               "type": "iosdl",
-              "price": "980",
-              "list_price": "980"
+              "price": "580",
+              "list_price": "580"
             },
             {
               "type": "androiddl",
-              "price": "980",
-              "list_price": "980"
+              "price": "580",
+              "list_price": "580"
             }
           ]
         }
@@ -42478,39 +42247,39 @@
         "sp_flag": 1
       },
       "prices": {
-        "price": "500~",
-        "list_price": "500~",
+        "price": "300~",
+        "list_price": "300~",
         "deliveries": {
           "delivery": [
             {
               "type": "4k",
-              "price": "1950",
-              "list_price": "1950"
-            },
-            {
-              "type": "hd",
               "price": "1450",
               "list_price": "1450"
             },
             {
+              "type": "hd",
+              "price": "950",
+              "list_price": "950"
+            },
+            {
               "type": "download",
-              "price": "980",
-              "list_price": "980"
+              "price": "580",
+              "list_price": "580"
             },
             {
               "type": "stream",
-              "price": "500",
-              "list_price": "500"
+              "price": "300",
+              "list_price": "300"
             },
             {
               "type": "iosdl",
-              "price": "980",
-              "list_price": "980"
+              "price": "580",
+              "list_price": "580"
             },
             {
               "type": "androiddl",
-              "price": "980",
-              "list_price": "980"
+              "price": "580",
+              "list_price": "580"
             }
           ]
         }
@@ -42986,34 +42755,34 @@
         "sp_flag": 1
       },
       "prices": {
-        "price": "500~",
-        "list_price": "500~",
+        "price": "300~",
+        "list_price": "300~",
         "deliveries": {
           "delivery": [
             {
               "type": "hd",
-              "price": "1780",
-              "list_price": "1780"
+              "price": "1270",
+              "list_price": "1270"
             },
             {
               "type": "download",
-              "price": "1270",
-              "list_price": "1270"
+              "price": "980",
+              "list_price": "980"
             },
             {
               "type": "stream",
-              "price": "500",
-              "list_price": "500"
+              "price": "300",
+              "list_price": "300"
             },
             {
               "type": "iosdl",
-              "price": "1270",
-              "list_price": "1270"
+              "price": "980",
+              "list_price": "980"
             },
             {
               "type": "androiddl",
-              "price": "1270",
-              "list_price": "1270"
+              "price": "980",
+              "list_price": "980"
             }
           ]
         }
@@ -45697,38 +45466,38 @@
         "sp_flag": 1
       },
       "prices": {
-        "price": "210~",
+        "price": "300~",
         "list_price": "300~",
         "deliveries": {
           "delivery": [
             {
               "type": "4k",
-              "price": "1036",
+              "price": "1480",
               "list_price": "1480"
             },
             {
               "type": "hd",
-              "price": "686",
+              "price": "980",
               "list_price": "980"
             },
             {
               "type": "download",
-              "price": "476",
+              "price": "680",
               "list_price": "680"
             },
             {
               "type": "stream",
-              "price": "210",
+              "price": "300",
               "list_price": "300"
             },
             {
               "type": "iosdl",
-              "price": "476",
+              "price": "680",
               "list_price": "680"
             },
             {
               "type": "androiddl",
-              "price": "476",
+              "price": "680",
               "list_price": "680"
             }
           ]
@@ -45778,14 +45547,7 @@
             "name": "恋愛カノジョ"
           }
         ]
-      },
-      "campaign": [
-        {
-          "date_begin": "2026-12-23 00:10:00",
-          "date_end": "2026-12-29 23:59:59",
-          "title": "ブランドストア30％OFF"
-        }
-      ]
+      }
     }
   },
   {
@@ -46755,38 +46517,38 @@
         "sp_flag": 1
       },
       "prices": {
-        "price": "350~",
+        "price": "500~",
         "list_price": "500~",
         "deliveries": {
           "delivery": [
             {
               "type": "4k",
-              "price": "1715",
+              "price": "2450",
               "list_price": "2450"
             },
             {
               "type": "hd",
-              "price": "1365",
+              "price": "1950",
               "list_price": "1950"
             },
             {
               "type": "download",
-              "price": "1036",
+              "price": "1480",
               "list_price": "1480"
             },
             {
               "type": "stream",
-              "price": "350",
+              "price": "500",
               "list_price": "500"
             },
             {
               "type": "iosdl",
-              "price": "1036",
+              "price": "1480",
               "list_price": "1480"
             },
             {
               "type": "androiddl",
-              "price": "1036",
+              "price": "1480",
               "list_price": "1480"
             }
           ]
@@ -46849,14 +46611,7 @@
             "name": "赤面女子"
           }
         ]
-      },
-      "campaign": [
-        {
-          "date_begin": "2026-12-23 00:10:00",
-          "date_end": "2026-12-29 23:59:59",
-          "title": "ブランドストア30％OFF"
-        }
-      ]
+      }
     }
   },
   {
@@ -47269,33 +47024,33 @@
         "sp_flag": 1
       },
       "prices": {
-        "price": "350~",
+        "price": "500~",
         "list_price": "500~",
         "deliveries": {
           "delivery": [
             {
               "type": "hd",
-              "price": "1036",
+              "price": "1480",
               "list_price": "1480"
             },
             {
               "type": "download",
-              "price": "686",
+              "price": "980",
               "list_price": "980"
             },
             {
               "type": "stream",
-              "price": "350",
+              "price": "500",
               "list_price": "500"
             },
             {
               "type": "iosdl",
-              "price": "686",
+              "price": "980",
               "list_price": "980"
             },
             {
               "type": "androiddl",
-              "price": "686",
+              "price": "980",
               "list_price": "980"
             }
           ]
@@ -47351,14 +47106,7 @@
             "name": "熟女LABO"
           }
         ]
-      },
-      "campaign": [
-        {
-          "date_begin": "2026-12-23 00:10:00",
-          "date_end": "2026-12-29 23:59:59",
-          "title": "ブランドストア30％OFF"
-        }
-      ]
+      }
     }
   },
   {
@@ -47447,38 +47195,38 @@
         "sp_flag": 1
       },
       "prices": {
-        "price": "350~",
+        "price": "500~",
         "list_price": "500~",
         "deliveries": {
           "delivery": [
             {
               "type": "4k",
-              "price": "1715",
+              "price": "2450",
               "list_price": "2450"
             },
             {
               "type": "hd",
-              "price": "1246",
+              "price": "1780",
               "list_price": "1780"
             },
             {
               "type": "download",
-              "price": "890",
+              "price": "1270",
               "list_price": "1270"
             },
             {
               "type": "stream",
-              "price": "350",
+              "price": "500",
               "list_price": "500"
             },
             {
               "type": "iosdl",
-              "price": "890",
+              "price": "1270",
               "list_price": "1270"
             },
             {
               "type": "androiddl",
-              "price": "890",
+              "price": "1270",
               "list_price": "1270"
             }
           ]
@@ -47557,14 +47305,7 @@
             "name": "素人バラエティー"
           }
         ]
-      },
-      "campaign": [
-        {
-          "date_begin": "2026-12-23 00:10:00",
-          "date_end": "2026-12-29 23:59:59",
-          "title": "ブランドストア30％OFF"
-        }
-      ]
+      }
     }
   },
   {
@@ -52799,38 +52540,38 @@
         "sp_flag": 1
       },
       "prices": {
-        "price": "350~",
+        "price": "500~",
         "list_price": "500~",
         "deliveries": {
           "delivery": [
             {
               "type": "4k",
-              "price": "1386",
+              "price": "1980",
               "list_price": "1980"
             },
             {
               "type": "hd",
-              "price": "1036",
+              "price": "1480",
               "list_price": "1480"
             },
             {
               "type": "download",
-              "price": "686",
+              "price": "980",
               "list_price": "980"
             },
             {
               "type": "stream",
-              "price": "350",
+              "price": "500",
               "list_price": "500"
             },
             {
               "type": "iosdl",
-              "price": "686",
+              "price": "980",
               "list_price": "980"
             },
             {
               "type": "androiddl",
-              "price": "686",
+              "price": "980",
               "list_price": "980"
             }
           ]
@@ -52880,14 +52621,7 @@
             "name": "恋愛カノジョ"
           }
         ]
-      },
-      "campaign": [
-        {
-          "date_begin": "2026-12-23 00:10:00",
-          "date_end": "2026-12-29 23:59:59",
-          "title": "ブランドストア30％OFF"
-        }
-      ]
+      }
     }
   },
   {
@@ -55605,38 +55339,38 @@
         "sp_flag": 1
       },
       "prices": {
-        "price": "350~",
+        "price": "500~",
         "list_price": "500~",
         "deliveries": {
           "delivery": [
             {
               "type": "4k",
-              "price": "1246",
+              "price": "1780",
               "list_price": "1780"
             },
             {
               "type": "hd",
-              "price": "896",
+              "price": "1280",
               "list_price": "1280"
             },
             {
               "type": "download",
-              "price": "546",
+              "price": "780",
               "list_price": "780"
             },
             {
               "type": "stream",
-              "price": "350",
+              "price": "500",
               "list_price": "500"
             },
             {
               "type": "iosdl",
-              "price": "546",
+              "price": "780",
               "list_price": "780"
             },
             {
               "type": "androiddl",
-              "price": "546",
+              "price": "780",
               "list_price": "780"
             }
           ]
@@ -55688,14 +55422,7 @@
             "name": "あいすまん"
           }
         ]
-      },
-      "campaign": [
-        {
-          "date_begin": "2026-12-23 00:10:00",
-          "date_end": "2026-12-29 23:59:59",
-          "title": "ブランドストア30％OFF"
-        }
-      ]
+      }
     }
   },
   {
@@ -55780,38 +55507,38 @@
         "sp_flag": 1
       },
       "prices": {
-        "price": "990~",
+        "price": "693~",
         "list_price": "990~",
         "deliveries": {
           "delivery": [
             {
               "type": "4k",
-              "price": "3400",
+              "price": "2380",
               "list_price": "3400"
             },
             {
               "type": "hd",
-              "price": "2700",
+              "price": "1890",
               "list_price": "2700"
             },
             {
               "type": "download",
-              "price": "2180",
+              "price": "1526",
               "list_price": "2180"
             },
             {
               "type": "stream",
-              "price": "990",
+              "price": "693",
               "list_price": "990"
             },
             {
               "type": "iosdl",
-              "price": "2180",
+              "price": "1526",
               "list_price": "2180"
             },
             {
               "type": "androiddl",
-              "price": "2180",
+              "price": "1526",
               "list_price": "2180"
             }
           ]
@@ -55871,7 +55598,14 @@
             "name": "ハラスメント"
           }
         ]
-      }
+      },
+      "campaign": [
+        {
+          "date_begin": "2026-12-30 00:10:00",
+          "date_end": "2027-01-05 23:59:59",
+          "title": "ブランドストア30％OFF"
+        }
+      ]
     }
   },
   {
@@ -62420,33 +62154,33 @@
         "sp_flag": 1
       },
       "prices": {
-        "price": "300~",
+        "price": "210~",
         "list_price": "300~",
         "deliveries": {
           "delivery": [
             {
               "type": "hd",
-              "price": "980",
+              "price": "686",
               "list_price": "980"
             },
             {
               "type": "download",
-              "price": "590",
+              "price": "413",
               "list_price": "590"
             },
             {
               "type": "stream",
-              "price": "300",
+              "price": "210",
               "list_price": "300"
             },
             {
               "type": "iosdl",
-              "price": "590",
+              "price": "413",
               "list_price": "590"
             },
             {
               "type": "androiddl",
-              "price": "590",
+              "price": "413",
               "list_price": "590"
             }
           ]
@@ -62488,7 +62222,14 @@
             "name": "新宿UNDERGROUND"
           }
         ]
-      }
+      },
+      "campaign": [
+        {
+          "date_begin": "2026-12-30 00:10:00",
+          "date_end": "2027-01-05 23:59:59",
+          "title": "ブランドストア30％OFF"
+        }
+      ]
     }
   },
   {
@@ -63104,33 +62845,33 @@
         "sp_flag": 1
       },
       "prices": {
-        "price": "2436~",
+        "price": "3480~",
         "list_price": "3480~",
         "deliveries": {
           "delivery": [
             {
               "type": "4k",
-              "price": "3325",
+              "price": "4750",
               "list_price": "4750"
             },
             {
               "type": "hd",
-              "price": "2765",
+              "price": "3950",
               "list_price": "3950"
             },
             {
               "type": "download",
-              "price": "2436",
+              "price": "3480",
               "list_price": "3480"
             },
             {
               "type": "iosdl",
-              "price": "2436",
+              "price": "3480",
               "list_price": "3480"
             },
             {
               "type": "androiddl",
-              "price": "2436",
+              "price": "3480",
               "list_price": "3480"
             }
           ]
@@ -63209,14 +62950,7 @@
             "name": "アブノーマルカンパニーズ"
           }
         ]
-      },
-      "campaign": [
-        {
-          "date_begin": "2026-12-23 00:10:00",
-          "date_end": "2026-12-29 23:59:59",
-          "title": "ブランドストア30％OFF"
-        }
-      ]
+      }
     }
   },
   {
@@ -68433,33 +68167,33 @@
         "sp_flag": 1
       },
       "prices": {
-        "price": "350~",
+        "price": "500~",
         "list_price": "500~",
         "deliveries": {
           "delivery": [
             {
               "type": "hd",
-              "price": "890",
+              "price": "1270",
               "list_price": "1270"
             },
             {
               "type": "download",
-              "price": "546",
+              "price": "780",
               "list_price": "780"
             },
             {
               "type": "stream",
-              "price": "350",
+              "price": "500",
               "list_price": "500"
             },
             {
               "type": "iosdl",
-              "price": "546",
+              "price": "780",
               "list_price": "780"
             },
             {
               "type": "androiddl",
-              "price": "546",
+              "price": "780",
               "list_price": "780"
             }
           ]
@@ -68511,14 +68245,7 @@
             "name": "やみつき！いちごパンツ"
           }
         ]
-      },
-      "campaign": [
-        {
-          "date_begin": "2026-12-23 00:10:00",
-          "date_end": "2026-12-29 23:59:59",
-          "title": "ブランドストア30％OFF"
-        }
-      ]
+      }
     }
   },
   {
@@ -68770,34 +68497,34 @@
         }
       },
       "prices": {
-        "price": "500~",
-        "list_price": "500~",
+        "price": "300~",
+        "list_price": "300~",
         "deliveries": {
           "delivery": [
             {
               "type": "download",
-              "price": "1270",
-              "list_price": "1270"
+              "price": "980",
+              "list_price": "980"
             },
             {
               "type": "stream",
-              "price": "500",
-              "list_price": "500"
+              "price": "300",
+              "list_price": "300"
             },
             {
               "type": "hd",
-              "price": "1780",
-              "list_price": "1780"
+              "price": "1270",
+              "list_price": "1270"
             },
             {
               "type": "iosdl",
-              "price": "1270",
-              "list_price": "1270"
+              "price": "980",
+              "list_price": "980"
             },
             {
               "type": "androiddl",
-              "price": "1270",
-              "list_price": "1270"
+              "price": "980",
+              "list_price": "980"
             }
           ]
         }
@@ -72167,34 +71894,34 @@
         "sp_flag": 1
       },
       "prices": {
-        "price": "500~",
-        "list_price": "500~",
+        "price": "300~",
+        "list_price": "300~",
         "deliveries": {
           "delivery": [
             {
               "type": "hd",
-              "price": "1480",
-              "list_price": "1480"
+              "price": "980",
+              "list_price": "980"
             },
             {
               "type": "download",
-              "price": "980",
-              "list_price": "980"
+              "price": "590",
+              "list_price": "590"
             },
             {
               "type": "stream",
-              "price": "500",
-              "list_price": "500"
+              "price": "300",
+              "list_price": "300"
             },
             {
               "type": "iosdl",
-              "price": "980",
-              "list_price": "980"
+              "price": "590",
+              "list_price": "590"
             },
             {
               "type": "androiddl",
-              "price": "980",
-              "list_price": "980"
+              "price": "590",
+              "list_price": "590"
             }
           ]
         }
@@ -72332,38 +72059,38 @@
         "sp_flag": 1
       },
       "prices": {
-        "price": "990~",
+        "price": "693~",
         "list_price": "990~",
         "deliveries": {
           "delivery": [
             {
               "type": "4k",
-              "price": "2950",
+              "price": "2065",
               "list_price": "2950"
             },
             {
               "type": "hd",
-              "price": "2450",
+              "price": "1715",
               "list_price": "2450"
             },
             {
               "type": "download",
-              "price": "1980",
+              "price": "1386",
               "list_price": "1980"
             },
             {
               "type": "stream",
-              "price": "990",
+              "price": "693",
               "list_price": "990"
             },
             {
               "type": "iosdl",
-              "price": "1980",
+              "price": "1386",
               "list_price": "1980"
             },
             {
               "type": "androiddl",
-              "price": "1980",
+              "price": "1386",
               "list_price": "1980"
             }
           ]
@@ -72420,7 +72147,14 @@
             "name": "赤面女子"
           }
         ]
-      }
+      },
+      "campaign": [
+        {
+          "date_begin": "2026-12-30 00:10:00",
+          "date_end": "2027-01-05 23:59:59",
+          "title": "ブランドストア30％OFF"
+        }
+      ]
     }
   },
   {
@@ -79684,38 +79418,38 @@
         "sp_flag": 1
       },
       "prices": {
-        "price": "350~",
+        "price": "500~",
         "list_price": "500~",
         "deliveries": {
           "delivery": [
             {
               "type": "4k",
-              "price": "1386",
+              "price": "1980",
               "list_price": "1980"
             },
             {
               "type": "hd",
-              "price": "1036",
+              "price": "1480",
               "list_price": "1480"
             },
             {
               "type": "download",
-              "price": "686",
+              "price": "980",
               "list_price": "980"
             },
             {
               "type": "stream",
-              "price": "350",
+              "price": "500",
               "list_price": "500"
             },
             {
               "type": "iosdl",
-              "price": "686",
+              "price": "980",
               "list_price": "980"
             },
             {
               "type": "androiddl",
-              "price": "686",
+              "price": "980",
               "list_price": "980"
             }
           ]
@@ -79761,14 +79495,7 @@
             "name": "ハメドリネットワークSecondEdition"
           }
         ]
-      },
-      "campaign": [
-        {
-          "date_begin": "2026-12-23 00:10:00",
-          "date_end": "2026-12-29 23:59:59",
-          "title": "ブランドストア30％OFF"
-        }
-      ]
+      }
     }
   },
   {
@@ -80044,38 +79771,38 @@
         "sp_flag": 1
       },
       "prices": {
-        "price": "990~",
+        "price": "693~",
         "list_price": "990~",
         "deliveries": {
           "delivery": [
             {
               "type": "4k",
-              "price": "2950",
+              "price": "2065",
               "list_price": "2950"
             },
             {
               "type": "hd",
-              "price": "2450",
+              "price": "1715",
               "list_price": "2450"
             },
             {
               "type": "download",
-              "price": "1980",
+              "price": "1386",
               "list_price": "1980"
             },
             {
               "type": "stream",
-              "price": "990",
+              "price": "693",
               "list_price": "990"
             },
             {
               "type": "iosdl",
-              "price": "1980",
+              "price": "1386",
               "list_price": "1980"
             },
             {
               "type": "androiddl",
-              "price": "1980",
+              "price": "1386",
               "list_price": "1980"
             }
           ]
@@ -80125,7 +79852,14 @@
             "name": "赤面女子"
           }
         ]
-      }
+      },
+      "campaign": [
+        {
+          "date_begin": "2026-12-30 00:10:00",
+          "date_end": "2027-01-05 23:59:59",
+          "title": "ブランドストア30％OFF"
+        }
+      ]
     }
   },
   {
@@ -80539,38 +80273,38 @@
         "sp_flag": 1
       },
       "prices": {
-        "price": "210~",
+        "price": "300~",
         "list_price": "300~",
         "deliveries": {
           "delivery": [
             {
               "type": "4k",
-              "price": "1036",
+              "price": "1480",
               "list_price": "1480"
             },
             {
               "type": "hd",
-              "price": "686",
+              "price": "980",
               "list_price": "980"
             },
             {
               "type": "download",
-              "price": "476",
+              "price": "680",
               "list_price": "680"
             },
             {
               "type": "stream",
-              "price": "210",
+              "price": "300",
               "list_price": "300"
             },
             {
               "type": "iosdl",
-              "price": "476",
+              "price": "680",
               "list_price": "680"
             },
             {
               "type": "androiddl",
-              "price": "476",
+              "price": "680",
               "list_price": "680"
             }
           ]
@@ -80640,14 +80374,7 @@
             "name": "恋愛カノジョ"
           }
         ]
-      },
-      "campaign": [
-        {
-          "date_begin": "2026-12-23 00:10:00",
-          "date_end": "2026-12-29 23:59:59",
-          "title": "ブランドストア30％OFF"
-        }
-      ]
+      }
     }
   },
   {
@@ -84189,38 +83916,38 @@
         "sp_flag": 1
       },
       "prices": {
-        "price": "350~",
+        "price": "500~",
         "list_price": "500~",
         "deliveries": {
           "delivery": [
             {
               "type": "4k",
-              "price": "1386",
+              "price": "1980",
               "list_price": "1980"
             },
             {
               "type": "hd",
-              "price": "1036",
+              "price": "1480",
               "list_price": "1480"
             },
             {
               "type": "download",
-              "price": "896",
+              "price": "1280",
               "list_price": "1280"
             },
             {
               "type": "stream",
-              "price": "350",
+              "price": "500",
               "list_price": "500"
             },
             {
               "type": "iosdl",
-              "price": "896",
+              "price": "1280",
               "list_price": "1280"
             },
             {
               "type": "androiddl",
-              "price": "896",
+              "price": "1280",
               "list_price": "1280"
             }
           ]
@@ -84291,14 +84018,7 @@
             "name": "街角シロウトナンパ"
           }
         ]
-      },
-      "campaign": [
-        {
-          "date_begin": "2026-12-23 00:10:00",
-          "date_end": "2026-12-29 23:59:59",
-          "title": "ブランドストア30％OFF"
-        }
-      ]
+      }
     }
   },
   {
@@ -85076,33 +84796,33 @@
         "sp_flag": 1
       },
       "prices": {
-        "price": "300~",
+        "price": "210~",
         "list_price": "300~",
         "deliveries": {
           "delivery": [
             {
               "type": "download",
-              "price": "590",
+              "price": "413",
               "list_price": "590"
             },
             {
               "type": "stream",
-              "price": "300",
+              "price": "210",
               "list_price": "300"
             },
             {
               "type": "hd",
-              "price": "980",
+              "price": "686",
               "list_price": "980"
             },
             {
               "type": "iosdl",
-              "price": "590",
+              "price": "413",
               "list_price": "590"
             },
             {
               "type": "androiddl",
-              "price": "590",
+              "price": "413",
               "list_price": "590"
             }
           ]
@@ -85161,7 +84881,14 @@
             "name": "LadyHunter（桃太郎映像出版）"
           }
         ]
-      }
+      },
+      "campaign": [
+        {
+          "date_begin": "2026-12-30 00:10:00",
+          "date_end": "2027-01-05 23:59:59",
+          "title": "ブランドストア30％OFF"
+        }
+      ]
     }
   },
   {
@@ -98121,33 +97848,33 @@
         "sp_flag": 1
       },
       "prices": {
-        "price": "500~",
+        "price": "350~",
         "list_price": "500~",
         "deliveries": {
           "delivery": [
             {
               "type": "hd",
-              "price": "1270",
+              "price": "890",
               "list_price": "1270"
             },
             {
               "type": "download",
-              "price": "780",
+              "price": "546",
               "list_price": "780"
             },
             {
               "type": "stream",
-              "price": "500",
+              "price": "350",
               "list_price": "500"
             },
             {
               "type": "iosdl",
-              "price": "780",
+              "price": "546",
               "list_price": "780"
             },
             {
               "type": "androiddl",
-              "price": "780",
+              "price": "546",
               "list_price": "780"
             }
           ]
@@ -98193,7 +97920,14 @@
             "name": "こすパコハメ撮りおじさん"
           }
         ]
-      }
+      },
+      "campaign": [
+        {
+          "date_begin": "2026-12-30 00:10:00",
+          "date_end": "2027-01-05 23:59:59",
+          "title": "ブランドストア30％OFF"
+        }
+      ]
     }
   },
   {
@@ -101402,33 +101136,33 @@
         "sp_flag": 1
       },
       "prices": {
-        "price": "350~",
+        "price": "500~",
         "list_price": "500~",
         "deliveries": {
           "delivery": [
             {
               "type": "hd",
-              "price": "1036",
+              "price": "1480",
               "list_price": "1480"
             },
             {
               "type": "download",
-              "price": "686",
+              "price": "980",
               "list_price": "980"
             },
             {
               "type": "stream",
-              "price": "350",
+              "price": "500",
               "list_price": "500"
             },
             {
               "type": "iosdl",
-              "price": "686",
+              "price": "980",
               "list_price": "980"
             },
             {
               "type": "androiddl",
-              "price": "686",
+              "price": "980",
               "list_price": "980"
             }
           ]
@@ -101484,14 +101218,7 @@
             "name": "熟女LABO"
           }
         ]
-      },
-      "campaign": [
-        {
-          "date_begin": "2026-12-23 00:10:00",
-          "date_end": "2026-12-29 23:59:59",
-          "title": "ブランドストア30％OFF"
-        }
-      ]
+      }
     }
   },
   {
@@ -114326,38 +114053,38 @@
         "sp_flag": 1
       },
       "prices": {
-        "price": "500~",
+        "price": "350~",
         "list_price": "500~",
         "deliveries": {
           "delivery": [
             {
               "type": "4k",
-              "price": "2480",
+              "price": "1736",
               "list_price": "2480"
             },
             {
               "type": "hd",
-              "price": "1780",
+              "price": "1246",
               "list_price": "1780"
             },
             {
               "type": "download",
-              "price": "1280",
+              "price": "896",
               "list_price": "1280"
             },
             {
               "type": "stream",
-              "price": "500",
+              "price": "350",
               "list_price": "500"
             },
             {
               "type": "iosdl",
-              "price": "1280",
+              "price": "896",
               "list_price": "1280"
             },
             {
               "type": "androiddl",
-              "price": "1280",
+              "price": "896",
               "list_price": "1280"
             }
           ]
@@ -114436,7 +114163,14 @@
             "name": "COSMOSPICTURES（ソフト・オン・デマンド）"
           }
         ]
-      }
+      },
+      "campaign": [
+        {
+          "date_begin": "2026-12-30 00:10:00",
+          "date_end": "2027-01-05 23:59:59",
+          "title": "ブランドストア30％OFF"
+        }
+      ]
     }
   },
   {
@@ -115076,33 +114810,33 @@
         "sp_flag": 1
       },
       "prices": {
-        "price": "1526~",
+        "price": "2180~",
         "list_price": "2180~",
         "deliveries": {
           "delivery": [
             {
               "type": "4k",
-              "price": "2380",
+              "price": "3400",
               "list_price": "3400"
             },
             {
               "type": "hd",
-              "price": "1890",
+              "price": "2700",
               "list_price": "2700"
             },
             {
               "type": "download",
-              "price": "1526",
+              "price": "2180",
               "list_price": "2180"
             },
             {
               "type": "iosdl",
-              "price": "1526",
+              "price": "2180",
               "list_price": "2180"
             },
             {
               "type": "androiddl",
-              "price": "1526",
+              "price": "2180",
               "list_price": "2180"
             }
           ]
@@ -115177,14 +114911,7 @@
             "name": "素人バラエティー"
           }
         ]
-      },
-      "campaign": [
-        {
-          "date_begin": "2026-12-23 00:10:00",
-          "date_end": "2026-12-29 23:59:59",
-          "title": "ブランドストア30％OFF"
-        }
-      ]
+      }
     }
   },
   {
@@ -117269,33 +116996,33 @@
         "sp_flag": 1
       },
       "prices": {
-        "price": "300~",
+        "price": "210~",
         "list_price": "300~",
         "deliveries": {
           "delivery": [
             {
               "type": "hd",
-              "price": "980",
+              "price": "686",
               "list_price": "980"
             },
             {
               "type": "download",
-              "price": "680",
+              "price": "476",
               "list_price": "680"
             },
             {
               "type": "stream",
-              "price": "300",
+              "price": "210",
               "list_price": "300"
             },
             {
               "type": "iosdl",
-              "price": "680",
+              "price": "476",
               "list_price": "680"
             },
             {
               "type": "androiddl",
-              "price": "680",
+              "price": "476",
               "list_price": "680"
             }
           ]
@@ -117358,7 +117085,14 @@
             "name": "DEEP’S"
           }
         ]
-      }
+      },
+      "campaign": [
+        {
+          "date_begin": "2026-12-30 00:10:00",
+          "date_end": "2027-01-05 23:59:59",
+          "title": "ブランドストア30％OFF"
+        }
+      ]
     }
   },
   {
@@ -123125,38 +122859,38 @@
         "sp_flag": 1
       },
       "prices": {
-        "price": "990~",
+        "price": "693~",
         "list_price": "990~",
         "deliveries": {
           "delivery": [
             {
               "type": "4k",
-              "price": "3400",
+              "price": "2380",
               "list_price": "3400"
             },
             {
               "type": "hd",
-              "price": "2700",
+              "price": "1890",
               "list_price": "2700"
             },
             {
               "type": "download",
-              "price": "2180",
+              "price": "1526",
               "list_price": "2180"
             },
             {
               "type": "stream",
-              "price": "990",
+              "price": "693",
               "list_price": "990"
             },
             {
               "type": "iosdl",
-              "price": "2180",
+              "price": "1526",
               "list_price": "2180"
             },
             {
               "type": "androiddl",
-              "price": "2180",
+              "price": "1526",
               "list_price": "2180"
             }
           ]
@@ -123224,7 +122958,14 @@
             "name": "ハラスメント"
           }
         ]
-      }
+      },
+      "campaign": [
+        {
+          "date_begin": "2026-12-30 00:10:00",
+          "date_end": "2027-01-05 23:59:59",
+          "title": "ブランドストア30％OFF"
+        }
+      ]
     }
   },
   {
@@ -123924,38 +123665,38 @@
         "sp_flag": 1
       },
       "prices": {
-        "price": "350~",
+        "price": "500~",
         "list_price": "500~",
         "deliveries": {
           "delivery": [
             {
               "type": "4k",
-              "price": "1715",
+              "price": "2450",
               "list_price": "2450"
             },
             {
               "type": "hd",
-              "price": "1365",
+              "price": "1950",
               "list_price": "1950"
             },
             {
               "type": "download",
-              "price": "1036",
+              "price": "1480",
               "list_price": "1480"
             },
             {
               "type": "stream",
-              "price": "350",
+              "price": "500",
               "list_price": "500"
             },
             {
               "type": "iosdl",
-              "price": "1036",
+              "price": "1480",
               "list_price": "1480"
             },
             {
               "type": "androiddl",
-              "price": "1036",
+              "price": "1480",
               "list_price": "1480"
             }
           ]
@@ -124012,14 +123753,7 @@
             "name": "赤面女子"
           }
         ]
-      },
-      "campaign": [
-        {
-          "date_begin": "2026-12-23 00:10:00",
-          "date_end": "2026-12-29 23:59:59",
-          "title": "ブランドストア30％OFF"
-        }
-      ]
+      }
     }
   },
   {
@@ -136048,38 +135782,38 @@
         "sp_flag": 1
       },
       "prices": {
-        "price": "1780~",
+        "price": "1246~",
         "list_price": "1780~",
         "deliveries": {
           "delivery": [
             {
               "type": "4k",
-              "price": "3180",
+              "price": "2226",
               "list_price": "3180"
             },
             {
               "type": "hd",
-              "price": "2480",
+              "price": "1736",
               "list_price": "2480"
             },
             {
               "type": "download",
-              "price": "1980",
+              "price": "1386",
               "list_price": "1980"
             },
             {
               "type": "stream",
-              "price": "1780",
+              "price": "1246",
               "list_price": "1780"
             },
             {
               "type": "iosdl",
-              "price": "1980",
+              "price": "1386",
               "list_price": "1980"
             },
             {
               "type": "androiddl",
-              "price": "1980",
+              "price": "1386",
               "list_price": "1980"
             }
           ]
@@ -136173,7 +135907,14 @@
             "name": "----"
           }
         ]
-      }
+      },
+      "campaign": [
+        {
+          "date_begin": "2026-12-30 00:10:00",
+          "date_end": "2027-01-05 23:59:59",
+          "title": "ブランドストア30％OFF"
+        }
+      ]
     }
   },
   {
@@ -140181,33 +139922,33 @@
         "sp_flag": 1
       },
       "prices": {
-        "price": "780~",
+        "price": "546~",
         "list_price": "780~",
         "deliveries": {
           "delivery": [
             {
               "type": "4k",
-              "price": "1480",
+              "price": "1036",
               "list_price": "1480"
             },
             {
               "type": "hd",
-              "price": "980",
+              "price": "686",
               "list_price": "980"
             },
             {
               "type": "download",
-              "price": "780",
+              "price": "546",
               "list_price": "780"
             },
             {
               "type": "iosdl",
-              "price": "780",
+              "price": "546",
               "list_price": "780"
             },
             {
               "type": "androiddl",
-              "price": "780",
+              "price": "546",
               "list_price": "780"
             }
           ]
@@ -140257,7 +139998,14 @@
             "name": "コス堕ち備忘録"
           }
         ]
-      }
+      },
+      "campaign": [
+        {
+          "date_begin": "2026-12-30 00:10:00",
+          "date_end": "2027-01-05 23:59:59",
+          "title": "ブランドストア30％OFF"
+        }
+      ]
     }
   },
   {
@@ -164729,38 +164477,38 @@
         "sp_flag": 1
       },
       "prices": {
-        "price": "350~",
+        "price": "500~",
         "list_price": "500~",
         "deliveries": {
           "delivery": [
             {
               "type": "4k",
-              "price": "1365",
+              "price": "1950",
               "list_price": "1950"
             },
             {
               "type": "hd",
-              "price": "1015",
+              "price": "1450",
               "list_price": "1450"
             },
             {
               "type": "download",
-              "price": "686",
+              "price": "980",
               "list_price": "980"
             },
             {
               "type": "stream",
-              "price": "350",
+              "price": "500",
               "list_price": "500"
             },
             {
               "type": "iosdl",
-              "price": "686",
+              "price": "980",
               "list_price": "980"
             },
             {
               "type": "androiddl",
-              "price": "686",
+              "price": "980",
               "list_price": "980"
             }
           ]
@@ -164817,14 +164565,7 @@
             "name": "赤面女子"
           }
         ]
-      },
-      "campaign": [
-        {
-          "date_begin": "2026-12-23 00:10:00",
-          "date_end": "2026-12-29 23:59:59",
-          "title": "ブランドストア30％OFF"
-        }
-      ]
+      }
     }
   },
   {
@@ -165929,33 +165670,33 @@
         "sp_flag": 1
       },
       "prices": {
-        "price": "300~",
+        "price": "210~",
         "list_price": "300~",
         "deliveries": {
           "delivery": [
             {
               "type": "hd",
-              "price": "1280",
+              "price": "896",
               "list_price": "1280"
             },
             {
               "type": "download",
-              "price": "980",
+              "price": "686",
               "list_price": "980"
             },
             {
               "type": "stream",
-              "price": "300",
+              "price": "210",
               "list_price": "300"
             },
             {
               "type": "iosdl",
-              "price": "980",
+              "price": "686",
               "list_price": "980"
             },
             {
               "type": "androiddl",
-              "price": "980",
+              "price": "686",
               "list_price": "980"
             }
           ]
@@ -166001,7 +165742,14 @@
             "name": "----"
           }
         ]
-      }
+      },
+      "campaign": [
+        {
+          "date_begin": "2026-12-30 00:10:00",
+          "date_end": "2027-01-05 23:59:59",
+          "title": "ブランドストア30％OFF"
+        }
+      ]
     }
   },
   {

@@ -1,12 +1,17 @@
 {
-  "type": "genre",
-  "name": "素人×鬼畜",
+  "type": "combo",
+  "name": "素人×人妻・主婦×寝取り・寝取られ・NTR",
   "base_genre": "素人",
-  "theme_genre": "鬼畜",
+  "theme_genres": [
+    "人妻・主婦",
+    "寝取り・寝取られ・NTR"
+  ],
+  "theme_genre": "人妻・主婦",
   "required": [
     "素人",
-    "鬼畜"
+    "人妻・主婦",
+    "寝取り・寝取られ・NTR"
   ],
   "sort_key": "score",
-  "count_hint": 8
+  "count_hint": 9
 }
