@@ -1,12 +1,12 @@
 {
   "type": "genre",
-  "name": "素人×投稿",
+  "name": "素人×鬼畜",
   "base_genre": "素人",
-  "theme_genre": "投稿",
+  "theme_genre": "鬼畜",
   "required": [
     "素人",
-    "投稿"
+    "鬼畜"
   ],
   "sort_key": "score",
-  "count_hint": 7
+  "count_hint": 8
 }
