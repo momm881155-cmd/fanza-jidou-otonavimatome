@@ -1,12 +1,12 @@
 {
   "type": "genre",
-  "name": "素人×SM",
+  "name": "素人×羞恥",
   "base_genre": "素人",
-  "theme_genre": "SM",
+  "theme_genre": "羞恥",
   "required": [
     "素人",
-    "SM"
+    "羞恥"
   ],
   "sort_key": "score",
-  "count_hint": 11
+  "count_hint": 25
 }
