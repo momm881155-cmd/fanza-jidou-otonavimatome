@@ -2873,6 +2873,15 @@
       "theme_genres": null,
       "count_hint": 25,
       "used_at": "2026-12-30"
+    },
+    {
+      "name": "素人×ナンパ",
+      "type": "genre",
+      "base_genre": "素人",
+      "theme_genre": "ナンパ",
+      "theme_genres": null,
+      "count_hint": 34,
+      "used_at": "2026-12-31"
     }
   ]
 }
